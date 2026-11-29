@@ -608,14 +608,21 @@ dialog.drawer::backdrop{background:rgba(10,18,28,.55);backdrop-filter:blur(2px)}
 .rulecard p{margin:6px 0}
 .say{min-height:34px;padding:2px 10px;border-radius:99px;font-size:.95rem;vertical-align:middle}
 
+.timer.low{animation:tpulse 1s infinite;background:#991b1b}
+@keyframes tpulse{50%{opacity:.75}}
+.cfm-bg{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px}
+.cfm{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:var(--shadow-lg);padding:20px;max-width:380px;width:100%}
+.cfm p{margin:0 0 14px;font-weight:700}
+.cfm .row{display:flex;gap:10px;flex-wrap:wrap}
 .timer{
   position:sticky;
   top:calc(var(--topbar-h) + 8px + env(safe-area-inset-top,0px));
   z-index:12;
-  background:var(--ink);
-  color:var(--bg);
+  background:#dc2626;
+  color:#fff;
   border-radius:var(--radius-sm);
   padding:11px 16px;
+  font-size:1.1rem;
   display:flex;
   justify-content:space-between;
   align-items:center;
@@ -2971,7 +2978,6 @@ V.home=()=>{
       <p class="muted">MBBS/BDS ভর্তি পরীক্ষা: ১৮ ডিসেম্বর ২০২৬ · ৪৮টি টপিক, ${bn(TOTAL)}টি অনুশীলন</p>
       <div class="row" style="margin-top:10px">
         <button class="primary" data-a="nav" data-h="topics">টপিক পড়ো</button>
-        <button data-a="nav" data-h="mock">মক টেস্ট দাও</button>
       </div>
     </div>
   </header>
@@ -3008,10 +3014,6 @@ V.home=()=>{
       <section class="card">
         <h3>দুর্বল টপিক</h3>${list(r.weak,'৬০% এর নিচে কোনো টপিক নেই (কমপক্ষে ৫টি উত্তর লাগে)।')}
         <h3 style="margin-top:6px">ভালো টপিক</h3>${list(r.strong,'৮০% বা বেশি হলে টপিক এখানে আসবে (কমপক্ষে ৫টি উত্তর লাগে)।')}
-      </section>
-      <section class="card">
-        <h3>মক টেস্ট</h3>
-        ${S.mocks.length?S.mocks.slice().reverse().map(m=>`<div class="row between"><span>${m.day}</span><b>${bn(m.score)}/${bn(MOCKN)}</b></div>`).join(''):'<p class="muted">এখনো কোনো মক টেস্ট দাওনি।</p>'}
       </section>
       <section class="card">
         <p class="muted">অগ্রগতি শুধু এই ফোন বা কম্পিউটারের ব্রাউজারে থাকে।</p>
@@ -3193,7 +3195,7 @@ function quizHTML(t){
     let h=`<div class="timer"><span>বাকি সময় <span id="tclock">${clock(run.end-Date.now())}</span></span><span>${bn(done)}/${bn(n)}</span></div>`;
     h+=run.keys.map((k,i)=>{const it=itemOf(k), x=run.a[k], locked=x!=null;
       return `<section class="card q"><h3 class="en">${bn(i+1)}. ${esc(it.q)}</h3><div class="${optGridClass(it.o)}">${it.o.map((o,j)=>`<button class="opt ${x===j?'sel':''}" data-a="qchoose" data-k="${k}" data-i="${j}" aria-pressed="${x===j}" ${locked?'disabled':''}><i>${'ABCD'[j]}</i><span class="en">${esc(o)}</span></button>`).join('')}</div></section>`}).join('');
-    h+=askSubmit?`<section class="card warn"><b>${done<n?bn(n-done)+'টি প্রশ্নের উত্তর দাওনি। ':''}জমা দিলে আর বদলানো যাবে না। জমা দেবে?</b><div class="row"><button class="primary" data-a="qfinish">হ্যাঁ, জমা দাও</button><button data-a="back">না, ফিরে যাই</button></div></section>`:`<button class="primary big" data-a="qsubmit">জমা দাও</button>`;
+    h+=`<button class="primary big" data-a="qsubmit">জমা দাও</button>`;
     return h;
   }
   const n=quizPool(t).length;
@@ -3238,7 +3240,7 @@ V.mock=()=>{
     let h=`<div class="narrow-wrap"><div class="timer"><span>বাকি সময় <span id="clock">${clock(run.end-Date.now())}</span></span><span>${bn(Object.keys(run.a).length)}/${bn(MOCKN)}</span></div>`;
     h+=run.ids.map((id,n)=>{const it=itemOf('m:'+id);return `<section class="card"><h3 class="en">${n+1}. ${esc(it.q)}</h3><div class="${optGridClass(it.o)}">${it.o.map((o,i)=>`<button class="opt ${run.a[id]===i?'sel':''}" data-a="choose" data-id="${id}" data-i="${i}" aria-pressed="${run.a[id]===i}"><i>${'ABCD'[i]}</i><span class="en">${esc(o)}</span></button>`).join('')}</div></section>`}).join('');
     const open=MOCKN-Object.keys(run.a).length;
-    h+=askSubmit?`<section class="card warn"><b>${bn(open)}টি প্রশ্ন বাকি। তবুও জমা দেবে?</b><div class="row"><button class="primary" data-a="finish">হ্যাঁ, জমা দাও</button><button data-a="back">না, আরও করব</button></div></section>`:`<button class="primary big" data-a="submit">জমা দাও</button>`;
+    h+=`<button class="primary big" data-a="submit">জমা দাও</button>`;
     return h+`</div>`;
   }
   let h=`<div class="narrow-wrap"><h1>মক টেস্ট</h1><section class="card"><p><b>${bn(MOCKN)}টি প্রশ্ন · ${bn(MOCKMIN)} মিনিট</b></p><p>ঠিক উত্তরে ১ নম্বর। ভুল উত্তরে ০.২৫ কাটা (২০২৫-২৬ সালের নিয়ম)। নিশ্চিত না হলে ছেড়ে দিতে পারো।</p><button class="primary big" data-a="start">${S.mocks.length?'আরেকটি টেস্ট দাও':'টেস্ট শুরু করো'}</button></section>`;
@@ -3265,7 +3267,7 @@ function render(){
   if(S.tquiz&&Date.now()>=S.tquiz.end)finishQuiz();
   $('app').innerHTML=V[view]();
   const mis=mistakeKeys().length, on=view==='topic'?'topics':view;
-  const items=[['home','হোম','⌂'],['topics','টপিক','☰'],['mistakes','ভুল',bn(mis)],['mock','মক টেস্ট','◷']];
+  const items=[['home','হোম','⌂'],['topics','টপিক','☰'],['mistakes','ভুল',bn(mis)]];
   $('nav').innerHTML=items.map(([v,l,i])=>`<button data-a="nav" data-h="${v}" ${on===v?'aria-current="page"':''}><b aria-hidden="true">${i}</b>${l}</button>`).join('');
   const isDark=document.documentElement.dataset.theme==='dark'||(theme==='auto'&&matchMedia('(prefers-color-scheme:dark)').matches);
   $('topbar').innerHTML=`<div class="topbar-inner">
@@ -3284,7 +3286,15 @@ function answer(k,m,extra){
   if(view==='mistakes')held[k]=true;
 }
 
+function confirmBox(msg,yes,no,fn){
+  const bg=document.createElement('div'); bg.className='cfm-bg'; bg.setAttribute('role','alertdialog');
+  bg.innerHTML=`<div class="cfm"><p>${msg}</p><div class="row"><button class="primary" data-y>${yes}</button><button data-n>${no}</button></div></div>`;
+  const close=()=>bg.remove();
+  bg.onclick=e=>{if(e.target===bg||e.target.hasAttribute('data-n'))close(); else if(e.target.hasAttribute('data-y')){close();fn()}};
+  document.body.appendChild(bg); bg.querySelector('[data-y]').focus();
+}
 document.addEventListener('click',e=>{
+  if(e.target.closest('.cfm-bg'))return;
   const drawer=$('topic-drawer');
   if(e.target===drawer){drawer.close();return}
   const b=e.target.closest('[data-a]'); if(!b)return;
@@ -3323,7 +3333,8 @@ document.addEventListener('click',e=>{
     case 'retry': ans={}; render(); window.scrollTo(0,0); return;
     case 'quiz': startQuiz(); break;
     case 'qchoose': if(S.tquiz&&S.tquiz.a[k]==null){S.tquiz.a[k]=+d.i;save()} break;
-    case 'qsubmit': askSubmit=true; break;
+    case 'qsubmit': {const n=S.tquiz.keys.length,o=n-Object.keys(S.tquiz.a).length;
+      confirmBox((o?bn(o)+'টি প্রশ্নের উত্তর দাওনি। ':'')+'জমা দিলে আর বদলানো যাবে না। জমা দেবে?','হ্যাঁ, জমা দাও','না, ফিরে যাই',()=>{finishQuiz();render();window.scrollTo(0,0)}); return;}
     case 'qfinish': finishQuiz(); render(); window.scrollTo(0,0); return;
     case 'src': fSrc=d.v; break;
     case 're': held[k]=true; record(k,d.m); break;
@@ -3331,7 +3342,9 @@ document.addEventListener('click',e=>{
     case 'start': {const all=shuffle(MOCK.map((_,i)=>i));all.sort((a,b)=>(S.q['m:'+a]?1:0)-(S.q['m:'+b]?1:0));
       S.run={ids:shuffle(all.slice(0,MOCKN)),a:{},end:Date.now()+MOCKMIN*60000};lastResult=null;save();render();window.scrollTo(0,0);return}
     case 'choose': if(S.run){const id=+d.id,i=+d.i;if(S.run.a[id]===i)delete S.run.a[id];else S.run.a[id]=i;save()} break;
-    case 'submit': if(Object.keys(S.run.a).length<MOCKN){askSubmit=true;break} finishMock();render();window.scrollTo(0,0);return;
+    case 'submit': {const o=MOCKN-Object.keys(S.run.a).length;
+      const go=()=>{finishMock();render();window.scrollTo(0,0)};
+      if(o>0)confirmBox(bn(o)+'টি প্রশ্ন বাকি। তবুও জমা দেবে?','হ্যাঁ, জমা দাও','না, আরও করব',go); else go(); return;}
     case 'finish': finishMock();render();window.scrollTo(0,0);return;
     case 'back': askSubmit=askReset=false; break;
     case 'askreset': askReset=true; break;
@@ -3358,9 +3371,9 @@ document.addEventListener('input',e=>{
 });
 setInterval(()=>{
   if(S.tquiz){const left=S.tquiz.end-Date.now();
-    if(left<=0){finishQuiz();if(view==='topic'&&tab==='quiz'){render();window.scrollTo(0,0)}}else{const c=$('tclock');if(c)c.textContent=clock(left)}}
+    if(left<=0){finishQuiz();if(view==='topic'&&tab==='quiz'){render();window.scrollTo(0,0)}}else{const c=$('tclock');if(c){c.textContent=clock(left);c.closest('.timer').classList.toggle('low',left<60000)}}}
   if(!S.run)return;const left=S.run.end-Date.now();
-  if(left<=0){finishMock();if(view==='mock'){render();window.scrollTo(0,0)}}else{const c=$('clock');if(c)c.textContent=clock(left)}},500);
+  if(left<=0){finishMock();if(view==='mock'){render();window.scrollTo(0,0)}}else{const c=$('clock');if(c){c.textContent=clock(left);c.closest('.timer').classList.toggle('low',left<60000)}}},500);
 window.addEventListener('hashchange',route);
 route();
 </script>
