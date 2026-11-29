@@ -1,0 +1,10 @@
+40|38||Translate into Bangla: "Everyone wants peace and likes the principles of non-violence."||"সকলেই শান্তি চায় এবং অহিংসার নীতি পছন্দ করে।"
+40|39||'মীর মশাররফ হোসেন ছিলেন বিচিত্রধর্মী লেখক' (Translate into English)||Mir Musharraf Hussain was a versatile writer.
+40|40||'কি করে অংকটি করতে হয় তা তিনি আমাকে দেখালেন' (Translate into English)||He showed me how to do the sum.
+40|41||'গাছে এখনও ফল ধরে নাই' (Translate into English)||The tree has not yet borne fruit.
+40|42||Why do you fight shy of me? কথাটির বাংলা কী?||কেন তুমি আমাকে এড়িয়ে চলছ?
+40|43||সমাজবিরোধীরা এখনো ধরাছোঁয়ার বাইরে (Translate into English)||The anti-socials are still at large.
+40|44||"Don't cry down your foe" এর বাংলা কী?||শত্রুকে খাটো করে দেখো না।
+40|45||'সে কিংকর্তব্যবিমূঢ় হয়ে গেল।' (Translate into English)||He found himself at his wits' end.
+40|46||'শুনা কথায় বিশ্বাস করিও না' (Translate into English)||Do not believe in hearsay.
+40|47||"সে গোল্লায় গেছে" (Translate into English)||He has gone to the dogs.

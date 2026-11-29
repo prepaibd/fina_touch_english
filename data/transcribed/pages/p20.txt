@@ -1,0 +1,30 @@
+23|4||He said that he ___ be unable to come.|will~would|would
+23|5||I am looking for someone who ___ play the piano.|can~is able|can
+23|6||A reward has been announced for the employees who ___ hard.|worked~has worked~have worked|have worked
+23|7||An intensive search was conducted by the detectives to locate those criminals who ___.|had escaped~have escaped|had escaped
+23|8||It was the first time that ___ the book.|I had read~I read|I had read
+23|9||The accident not only ___ his leg but also ___ his joints.|breaks, dislocate~broke, dislocated|broke, dislocated
+23|10||We went to Rajshahi last month to see the house where we ___ in the 1960s.|used to live~would live|used to live
+23|11||We ___ to Dhaka in 1994 and ___ here since then.|came, have been living~came, were living|came, have been living
+23|12||He ___ dress formally to work but he always ___.|has not to, has~does not have to, does|does not have to, does
+23|13||He ___ when the teacher entered the room.|Will have studied~was studying|was studying
+23|14||Rafiq ___ while we were having dinner.|was phoning~phoned|phoned
+23|15||Do not make a noise while your father ___.|asleep~is sleeping|is sleeping
+23|16||When Rupak entered the class, the lecture ___, so he found it hard to follow.|had already begun~just began|had already begun
+23|17||While the man ___ in the field, suddenly a dog came and ___ him.|was, bite~was working, bit|was working, bit
+23|18||He will explain it to you when he ___ back.|comes~came|comes|When এর পরে ভবিষ্যৎ বোঝালেও Present Indefinite।
+23|19||As the teacher came in, the students ___.|stand up~stood up|stood up
+23|20||He found the gold coin ___ the floor.|While he is cleaning~while cleaning|while cleaning
+23|21||I opened the door as soon as I ___ the bell.|heard~have heard|heard
+23|22||As soon as I came in, she ___ the room.|had entered~entered|entered
+23|23||No sooner ___ I shut the door, than the telephone rang.|had~did|had|No sooner এর পরে had + subject + V3, তারপর than।
+23|24||Choose the correct option: "No sooner had we reached the station ___ the train left."|than~then|than
+23|25||Hardly had I reached home ___ the rain started.|then~when|when|Hardly ... when; No sooner ... than।
+23|26||We shall ___ the work before he comes.|Have finished~finished|Have finished
+23|27||He had written the book before he ___.|retired~had retired|retired|Before এর পরে Past Indefinite।
+23|28||She told me his name after he ___.|had left~left|had left|After এর পরে Past Perfect।
+23|29||Before you entered the classroom, you ___ the teacher's permission.|should seek~should have sought|should have sought
+23|30||I ___ my homework before my parents came home.|finished~had finished|had finished
+23|31||After he ___ secondary school, he started to study graphic design.|would finish~had finished|had finished
+23|32||We shall return before the sun ___.|sets~set|sets
+23|33||The train ___ before we reach the station.|has left~will have left|will have left

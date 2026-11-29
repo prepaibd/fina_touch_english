@@ -1,0 +1,38 @@
+43|163||The synonym of the word 'spectacular' is:|spatial~breathtaking|breathtaking
+43|164||Antonym for 'slothful' (অলস) is:|Sluggish~Energetic|Energetic
+43|165||Opposite in meaning to 'Terse' (সংক্ষিপ্ত):|Detailed~Expressive|Detailed
+43|166||Synonym of 'TENUOUS' (ক্ষীণ):|Vital~Thin|Thin
+43|167||'Transitory' (ক্ষণস্থায়ী) is opposite of:|Permanent~Short-lived|Permanent
+43|168||The verb 'Succumb' (আত্মসমর্পণ) means:|Submit~Conquer|Submit
+43|169||Sporadic (বিক্ষিপ্ত) means:|Uniform~Scattered|Scattered
+43|170||Antonym of 'Sluggish' (অলস):|Animated~Slow|Animated
+43|171||Meaning of 'Scuttle' (পরিত্যাগ করা):|Abandon~Gossip|Abandon
+43|172||Meaning of 'Stanch' (বন্ধ করা বা থামানো):|To reinforce~Put an end to|Put an end to
+43|173||Which of the following is not a synonym for 'speculate' (অনুমান করা)?|Wonder~Abstain|Abstain
+43|174||Antonym of 'Spurious' (কৃত্রিম):|Fantastic~Genuine|Genuine
+43|175||Antonym of 'Turbulence' (অশান্তি):|Tranquility~Rupture|Tranquility
+43|176||Synonym of 'Tenacious' (দৃঢ়) is:|Firm~Slippery|Firm
+43|177||Synonym of 'Tacit' (মৌন):|Implicit~Open|Implicit
+43|178||The proposal was tentative (অস্থায়ী). It means, the proposal was:|Indefinite~Definite|Indefinite
+43|179||'Subterfuge' (কৌশল) means:|Cunning~Trickery|Trickery
+43|180||'Squander' (অপব্যয়) means:|Solve~Waste|Waste
+43|181||Synonym of sanguine (আশাবাদী):|Optimistic~Pessimistic|Optimistic
+43|182||Synonym of truce (যুদ্ধবিরতি):|Trifle~Ceasefire|Ceasefire
+43|183||What are the salient features of the new scheme?|Main~Minor|Main
+43|184||Antonym of 'Tangible' (বাস্তব):|Concrete~Abstract|Abstract
+43|185||Antonym of SAGE (মহাজ্ঞানী):|Ignorant~Vulgar|Ignorant
+43|186||Synonym of 'shun' (পরিত্যাগ করা বা এড়িয়ে চলা):|Avoid~Valid|Avoid
+43|187||Synonym of the word 'scrupulous':|Wicked~Careful|Careful
+43|188||Antonym of 'superficial' (ভাসা-ভাসা):|Profound~Sufficient|Profound
+43|189||In comparison to the history of the world, human life is very transient (ক্ষণস্থায়ী). Synonym of 'transient':|poignant~short-lived|short-lived
+43|190||'Venerate' (সম্মান) means:|Defame~Respect|Respect
+43|191||Antonym of 'vulnerable' (দুর্বল/ভেদ্য):|Protected~Destructive|Protected
+43|192||Antonym of 'Viable' (কার্যকর):|Possible~Impracticable|Impracticable
+43|193||Synonym for 'Vigorous' (সক্রিয় শক্তিসম্পন্ন):|Important and necessary~Strong and energetic|Strong and energetic
+43|194||Proper antonym for 'Waver' (নড়বড়ে):|Determine~Develop|Determine
+43|195||Antonym of 'withdraw' (প্রত্যাহার):|Interfere~Impose|Impose
+43|196||'Versatile' means:|Inept~Multitalented|Multitalented
+43|197||Synonym of 'zealous' (উৎসাহী):|Ardent~Apathetic|Ardent
+43|198||Antonym for 'Vague' (অস্পষ্ট):|Clear~Confusing|Clear
+43|199||Synonym of 'Vigilant' (সতর্ক):|Wicked~Watchful|Watchful
+43|200||Antonym of 'Zenith' (চূড়া):|Top~Lowest point|Lowest point

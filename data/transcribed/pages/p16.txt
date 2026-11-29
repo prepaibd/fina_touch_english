@@ -1,0 +1,20 @@
+20|1||"The villagers believed that he was an honest leader." Passive form of this sentence is ___.||He was believed to be an honest leader.
+20|8||Identify the correct passive form: "People thought that the despot was corrupt".||The despot was thought to be corrupt. / It was thought that the despot was corrupt.
+20|9||Nobody trusts a traitor. (Change the voice)||A traitor is not trusted by anybody.
+20|10||That house has not been lived in for years. (Change the voice)||Nobody has lived in that house for years.
+20|11||People always remember the patriots. (Change the voice)||The patriots are always remembered.
+20|12||She was criticized for her failure. (Change the voice)||Everybody criticized her for her failure.
+20|13||Somebody will clean the office tomorrow. (Change the voice)||The office will be cleaned tomorrow.
+20|14||The hut was burnt to ashes. (Change the voice)||Fire burnt the hut to ashes.
+20|15||He did not give up the fight even though he was badly bruised. (Change the voice)||The fight was not given up by him even though he was badly bruised.
+20|16||"Experts believe that climate change is real." Passive form of this sentence is ___.||It is believed that climate change is real.
+20|19||You must shut these doors. (Change the voice)||These doors must be shut.|Modal থাকলে modal + be + V3।
+20|20||A lion may be helped even by a little mouse. (Change the voice)||Even a little mouse may help a lion.
+20|21||He is going to open a shop. (Change the voice)||A shop is going to be opened by him.
+20|22||You have to admit this. (Change the voice)||This has to be admitted by you.
+20|24||It is impossible to do this. (Change the voice)||This is impossible to be done.
+20|26||He pleased us. (Change the voice)||We were pleased with him.|pleased এর পরে by নয়, with বসে।
+20|27||She played on the flute. (Change the voice)||The flute was played on by her.
+20|28||I know the fact. (Change the voice)||The fact is known to me.|known এর পরে to বসে।
+20|29||It is known to me how it was done by him. (Change the voice)||I know how he did it.
+20|30||Do you know them? (Change the voice)||Are they known to you?

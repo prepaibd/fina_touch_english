@@ -1,0 +1,18 @@
+# review_G: topic|number|reason
+38|1|Past exam answer was gave a good speech; book says made (both acceptable, give is more common)
+38|5|admit vs treat: both plausible, book answer admit
+38|24|Odd sentence; own country vs immigrants unclear, source possibly garbled
+38|26|Options missing; blank answer given as manners from
+39|4|Injure : Incapacitate relationship is vague (degree), debatable
+39|7|Pen : Ink vs Pond : Fish relationship is weak, debatable
+39|11|laws : policeman debatable (legislator would fit); butter : baker also weak
+39|12|Affluent : Improvement relationship unclear; source garbled
+39|17|Petrol : Car vs Horse : Cart is loose (fuel vs pulling animal)
+40|2|English answer garbled (will have to require to work); real exam option differs
+40|3|very grateful vs past exam very much grateful: both appear
+40|16|beyond my reach vs past exam beyond my ability
+40|27|Bangla says আমাদের, English says other men: source mismatch
+40|35|Bangla garbled; English They gave him as much as I (did) debatable
+40|52|Pen through the word is unnatural; strike out/cross out expected
+40|60|English lacks article: play an important role
+41|19|Eliot line is a simile (like a patient etherized), book says Personification

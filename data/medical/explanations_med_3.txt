@@ -1,0 +1,165 @@
+40|0|6|Artisan = কারিগর, অর্থাৎ হাতের কাজে দক্ষ ব্যক্তি (যেমন তাঁতি, কামার)। ‘শিল্পী’ বা ‘চিত্রকর’ হলো artist; দুটি শব্দ গুলিয়ে ফেলো না।
+40|1|6|‘সাধ্যের বাইরে’ = beyond one's ability; ability মানে সামর্থ্য। Reach মানে হাত বা নাগালের দূরত্ব, আর out of my function বা power এখানে স্বাভাবিক বাক্য নয়।
+40|2|2|‘পছন্দ করে না’ বর্তমানের সাধারণ কথা, তাই do not like; কর্তা People বসে। Did not হলে অতীত হয়ে যায়, আর ‘People are not liked by...’ বললে অর্থই উল্টে যায়।
+40|3|3|Congratulate কাউকে ‘তার সাফল্যের জন্য’ বোঝাতে congratulate + on বসে: I congratulate you on your success। বাকি option-এ in বা অন্য শব্দ বসানো ভুল।
+40|4|1|অতীতের নিয়মিত অভ্যাস বোঝাতে used to + verb-এর মূল রূপ (teach)। Taugh বানান ভুল, আর learn মানে শেখা, তাই ‘পড়ানো’ হয় teach।
+40|5|5|‘অবশ্যই করতে হবে’ বাধ্যবাধকতা বোঝায়, তাই must। Should মানে ‘উচিত’ (জোর কম), will মানে ‘করবে’ (ভবিষ্যৎ)।
+40|6|5|‘কারও মঙ্গল কামনা করা’ = wish somebody something: I wish you all success। Hope-এর পরে এভাবে ‘you all success’ বসে না।
+40|7|1|অতীতের অভ্যাস = used to + verb-এর মূল রূপ, তাই I used to go। Used to-এর পরে goes বসে না; আর am going বর্তমান চলমান কাল।
+40|8|6|মূল ডেটার চিহ্নিত উত্তর: very much grateful (জোর দিয়ে ‘বিশেষ কৃতজ্ঞ’)। তবে standard ইংরেজিতে I am much obliged to you বা very grateful বেশি চলে। (পরীক্ষায় চিহ্নিত উত্তরই লেখো।)
+40|9|5|‘করতে হয়’ বাধ্যবাধকতা, তাই have to; become = ‘হওয়া’। এই option-এ require বাড়তি, তবু বাকিগুলো (will have been working, make him) অর্থে আরও দূরে, তাই এটিই চিহ্নিত।
+40|10|6|এটি প্রবাদ: Where there is a will, there is a way। Will এখানে noun (ইচ্ছা), তাই আগে a বসে; ‘to will’ বা ‘no a’ ভুল। মনে রাখো: ইচ্ছা = will, উপায় = way।
+40|11|6|Pragmatic = বাস্তবধর্মী, বাস্তব অবস্থা বুঝে কাজ করে এমন (practical)। ‘মরীচিকা’ = mirage, তাই ওটি ফাঁদ option।
+40|12|6|‘শিক্ষার ভাষা’ = medium of education। বাক্যে কর্তা The medium, ক্রিয়া is, তাই ‘The medium of education in Dental College of our country is English’ সবচেয়ে স্বাভাবিক।
+40|13|2|‘পছন্দ করি না’ বর্তমান সাধারণ কাল (সাধারণ সত্য), তাই We do not like idle people। Did not অতীত বোঝায়, আর ‘are not liked’ বললে ভুল গঠন হয়।
+40|14|6|Fragrant = সুগন্ধি (সুবাস আছে এমন)। তাই The rose is a fragrant flower = গোলাপ সুগন্ধি ফুল। Fragrant দেখলে ‘fragrance = সুবাস’ মনে করো।
+40|15|6|Take someone to task = তিরস্কার করা। Task-এর সাথে to বসে, তাই took him to task। ‘to book’ নয়; bring to book মানে শাস্তি দেওয়া, আলাদা idiom।
+40|16|1|‘রবিবার হতে... হইতেছিল’ মানে অতীতের একটি সময় পর্যন্ত বৃষ্টি চলছিল, তাই Past Perfect Continuous (had been + ing) এবং ‘থেকে’ অর্থে since। From সময়ের শুরু বোঝাতে এখানে বসে না।
+40|17|6|প্রবাদ: Blessings are not valued till they are gone (যা থাকে তার কদর থাকে না, হারালে বোঝা যায়)। Teeth বা healthy teeth আক্ষরিক অনুবাদ, প্রবাদের ভাব নেই।
+40|18|6|‘আজ রাতে’ = tonight (একটি শব্দ)। Today night, this night বা present night ইংরেজিতে চলে না।
+40|19|6|‘ডাক্তার ডাকা’ = call in a doctor (প্রয়োজনে ডেকে আনা)। Call for মানে ‘চাওয়া/দাবি করা’, তাই doctor ডাকতে call in বসে এবং doctor-এর আগে a লাগে।
+40|20|5|‘করিয়ে নেওয়া’ (অন্যকে দিয়ে করানো) = have + কাজ + V3: I must have the work done। ‘I must do’ মানে নিজে করা, আর ‘must be done’ কর্তা উহ্য রাখে।
+40|21|6|‘তার পেশা কী?’ = What is he? (সে কী?) এটি পেশা জিজ্ঞাসা করে। What does he do? ও একই অর্থ। What does he does ভুল, কারণ does-এর পরে does বসে না।
+40|22|5|‘যদি রাজা হতাম’ অবাস্তব ইচ্ছা, তাই wish-এর পরে সব কর্তার সাথে were বসে: I wish I were a king। I was বা could be এখানে ভুল।
+40|23|7|‘কদাচিৎ’ = seldom (প্রায় কখনোই না)। Hardly-ও কাছাকাছি, তবে ‘কদাচিৎ আসে’ অর্থে seldom-ই চিহ্নিত। Ever বা casually অর্থ মেলে না।
+40|24|3|Part with = কোনো জিনিস হাতছাড়া করা। তাই Do not part with such a good pen। Part by বা separate from এখানে ভুল preposition (সম্বন্ধসূচক শব্দ)।
+40|25|6|মূল ডেটায় উত্তর চিহ্নিত নেই; সঠিক উত্তর: All is well that ends well (সব ভালো যার শেষ ভালো)। Options-এ ঠিক এই রূপ নেই; সবচেয়ে কাছের A (All well that ends well)। ends এবং is/are-এর ভুল বাকি option-এ বেশি।
+40|26|5|‘যেতে হবে’ বাধ্যবাধকতা, তাই have to go। ‘I must go’ আরও জোরালো (অবশ্যই)। I will go মানে শুধু ‘যাব’।
+40|27|6|এটি প্রবাদ: ‘এক হাতে তালি বাজে না’ (ঝগড়ায় দুজন লাগে)। Option A, B, C শব্দে শব্দে অনুবাদ, প্রবাদের মতো নয়।
+40|28|7|‘কদাচিৎ’ = seldom, নেতিবাচক অর্থের শব্দ, তাই seldom tells a lie (সত্যি কদাচিৎ মিথ্যা বলে)। Sometimes মানে মাঝে মাঝে, অর্থ আলাদা।
+40|29|7|Cannot but + verb = না করে পারি না: I cannot but go = আমি না গিয়ে পারি না। এটি cannot help + ing-এর সমান। ‘যাবই’ বা ‘যেতে পারি’ আক্ষরিক ভুল অর্থ।
+40|30|3|‘ক্ষতিকর’ = injurious to; তাই injurious to health। For, on, with এই adjective-এর সাথে বসে না।
+40|31|3|‘কারও উপর রাগ’ = angry with (ব্যক্তি); কোনো ঘটনা বা বস্তু হলে angry at/about। So Do not be angry with me।
+40|32|1|‘রবিবার হইতে বৃষ্টি হইতেছিল’ অতীত পর্যন্ত চলা কাজ, তাই Past Perfect Continuous (had been raining) + since Sunday। From সময় শুরু বোঝাতে এখানে চলে না।
+40|33|3|‘খেয়ে বাঁচা’ = live on (খাদ্যের ওপর নির্ভর করা)। তাই The cow lives on grass। Eating-এর সাথে lives লিখলে অর্থ ঠিক হয় না।
+40|34|6|প্রবাদ: Money begets money (begets = জন্ম দেয়)। Makes বা brings সাধারণ শব্দ; প্রবাদে begets-ই ব্যবহার হয়।
+40|35|6|মূল ডেটায় দুটি উত্তর চিহ্নিত (He is a blockhead; He is blockheaded)। বুদ্ধি মোটা = blockhead (বোকা)। Coarse headed বা thick intelligence আক্ষরিক অনুবাদ।
+40|36|8|বমি বমি ভাব = nausea; I feel nausea (বা nauseous)। ‘I am about to vomit’ মানে সত্যিই বমি করতে যাচ্ছি, অর্থ আলাদা।
+40|37|2|‘পছন্দ করি না’ = do not like (বর্তমান সাধারণ কাল), কর্তা We। Did not অতীত বোঝায়; আর ‘We are not liked’ ভুল voice।
+40|38|1|সূর্য ডোবার আগে কাজ শেষ হয়েছিল, দুই অতীত ঘটনার আগেরটি = Past Perfect (had worked)। Would have been working বা have been working এখানে মেলে না।
+40|39|8|‘তুমি কী খুঁজছ?’ = What are you looking for? (look for = খোঁজা)। বাকিগুলোতে ভুল: live within village (in হবে), I give (gave হবে), does you (do you হবে)।
+40|40|6|‘বতর’ = সময়, উপযুক্ত সময় (due time)। ‘বতর’ শব্দের এই অর্থ মুখস্থ রাখো; বাকি option-এর অর্থ আলাদা।
+40|41|6|‘প্রতিমাননা’ = সম্মান জানানো = homage (শ্রদ্ধা)। Homage শ্রদ্ধাঞ্জলি বোঝাতেও আসে। বাকি শব্দগুলোর অর্থ মেলে না।
+40|42|8|Gopdanga-র বাক্যে I live in ঠিক (গ্রাম বা শহরে in)। বাকি তিনটিতে ভুল: ‘was kill’ (killed হবে), ‘The cat jump’ (jumped হবে), আর ‘leg of a broken chair’-এ article মিসিং।
+40|43|6|‘ধূমড়ী’ = strumpet (বারাঙ্গনা)। Nebulous = অস্পষ্ট, hullabaloo = হৈচৈ, hideous = কুৎসিত। এটি শুধু মুখস্থ শব্দার্থ।
+40|44|6|Disastrously = দুর্ভাগ্যজনকভাবে/ভয়ংকরভাবে। Harshly = কর্কশভাবে, amorous = প্রণয়শীল, loving = স্নেহশীল, তাই বাকি জোড়া ভুল।
+40|45|1|‘দুই বছর দেখি নাই’ এখনও চলছে এমন কাজ, তাই Present Perfect (have not seen), দেখি নাই-এর V3 হলো seen। ব্যক্তি বোঝাতে whom এবং ‘see’ ভুল।
+40|46|6|Drone = নিষ্কর্মা লোক (মৌমাছির কর্মহীন পুরুষ)। Droll = অদ্ভুত বা মজাদার, dropsy = শোথ রোগ, dromedary = এক কুঁজওয়ালা উট; তাই বাকি জোড়া ভুল।
+40|47|3|মূল ডেটার চিহ্নিত উত্তর D (in the map)। তবে সাধারণত ‘on the map’ বলা হয়, আর memorable event একবচন। (চিহ্নিতটি লেখো, কিন্তু B-এ on আছে বলে বিষয়টি দ্বিধাপূর্ণ।)
+40|48|6|Tyrannise = অত্যাচার করা (tyrant = স্বৈরাচারী শাসক)। Tremble = কাঁপা, proficient = পারদর্শী, indignant = ক্ষুব্ধ, তাই বাকি জোড়া ভুল।
+40|49|4|ভাই-বোন বহুবচন: brothers and sisters, কর্তা The boy একবচন তাই seems। ‘He seem’ বা ‘brother’ একবচন ভুল।
+40|50|1|‘ঘৃণা করতেন’ অতীতের কথা, তাই hated এবং that was work। Hates বা ‘that is’ বর্তমান কাল, আর hate-এর সাথে was মিলে না।
+40|51|6|Exorcise = মন্ত্রের সাহায্যে ভূত তাড়ানো, তাই ‘প্রয়োগ গ্রহণ’ ভুল। Emigrate = দেশত্যাগ, envious = ঈর্ষাপরায়ণ, exhort = উৎসাহিত করা সঠিক।
+40|52|1|‘অন্যেরা’ বহুবচন, তাই other men (other man ভুল) এবং have got out of bed। ‘a large quantity’-তে article a দরকার, B-তে তা নেই; আর A ও D-তে other man ভুল।
+40|53|1|মূল ডেটার চিহ্নিত উত্তর D (had fallen)। ভবিষ্যতের কথায় will look ঠিক; তবে সাধারণত when-clause-এ have fallen বসে (option B)। এই বিষয়টি দ্বিধাপূর্ণ।
+40|54|4|‘পাঁচ বছর বয়সের’ বিশেষণ = five-year-old (year একবচন)। Cannot-এর পরে verb-এর মূল রূপ live বসে; living বা lives ভুল।
+40|55|8|বিনীত অনুরোধ বোঝাতে Would you grant me...। ‘Would you granted’ ভুল (would-এর পরে মূল verb), আর thousands ভুল কারণ five thousand-এ s হয় না।
+40|56|1|সূর্য ডোবার আগেই কাজ শেষ = Past Perfect (had worked)। Had been working চলমান কাজ বোঝায়, যা এখানে নয়।
+40|57|6|‘অগ্রগণ্য’ বোঝাতে adjective হিসেবে salient (বিশিষ্ট, প্রধান)। Signalize একটি verb, আর obviousness noun।
+40|58|6|Ancestor = আদি পূর্বসূরি (এখানে আদি সংস্করণ)। Descendent মানে বংশধর, আর aricestor/Mthmatician/ture বানান ভুল, তাই B শুদ্ধ।
+40|59|1|‘সকাল থেকে হচ্ছে’ = Present Perfect Continuous (has been + ing) + since। গুড়ি গুড়ি বৃষ্টি = drizzle। It is drizzling since... ভুল, কারণ since-এর সাথে is চলে না।
+40|60|4|While-এর পরে ing বসে (While eating)। To-এর পরে verb-এর মূল রূপ satisfy, আর should-এর পরে bear। Satisfies বা eat ভুল।
+40|61|4|‘কোনো মানুষ’ = No man; এটি মূল ডেটার চিহ্নিত। No one বা nobody-ও চলে, তবে ‘মানুষ’ শব্দ থাকায় No man চিহ্নিত।
+40|62|3|‘পৌঁছাতে সময় লাগে’ = It takes + সময় + to get to। Get to = পৌঁছানো, যা চিহ্নিত উত্তরে আছে। Go to মানে যাওয়া, আর ‘one hour is required’ কম স্বাভাবিক।
+40|63|1|‘দিয়েছিলাম/দিয়েছিল’ অতীতের কথা, তাই gave (Past Indefinite)। Given বা have given ভুল গঠন, আর give বর্তমান।
+40|64|6|‘মারা যায়’ বর্তমানের সাধারণ সত্য, তাই die (died নয়); die of disease। এই প্রশ্নে A এবং C একই, চিহ্নিত C; D-তে advance ভুল।
+40|65|3|Besides = ছাড়াও/এছাড়া; beside = পাশে। তাই Besides these books I have many other books। ‘many book’ বহুবচন হয় না।
+40|66|3|‘পূর্বে/পূর্ব দিকে’ বোঝাতে to the east of ব্যবহার হয়। On the east বা in the east অন্য ভাব দেয়। Science Laboratory-র আগে The বসে।
+40|67|6|‘ছেড়ে দেওয়া’ = give up; ‘আর দেরি না করে’ = without delay। Gave up ভুল কারণ should-এর পরে মূল verb আসে।
+40|68|5|‘না করতেই’ = No sooner had + কর্তা + V3 + than: No sooner had he aimed... than it flew। As soon as-এর সাথে than বসে না।
+40|69|6|মূল ডেটায় দুটি উত্তর চিহ্নিত (C এবং D)। ‘যেহেতু’ = as/since, তাই As he was ill... এবং Since he was ill... দুটোই ঠিক।
+40|70|6|Lend = ধার দেওয়া (অতীত lent)। ‘a friend of mine’ = আমার একজন বন্ধু। ‘one of my friend’ ভুল, কারণ one of-এর পরে বহুবচন আসে।
+40|71|2|‘পছন্দ করি না’ = do not like, নেতিবাচক বাক্যে do/does/did লাগে। Did not অতীত বোঝায়, আর ‘are not liked’ ভুল voice।
+40|72|6|প্রবাদ: Honesty is the best policy। Best = সর্বোৎকৃষ্ট, policy = নীতি; better, virtue বা good প্রবাদের শব্দ নয়।
+40|73|4|Coward গণনাযোগ্য noun (জন বোঝায়), তাই আগে a বসে: I know Ameer is a coward। ‘ভীরু’ বর্তমান কথা, তাই is।
+40|74|4|‘কী ধরনের মানুষ’ = What kind of man, এখানে kind of-এর পরে a বসে না। প্রশ্নে are you আগে আসে (What kind of man are you?)।
+40|75|4|The + adjective (The rich) বহুবচন অর্থ দেয়, তাই verb হবে are। ‘The rich is’ ভুল।
+40|76|6|মূল ডেটার চিহ্নিত উত্তর I am very much grateful to you। তবে standard ইংরেজিতে ‘much obliged’ বা ‘very grateful’ বেশি চলে। বিষয়টি দ্বিধাপূর্ণ।
+40|77|5|‘যদি থাকত’ অবাস্তব ইচ্ছা, তাই ‘Had I the wings of a bird!’ (if বাদ দিয়ে Had আগে)। ‘I wish I had’-ও ঠিক বাক্য; তবে চিহ্নিত উত্তর D।
+40|78|5|‘মনে হয় সব জানে’ = as if he knew everything (as if-এর পরে অবাস্তব তুলনা, তাই past form)। ‘like he knows’ কথ্য রূপ, পরীক্ষায় ভুল ধরা হয়।
+40|79|6|Walking towards the east, I found the house। এখানে ‘ঘুরে’ অর্থে participle (ing যুক্ত অংশ) বসে; এটি চিহ্নিত উত্তর।
+44|0|2|শুদ্ধ বানান Accommodate: দুটি c এবং দুটি m (acc + omm + odate)। মনে রাখো: ‘দুই c, দুই m’।
+44|1|2|শুদ্ধ বানান Exaggerate: দুটি g, একটি r (ex + agg + erate)। Exagerate বা Exagerrate-এ g/r ভুল।
+44|2|10|শুদ্ধ বানান lascivious (কামুক)। Instability, kindergarten, lantern-এর শুদ্ধ রূপ instability, kindergarten, lantern।
+44|3|1|শুদ্ধ বানান renaissance (নবজাগরণ): ren + ais + sance, দুটি s। Reneissance বা renaisance-এ বানান ভুল।
+44|4|10|ভুল বানান symetery; শুদ্ধ symmetry (প্রতিসাম্য), দুটি m। প্রশ্নে ভুল বানান খুঁজতে বলা হয়েছে।
+44|5|7|শুদ্ধ বানান rendezvous (মিলনস্থান, ফরাসি শব্দ)। বাকি তিনটি বানান ভুল; ফরাসি শব্দ মুখস্থ রাখো।
+44|6|6|Supersede = বাতিল করে স্থান নেওয়া। এটি একমাত্র শব্দ যা -sede দিয়ে শেষ, supercede ভুল। Cede/ceed আলাদা নিয়ম।
+44|7|10|শুদ্ধ বানান onomatopoeia (ধ্বনিসদৃশ শব্দ)। Onomato + poeia; অন্য বানানে poeia বা onomato অংশ ভুল।
+44|8|2|শুদ্ধ বানান questionnaire (প্রশ্নমালা), দুটি n এবং শেষে -aire। অন্য বানানে n বা শেষ অংশ ভুল।
+44|9|1|শুদ্ধ বানান sovereignty (সার্বভৌমত্ব): sover + eign + ty। Eign অংশ লক্ষ করো, বাকিগুলোতে ভুল।
+44|10|7|শুদ্ধ বানান entrepreneur (উদ্যোক্তা, ফরাসি শব্দ): entre + pre + neur। বাকি বানানে শেষ অংশ ভুল।
+44|11|7|শুদ্ধ বানান Encyclopaedia (British), আমেরিকান বানান encyclopedia। এখানে দেওয়া options-এর মধ্যে এটিই শুদ্ধ। C আর y লক্ষ করো।
+44|12|2|শুদ্ধ বানান millennium: দুটি l এবং দুটি n (mill + enn + ium)। অন্যগুলোতে l বা n কম।
+44|13|10|শুদ্ধ বানান nectar (ফুলের মধু)। Nectre বা nacter ভুল; শেষে -ar।
+44|14|2|শুদ্ধ বানান aborigines (আদিবাসী): ab + orig + ines। বাকি বানানে ‘b’ বা ‘n’ ডবল করা ভুল।
+44|15|10|ভুল বানান seperate; শুদ্ধ separate (মাঝে -par-)। Committee, receive, psychology তিনটিই শুদ্ধ।
+44|16|10|শুদ্ধ বানান separate; মনে রাখো ‘a rat’ আছে (sep-a-rate)। Seperate এ ভুল হয় বেশি।
+44|17|10|শুদ্ধ বানান lieutenant; উচ্চারণ ‘লেফটেন্যান্ট’ হলেও লেখায় lieu আছে। Lie + u + tenant ভাঙলে মনে রাখা সহজ।
+44|18|2|শুদ্ধ বানান excessive (অতিরিক্ত): ex + cess + ive; একটি c-এর পরে দুটি s। বাকি বানানে c বা s ভুল।
+45|0|12|From the horse's mouth = সরাসরি নির্ভরযোগ্য সূত্র থেকে। ঘোড়া নয়, উৎসটাই আসল (authentic source)।
+45|1|11|Take someone to task = তিরস্কার করা; task-এর আগে to বসে। For পরে কারণ বোঝায় (for his negligence), তাই gap-এ to।
+45|2|9|Beat around the bush = আসল কথা এড়িয়ে ঘুরিয়ে বলা। মনে রাখো: ঝোপ ঘিরে পিটিয়ে আসল জায়গায় যায় না।
+45|3|7|Pull one's socks up = আরও ভালোভাবে চেষ্টা করা। Call it a day = কাজ বন্ধ করা, আর face the music = পরিণতি মেনে নেওয়া; তাই চিহ্নিত উত্তর pulled the socks up।
+45|4|12|A gala day = উৎসবের দিন। Gala মানে উৎসব বা আনন্দ অনুষ্ঠান।
+45|5|11|Take one to task = তিরস্কার করা (reprimand)। Flatter মানে তোষামোদ করা, praise মানে প্রশংসা, তাই উল্টো।
+45|6|12|Call it a day = আজকের মতো কাজ শেষ করা (finish work)। Spend, open বা fix appointment-এর সাথে অর্থ মেলে না।
+45|7|8|Keep your chin up = কঠিন সময়েও সাহস ও হাসিখুশি রাখা। মনে রাখো: মাথা উঁচু রাখো, মন খারাপ কোরো না।
+45|8|11|To play fair = সৎভাবে খেলা বা কাজ করা, ঠকবাজি না করা (avoid cheating)। Fair = ন্যায্য।
+45|9|7|Carry the day = জয়লাভ করা (win)। Defeat বা lose উল্টো অর্থ।
+45|10|7|Out of the woods = বিপদ কেটে গেছে (free from difficulties)। Out of jungle আক্ষরিক অনুবাদ, ভুল।
+45|11|9|Read between the lines = লেখার ভেতরের লুকানো অর্থ বোঝা। চিহ্নিত উত্তর understand the inner meaning; B-ও কাছাকাছি, তাই বিষয়টি দ্বিধাপূর্ণ।
+45|12|7|Pull out all the stops = সর্বশক্তি দিয়ে চেষ্টা করা। বাক্যে ‘almost finished... take it easy’ তার বিপরীত ভাব দেয়, তাই এই বাক্যে phrase-টি ভুল। বাকি তিনটি বাক্যে phrase ঠিক।
+45|13|10|Achilles' heel = দুর্বল জায়গা, যেখানে আঘাত করা সহজ (vulnerable)। গ্রিক বীর অ্যাকিলিসের পায়ের গোড়ালিই একমাত্র দুর্বল জায়গা ছিল।
+45|14|9|Hold water = যুক্তি টিকে যাওয়া, পরীক্ষায় উতরানো (bear examination)। Keep, drink বা store water আক্ষরিক অনুবাদ।
+45|15|11|Take one to task = তিরস্কার করা (rebuke)। Praise বা flatter উল্টো অর্থ।
+45|16|8|To fight shy of = কোনো কিছু এড়িয়ে চলা (avoid)। ‘Shy’ মানে সংকোচ, তাই এড়িয়ে যাওয়া।
+45|17|10|Without issue = সন্তানহীন (childless)। এখানে issue মানে সন্তান।
+45|18|5|White elephant = খরচবহুল অথচ কাজে লাগে না এমন জিনিস। সাদা হাতি পোষা ব্যয়বহুল, তাই এই ভাব।
+45|19|12|Footloose and fancy-free = বন্ধনহীন, নিজের ইচ্ছামতো আনন্দ করতে স্বাধীন। প্রশ্নে ‘Food’ ছাপার ভুল (foot হবে)।
+45|20|8|মূল ডেটার চিহ্নিত উত্তর cold shoulder। তবে ‘বিপদ এলে ভয় পাওয়া’ বোঝাতে cold feet বেশি মানানসই; options-এ ‘Cold feel’ ছাপার ভুল হতে পারে।
+45|21|10|Blockhead = বোকা, নির্বোধ। Block (কাঠের গুঁড়ি) + head; মাথা কাঠের মতো, তাই foolish।
+45|22|10|Head in the clouds = বাস্তবতা ভুলে কল্পনায় থাকা, দিবাস্বপ্নদ্রষ্টা (day dreamer)। Aviator মানে বিমানচালক, আক্ষরিক ফাঁদ।
+45|23|12|মূল ডেটায় In the twinkling of an eye : Eventually চিহ্নিত। আসলে twinkling of an eye = চোখের পলকে (খুব দ্রুত), eventually নয়। Piece of cake = খুব সহজ কাজ। Option-টি দ্বিধাপূর্ণ।
+45|24|5|Square meal = পুষ্টিকর, পেট ভরা খাবার। বাকিগুলো ভুল: straight and narrow = সৎ পথ, take a dive = ইচ্ছে করে হারা, under the water = ডুবে থাকা।
+45|25|8|In the pink = সুস্থ ও ভালো অবস্থায়। Lock and load = প্রস্তুত হও (less prepared নয়), loose cannon = অনিয়ন্ত্রিত বিপজ্জনক ব্যক্তি।
+45|26|5|Square meal = পুষ্টিকর খাবার (a good, full meal)। Take a dive, straight and narrow এবং under the water-এর অর্থ এখানে ভুল দেওয়া আছে।
+45|27|12|Knock on wood = কাঠে টোকা দিয়ে ভালো ভাগ্য আশা করা (ভাগ্য সুপ্রসন্ন হলে)। Pass the buck = দায় অন্যের ঘাড়ে চাপানো, তাই বাকি Bangla ভুল।
+45|28|8|মূল ডেটার চিহ্নিত উত্তর By the short hairs : অস্বস্তি। তবে By the short hairs সাধারণত ‘পুরো নিয়ন্ত্রণে’ বোঝায়। At the end of my rope = ধৈর্যের শেষ প্রান্তে। বিষয়টি দ্বিধাপূর্ণ।
+45|29|10|A rare bird = বিরল, ব্যতিক্রমী মানুষ। বাকি জোড়া ভুল: twinkling of an eye = চোখের পলকে, piece of cake = খুব সহজ।
+45|30|12|Take a back seat = কম গুরুত্ব নিয়ে পেছনে থাকা। A bag of bones = খুব রোগা মানুষ, armed to the teeth = পুরোপুরি অস্ত্রসজ্জিত।
+45|31|9|Hold water = যুক্তি পরীক্ষায় টিকে যাওয়া (bear examination)। Store water আক্ষরিক অর্থ, ভুল।
+45|32|10|Head in the clouds = কল্পনায় ডুবে থাকা, আকাশকুসুম ভাবা (day dreamer)। Proud বা useless অর্থ নয়।
+45|33|9|Read between the lines = লেখার লুকানো অর্থ বোঝা, ‘official formalities’ নয়। তাই ভুল জোড়া এটিই। By fits and starts = থেমে থেমে, chip of the old block = বাবার মতো ছেলে, head and ears = পুরোপুরি।
+45|34|11|‘শাস্তি দেওয়া’ = bring to book। Bring to light = প্রকাশ করা। বাকি দুটি বানানো phrase।
+45|35|8|With open arms = আন্তরিকভাবে, সাদরে (warmly)। বাহু খুলে স্বাগত জানানোর ছবি মনে রাখো।
+45|36|12|Hard and fast = কঠোরভাবে নির্দিষ্ট, বদলানো যায় না এমন (fixed)। Hard and fast rule = অপরিবর্তনীয় নিয়ম।
+46|0|13|Made up of = গঠিত (দল বা অংশ নিয়ে)। The team is made up of eleven players। Made by মানে কেউ তৈরি করেছে, আর made of সাধারণত উপাদান (কাঠ দিয়ে তৈরি) বোঝায়।
+46|1|2|Make out = কষ্ট করে বোঝা বা চিনতে পারা। কুয়াশায় সংকেত অস্পষ্ট, তাই recognize।
+46|2|12|Give away = বিনামূল্যে দিয়ে দেওয়া, দান করা (donate)। Spoil, lose, throw অন্য অর্থ।
+46|3|3|Extinguish = নিভিয়ে ফেলা; put out-ও একই অর্থ (আগুন বা বাতি নেভানো)। Put on = পরা বা চালু করা, put up = তোলা বা থাকতে দেওয়া।
+46|4|12|Pass oneself off as = নিজেকে অন্য কিছু বলে চালিয়ে দেওয়া, ভান করা (pretended to be)। ‘was regarded’ অন্যরা ভাবে, নিজে ভান করে না।
+46|5|3|Cut down = কমানো (expenditure কমাতে)। Cut off = কেটে ফেলা বা বন্ধ করা, cut up = টুকরো করা, cut out = বাদ দেওয়া।
+46|6|2|Look up = অভিধান বা তালিকায় শব্দ খোঁজা। Look after = দেখাশোনা করা, look over = পরীক্ষা করা, look to = ভরসা করা।
+46|7|2|Make out = বুঝতে পারা (এখানে হাতের লেখা পড়তে পারা)। ‘Make up’ = উদ্ভাবন বা মিটমাট, ‘make for’ = এগোনো।
+46|8|11|Run down = দুর্বল, ক্লান্ত দেখানো (বিপর্যস্ত)। Look run down = ক্লান্ত দেখাচ্ছে। Run after = পেছনে ছোটা, run into = হঠাৎ দেখা হওয়া।
+46|9|8|Bring about = ঘটানো, সৃষ্টি করা। Bring down = কমানো, bring in = আয় করা, bring up = লালন-পালন করা; সেগুলো ‘ঘটানো’ নয়।
+46|10|9|Come by = কিছু পাওয়া বা হাতে আসা (How did you come by this picture?)। Come across = হঠাৎ দেখা পাওয়া, come about = ঘটা।
+46|11|9|Catch up with = নাগাল ধরা, সমান হওয়া। বাকি বাক্যে catch up, casting off বা cast about ভুল অর্থে বসেছে; ‘catch at a straw’ হবে।
+46|12|12|The president gave away the prizes = পুরস্কার বিতরণ করল। Give away = বিলি বা দান করা। বাকিগুলোতে give off, give in, give out-এর ব্যবহার ভুল।
+46|13|8|Bring down = নত করা, নামিয়ে আনা, কমানো। Bring about = ঘটানো (প্রকাশ নয়), bring out = প্রকাশ করা, bring up = লালন করা বা তোলা।
+46|14|9|Blow away = উড়িয়ে নিয়ে যাওয়া। গাছ বাতাসে উড়ে যাওয়া বোঝাতে blown away। Blow up = বিস্ফোরণ, blow off = ফুঁ দিয়ে সরানো।
+46|15|11|Hold back = গোপন রাখা, চেপে যাওয়া। ‘You need not hold back the secret’ = রহস্য লুকাতে হবে না। Hold off = দূরে রাখা বা বিলম্ব করা।
+47|0|9|সঠিক প্রবাদ: All is well that ends well। কর্তা All-এর সাথে is, আর ‘that’ যার কর্তা একবচন তাই ends (End well নয়)।
+47|1|2|To carry coals to Newcastle = তেলা মাথায় তেল দেওয়া (যার আছে তাকেই আরও দেওয়া)। বাকি জোড়া অন্য প্রবাদের অর্থ: add fuel to the fire = আগুনে ঘি ঢালা, strike while hot = লোহা গরম থাকতে পেটানো।
+48|0|2|ঋণ শোধে অক্ষম = bankrupt (দেউলিয়া)। Miser = কৃপণ, cheat = প্রতারক, poor = গরিব।
+48|1|4|প্রাচীন সভ্যতার অধ্যয়ন = archaeology (প্রত্নতত্ত্ব)। Anthropology = মানুষ ও সমাজের বিজ্ঞান, anthology = কবিতা সংকলন।
+48|2|2|সুখে-দুঃখে নির্বিকার = stoic। Ascetic = কৃচ্ছ্রসাধক, hermit = নির্জনবাসী সন্ন্যাসী, saint = সাধু।
+48|3|9|পবিত্র বিষয়ে অশ্রদ্ধা কথা = blasphemy (ধর্মনিন্দা)। Heresy = ধর্মবিরোধী মত, atheism = নাস্তিকতা, apostasy = ধর্মত্যাগ।
+48|4|5|দেশের বিশৃঙ্খলা = anarchy (অরাজকতা)। -archy মানে শাসন, an- মানে নেই, অর্থাৎ শাসন নেই। Monarchy = রাজতন্ত্র, oligarchy = গুটিকয়ের শাসন।
+48|5|4|ভাষা-শিক্ষক বা ভাষাবিদ = philologist (ভাষাতত্ত্ববিদ)। Misogynist = নারীবিদ্বেষী, misologist = যুক্তিবিদ্বেষী, bibliophile = বইপ্রেমী।
+48|6|9|ব্যাখ্যা করা যায় না এমন = inexplicable (in + explain)। Inexpressible = বর্ণনা করা যায় না, incredible = অবিশ্বাস্য, inexplicit = অস্পষ্ট।
+48|7|9|বার্ধক্যে বুদ্ধিভ্রংশ = dotage। Imbecility = মানসিক দুর্বলতা (বয়স নয়), superannuation = বয়সের কারণে অবসর।
+48|8|9|নিজের জীবনের কাহিনি নিজে লেখা = autobiography (আত্মজীবনী)। Biography = অন্যের জীবনী, diary = দৈনিক লেখা, chronicle = ঘটনাপঞ্জি।
+48|9|10|One leaving his native country to settle in another = অভিবাসী (emigrant)। বাকিতে অর্থ মেলে না: ‘সর্বজ্ঞ’ = omniscient (anonymous নয়), ‘অলৌকিক’ = supernatural (monotonous নয়)।
+48|10|9|Polyglot = বহুভাষাবিদ (poly = অনেক, glot = ভাষা)। বাকি জোড়া ভুল: pretender ≠ প্রতিজ্ঞাকারী, aviary ≠ মহাফেজখানা, courier ≠ ভবিষ্যৎবক্তা।

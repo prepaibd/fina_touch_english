@@ -1,0 +1,15 @@
+[
+["p","The teacher along with the students ------ present.",["is","are","were","have been"],0,"along with-এর আগের noun (teacher) অনুযায়ী verb: is। 📘 নিয়ম ১"],
+["b","Neither Rahim nor his friends ------ present.",["is","are","was","has been"],1,"Neither...nor-এ verb পরের subject (friends) অনুযায়ী: are। 📘 নিয়ম ২"],
+["r","Each of the boys ------ a prize.",["get","gets","have got","were getting"],1,"Each of + plural noun-এর verb singular: gets। 📘 নিয়ম ৩"],
+["p","Two-thirds of the land ------ under water.",["is","are","were","have been"],0,"Fraction of + uncountable (land) → singular verb। 📘 নিয়ম ৪"],
+["b","Two-thirds of the students ------ absent.",["is","are","was","has"],1,"Fraction of + plural noun → plural verb। 📘 নিয়ম ৪"],
+["r","Bread and butter ------ my favourite breakfast.",["are","is","were","have"],1,"দুটি জিনিস মিলে একটি বিষয় হলে singular verb। 📘 নিয়ম ৫"],
+["p","The news ------ true.",["are","is","were","have been"],1,"news দেখতে plural, কিন্তু singular। 📘 নিয়ম ৬"],
+["b","Fifty kilometres ------ a long distance.",["are","is","were","have"],1,"দূরত্ব, সময়, টাকার পরিমাণ singular। 📘 নিয়ম ৬"],
+["r","The number of students ------ increasing.",["is","are","were","have"],0,"The number of → singular। (A number of → plural।) 📘 নিয়ম ৭"],
+["p","A number of students ------ absent.",["is","are","has","was"],1,"A number of = অনেক, plural verb। 📘 নিয়ম ৭"],
+["b","The poor ------ always suffering.",["is","are","has been","was"],1,"the + adjective plural অর্থ, plural verb। 📘 নিয়ম ৭"],
+["r","Many a student ------ failed.",["have","has","are","were"],1,"Many a + singular noun, verb singular। 📘 নিয়ম ৩"],
+["p","Mathematics ------ my favourite subject.",["are","is","were","have"],1,"বিষয়ের নাম (-ics) singular। 📘 নিয়ম ৯"]
+]

@@ -1,0 +1,30 @@
+43|6||The synonym of 'altitude' (উচ্চতা) is:|Height~Width|Height
+43|7||Which word is similar to 'appal' (আতঙ্কিত করা)?|Dismay~Solicit|Dismay
+43|8||A chart was appended to the report. Here 'appended' (সংযোজিত) means:|Joined~Shortened|Joined
+43|9||The new offer of job was alluring. Here 'alluring' (লোভনীয়) means:|Unexpected~Tempting|Tempting
+43|10||What does the word 'amicable' (শান্তিপূর্ণ) mean?|Hostile~Friendly|Friendly
+43|11||Choose the correct synonym of 'annihilate' (ধ্বংস করা):|Inhale~Destroy|Destroy
+43|12||Sweet are the uses of adversity. Here 'adversity' (প্রতিকূলতা) means:|Uncertainty~Difficulty|Difficulty
+43|13||Which of the following is an antonym of 'amalgamate' (একত্রিত করা)?|Segregate~Generate|Segregate
+43|14||Choose the word that is most nearly opposite in meaning to the word ASSUAGE (উপশম করা):|Inflame~Conciliate|Inflame
+43|17||The antonym of 'boisterous' (হৈচৈপূর্ণ) is:|Quiet~Cheerful|Quiet
+43|18||The word 'Bounty' (উদারতা) is closest in meaning to:|Generosity~Familiar|Generosity
+43|19||What is the meaning of the word 'Belated' (বিলম্বিত)?|Offhand~Tardy|Tardy
+43|20||The word 'Brittle' (ভঙ্গুর) means:|Enduring~Fragile|Fragile
+43|21||Choose the correct synonym of the word 'Benevolent' (উদার):|Generous~Timid|Generous
+43|22||The antonym of the word 'Barren' (অনুর্বর) is:|Sterile~Fertile|Fertile
+43|23||The synonym of 'belligerent' (যুদ্ধরত) is:|Hostile~Friendly|Hostile
+43|24||BIASED (পক্ষপাতদুষ্ট): Antonym?|Neutral~Nepotism|Neutral
+43|26||A synonym of 'crepuscular' is:|nocturnal~twilit|twilit
+43|27||The antonym of 'concise' is ___.|Verbose~Precise|Verbose
+43|33||The antonym of the word 'Cynical' (নিষ্ঠুর) is:|Gullible~brutal|Gullible
+43|34||What is the synonym of 'Competent' (দক্ষ)?|Capable~Prudent|Capable
+43|35||Choose the antonym of 'controversy':|unanimity~dispute|unanimity
+43|36||The synonym of 'conspicuous' (স্পষ্ট) is:|Noticeable~Complex|Noticeable
+43|37||A congenial (সহজাত) work environment enables workers to perform better. The antonym of the underlined word is:|friendly~hostile|hostile
+43|38||The antonym of 'Clandestine' (গোপন) is:|Revealed~Secret|Revealed
+43|39||The meaning of the word 'comprehension' (অনুধাবন) is:|Misperceptions~Understanding|Understanding
+43|40||The word 'Camouflage' (ছদ্মবেশ) means:|Disguise~Dangerous|Disguise
+43|41||Meaning of 'Conjecture' (অনুমান) is related to:|Continuity~Guess|Guess
+43|42||The antonym of 'Colossal' (বিশাল) is:|Gigantic~Tiny|Tiny
+43|43||Synonym of the word 'consolidate' (কঠিন বা দৃঢ় করা) is:|Strengthen~Liberal|Strengthen

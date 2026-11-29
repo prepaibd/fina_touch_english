@@ -1,0 +1,41 @@
+38|10||Psychologists conclude that our childhood experiences often have a strong influence on the way we ___ the world later in life.|perceive~anticipate|perceive
+38|11||Recent data from the World Health Organization (WHO) shows that COVID infections did not spare ___.|nobody~anybody|anybody
+38|12||Travelling alone at night is not a ___ option.|viable~versatile|viable
+38|13||The mechanic said the refrigerator would be expensive to repair, and recommended buying a new one ___.|instead~despite|instead
+38|14||You should not ___ at strangers that way.|stare~glance|stare
+38|15||The CEO suddenly resigned ___ rumors of misconduct.|between~amidst|amidst
+38|16||The discovery of penicillin was a ___ event.|sensational~sensible|sensational
+38|17||Due to the continual noise from the street below, I couldn't ___ what I was reading.|Comprehend~Consider|Comprehend
+38|18||The Highway Agency warned drivers to be extra careful and to delay journeys if bad weather ___.|facilitates~persists|persists
+38|19||It's partly finished. There is ___ left.|everything~something|something
+38|20||The recipe for vegetable soup has a number of different ___.|components~ingredients|ingredients
+38|21||Make sure you read all the ___ carefully before setting up the device.|packaging~instructions|instructions
+38|22||After the governor's third overseas trip, voters complained that he was paying too little attention to ___ affairs.|domestic~professional|domestic
+38|23||Noise pollution cannot be ___.|easily avoid~easily avoided|easily avoided
+38|24||A man who cannot win honor in his own ___ will have a very small chance of winning it from ___.|country, immigrants~right, publicity|country, immigrants
+38|25||It is correct to say ___.|Habib and me stayed home~Habib and I stayed home|Habib and I stayed home
+38|26||We learn etiquette and ___ our parents, families and various institutions.||manners from
+38|27||No, I don't mind waiting at all, ___ it doesn't take you more than one hour.|even if~as long as|as long as
+38|28||"You are welcome to order the goods now." "But payment should be made ___."|to advance~in advance|in advance
+38|29||Despite his limited experience, he demonstrated a remarkable ___ for solving complex problems.|aptitude~reluctance|aptitude
+38|30||Shipmates of the Ancient Mariner ___ the dead albatross around his neck.|hanging~hung|hung
+38|31||The selection committee for the exhibit was amazed to see such fine work done by a mere ___.|amateur~master|amateur
+39|1||Which pair of words is synonymous?|Acclimatize and Accustom~Apartheid and Apprehend|Acclimatize and Accustom
+39|2||Which of the following pairs contains correct antonyms?|Buoyant: Cheerful~Frivolous: Grave|Frivolous: Grave
+39|3||Which of the following pairs contains correct synonyms?|Influence: Lead~Injure: Hurt|Injure: Hurt
+39|4||Choose the pair of words that expresses a relationship similar to that of "Harm (ক্ষতি করা) : Damage (নষ্ট করা)".|Sweet: Sour~Injure: Incapacitate|Injure: Incapacitate
+39|5||Break (ভাঙা) : Repair (মেরামত) :: Wound : ___|Heal~Hurt|Heal
+39|6||Vacillate (দোদুল্যমান) : Hesitate (দ্বিধাগ্রস্ত) :: ___|Obstinate: Accommodating~Irresolute: Indecisive|Irresolute: Indecisive
+39|7||Which one of the following pairs is similar in relationship to PEN (কলম) : INK (কালি)?|Words: Dictionary~Pond: Fish|Pond: Fish
+39|8||Find the pair which has the same relationship as Bird (পাখি) : Ornithology (পক্ষীবিজ্ঞান).|Earth: Geography~Earth: Geology|Earth: Geology
+39|9||Baby (শিশু) : Adult (প্রাপ্তবয়স্ক) :: Sapling : ___|Plant~Tree|Tree
+39|10||Book (বই) : Chapter (অধ্যায়) :: Building : ?|Storey~Construction|Storey
+39|11||If words (শব্দ) : writer (লেখক), then ___.|laws: policeman~butter: baker|laws: policeman
+39|12||Choose the analogous pair of Affluent : Improvement.|Rich: Poor~Sick: Sad|Sick: Sad
+39|13||A Network is used to Connect. A Statue is used to ___.|memorialize~respect|memorialize
+39|14||Choose the correct analogy: Vaccine : Prevent|Antidote: Counteract~Antiseptic: Infect|Antidote: Counteract
+39|15||Choose the correct analogy: 'Barren (অনুর্বর) : Fecund (উর্বর)'|Dry: Parched~Hackneyed: Original|Hackneyed: Original
+39|16||Choose the appropriate pair of words that matches the relationship between Obstinate (একগুঁয়ে) : Stubborn (জেদি).|Brilliant: Talented~Expensive: Affordable|Brilliant: Talented
+39|17||Choose the appropriate pair of words that matches the relationship between Petrol : Car.|Horse: Cart~Tools: Carpenter|Horse: Cart
+39|18||Coward (কাপুরুষ) : Brave (সাহসী) :: ___|Placate: Irritate~Proscribe: Prohibit|Placate: Irritate
+39|19||Degree (তাপমাত্রা পরিমাপের একক) : Temperature (তাপমাত্রা) :: ___|Ounce: Weight~Light: Heat|Ounce: Weight

@@ -1,0 +1,134 @@
+[
+[
+"p",
+"I will go ------ it rains.",
+[
+"unless",
+"though",
+"even if",
+"because"
+],
+2,
+"বৃষ্টি হলেও যাব, এই অর্থে even if। unless হলে অর্থ উল্টো যেত। 📘 নিয়ম ৩"
+],
+[
+"b",
+"He failed ------ he did not work hard.",
+[
+"although",
+"because",
+"unless",
+"but"
+],
+1,
+"কারণ বোঝাতে because। 📘 নিয়ম ২"
+],
+[
+"r",
+"------ he was ill, he attended the class.",
+[
+"Because",
+"Although",
+"Unless",
+"Since"
+],
+1,
+"বৈপরীত্য: অসুস্থ হলেও ক্লাসে গেছে, তাই Although। 📘 নিয়ম ৩"
+],
+[
+"p",
+"She could not come ------ the heavy rain.",
+[
+"because",
+"because of",
+"although",
+"so that"
+],
+1,
+"পরে noun phrase (the heavy rain) আছে, তাই because of। because-এর পরে clause লাগে। 📘 নিয়ম ২"
+],
+[
+"b",
+"Choose the correct sentence.",
+[
+"Although he is poor, but he is honest.",
+"Although he is poor, he is honest.",
+"Although he is poor, yet but he is honest.",
+"Though he is poor, but honest he is."
+],
+1,
+"Although/Though থাকলে but বসে না। 📘 নিয়ম ৩"
+],
+[
+"r",
+"Either you ------ he must go.",
+[
+"or",
+"nor",
+"and",
+"but"
+],
+0,
+"Either ... or জোড়া। 📘 নিয়ম ৫"
+],
+[
+"p",
+"Neither the teacher ------ the students were present.",
+[
+"or",
+"nor",
+"and",
+"but"
+],
+1,
+"Neither ... nor জোড়া। 📘 নিয়ম ৫"
+],
+[
+"b",
+"Hurry up, ------ you will miss the train.",
+[
+"and",
+"or",
+"but",
+"so"
+],
+1,
+"আদেশের পর 'নতুবা' অর্থে or। 📘 নিয়ম ১"
+],
+[
+"r",
+"Which word is an interjection?",
+[
+"Alas",
+"Quickly",
+"Because",
+"Under"
+],
+0,
+"Alas! দুঃখ প্রকাশের শব্দ, তাই Interjection। 📘 নিয়ম ৭"
+],
+[
+"p",
+"'Hurrah! We have won.' The word 'Hurrah' expresses -------.",
+[
+"sorrow",
+"joy",
+"surprise",
+"anger"
+],
+1,
+"Hurrah আনন্দ প্রকাশ করে। 📘 নিয়ম ৭"
+],
+[
+"b",
+"Not only he ------ also his brother came.",
+[
+"and",
+"but",
+"or",
+"so"
+],
+1,
+"Not only ... but also জোড়া। 📘 নিয়ম ৫"
+]
+]

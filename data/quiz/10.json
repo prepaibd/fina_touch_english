@@ -1,0 +1,10 @@
+[
+["p","She is clever, ------ her sister.",["so is","so does","neither is","too is"],0,"হ্যাঁ-বোধক বাক্যের পরে So + auxiliary + subject: so is her sister। 📘 নিয়ম ১"],
+["b","He does not like tea, ------ I.",["so do","neither do","either do","too do"],1,"না-বোধক বাক্যের পরে Neither + auxiliary: neither do I। 📘 নিয়ম ২"],
+["r","They have finished the work and ------ we.",["so do","so have","neither have","too have"],1,"আগের বাক্যে have finished, তাই একই auxiliary have: so have we। 📘 নিয়ম ৩"],
+["p","Rahim can swim and ------ Karim.",["so can","so does","neither can","also can"],0,"আগের বাক্যের auxiliary can-ই বসে। 📘 নিয়ম ৩"],
+["b","I did not go there, ------ did he.",["so","neither","too","also"],1,"না-বোধক বাক্যের পর Neither + did he। 📘 নিয়ম ২"],
+["r","She goes to school every day and ------ her brother.",["so does","so do","neither does","so is"],0,"goes (Present Indefinite, singular) তাই do-support does: so does her brother। 📘 নিয়ম ৩"],
+["p","He was not present and ------ I.",["so was","neither was","neither were","so am"],1,"না-বোধক, auxiliary was, subject I (past): neither was I। 📘 নিয়ম ২"],
+["b","Birds fly, and ------ bats.",["so do","so are","neither do","too do"],0,"fly সাধারণ verb, তাই do-support: so do bats। 📘 নিয়ম ৩"]
+]

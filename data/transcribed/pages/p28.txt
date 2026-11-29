@@ -1,0 +1,27 @@
+35|31||She succeeded ___ her good work.|Because~because of|because of|because of এর পরে noun phrase।
+35|32||Choose the correct sentence.|Where were you born?~Where are you born?|Where were you born?
+35|34||Identify the correct sentence.|He has told me that he will go but I will stay here in Dhaka.~He has told me that I would go but you would stay here in Dhaka.|He has told me that he will go but I will stay here in Dhaka.
+35|35||Identify the correct sentence.|Yesterday, he did gone home.~Yesterday, he went home.|Yesterday, he went home.
+35|36||Choose the incorrect sentence.|He was always arguing with his brother.~His failure resulted for lack of attention.|His failure resulted for lack of attention.
+35|37||Which of the following sentences is correct?|Why have you done this?~Why you have done this?|Why have you done this?
+35|38||Which of the following sentences is the correct one?|My father was in a hospital during six weeks in summer.~My father was in hospital for six weeks during the summer.|My father was in hospital for six weeks during the summer.
+35|39||I decided to go ___ with my friend as I needed some exercise.|to a walk~for a walk|for a walk
+35|40||Choose the correct sentence.|Rahim ate almost the whole fish.~Rahim almost ate the whole fish.|Rahim ate almost the whole fish.
+35|41||Which of the following sentences is correct?|The shirt that which he bought is blue in colour.~The shirt which he bought is blue in colour.|The shirt which he bought is blue in colour.
+35|42||Choose the correct sentence.|The police was informed of the matter.~The police were informed of the matter.|The police were informed of the matter.|police সবসময় বহুবচন।
+35|43||Choose the correct sentence.|Let he and you be witnesses.~Let you and him be witnesses.|Let you and him be witnesses.|Let এর পরে object form (him)।
+35|44||Choose the correct sentence.|I asked Javed had he passed.~I asked Javed if he had passed.|I asked Javed if he had passed.
+35|45||The apostrophe (') is placed correctly in:|My parent's home is in one of the town's posh areas.~My parents' home is in one of the town's posh areas.|My parents' home is in one of the town's posh areas.
+35|46||Choose the correct sentence.|I am committed to pursuing a career in management.~I am committed in pursuing a career in management.|I am committed to pursuing a career in management.
+35|47||Choose the correct sentence.|It was an error of judgment.~It was a mistake of judgment.|It was an error of judgment.
+35|48||Choose the correct sentence.|The country has adopted a new industrial policy.~The country has adapted an new industrial policy.|The country has adopted a new industrial policy.|adopt = গ্রহণ করা, adapt = খাপ খাওয়ানো।
+35|49||Which sentence is correct?|He casted his vote for you.~He cast his vote for you.|He cast his vote for you.
+35|50||Choose the correct sentence.|How long are you wearing glasses?~How long have you been wearing glasses?|How long have you been wearing glasses?
+35|51||Which one is grammatically correct?|The prices of everyday necessities were rising.~The prices of everyday necessities were raising.|The prices of everyday necessities were rising.
+35|52||Which one is the correct sentence?|I have been knowing him for two years.~I have known him for two years.|I have known him for two years.|know stative verb, continuous হয় না।
+35|53||Choose the correct sentence.|Distribute the clothes among the poor people.~Distribute the clothes between the poor people.|Distribute the clothes among the poor people.
+35|54||Choose the correct sentence.|Fame as well as fortune was his goal.~Fame as well as fortune were his goals.|Fame as well as fortune was his goal.
+35|55||Choose the right sentence.|He is senior from me.~He is senior to me.|He is senior to me.
+35|56||Choose the correct sentence.|The roads of Dhaka is wider than Khulna.~The roads of Dhaka are wider than those of Khulna.|The roads of Dhaka are wider than those of Khulna.
+35|57||Which one is a correct sentence?|The wind stopped to blows.~The wind stopped blowing.|The wind stopped blowing.
+36|4||Find the incorrect part: [Every](a) man or woman [should vote](b) [for](c) the candidate of [their](d) choice.|Every~should vote~for~their|their

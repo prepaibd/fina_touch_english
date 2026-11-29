@@ -1,0 +1,27 @@
+20|31||Passive voice of "Didn't she know anything about the Sunderbans?" is ___.||Was nothing about the Sunderbans known to her?
+20|34||The passive form of the sentence, "Who did the work?" is ___.||By whom was the work done?|Who থাকলে passive এ By whom হয়।
+20|35||Whom do you want? (Change the voice)||Who is wanted by you?
+20|36||By whom was this bird killed? (Change the voice)||Who killed this bird?
+20|37||Where will you spend your holidays? (Change the voice)||Where will your holidays be spent by you?
+20|38||Why are you doing this? (Change the voice)||Why is this being done by you?
+20|39||How can you do this? (Change the voice)||How can this be done by you?
+20|40||Who has broken this jug? (Change the voice)||By whom has this jug been broken?
+20|41||Who will do the work? (Change the voice)||By whom will the work be done?
+20|45||Please grant me two days leave. (Change the voice)||Let me be granted two days leave.
+20|46||You are requested not to smoke. (Change the voice)||Please do not smoke.
+20|47||Do not close the door. (Change the voice)||Let not the door be closed.
+21|1||Helena said, "I took the laptop home with me". Its indirect form is ___.||Helena said that she had taken the laptop home with her.|Past Indefinite (took) → Past Perfect (had taken); I → she; me → her।
+21|14||He said, "Thanks, my friends." The indirect form is ___.||He thanked his friends.
+21|16||What is the correct indirect form of: He said, "You had better see a doctor".||He advised him to see a doctor.
+21|17||"Why have you beaten my dog?" he said to me. (Indirect)||He demanded of me why I had beaten his dog.
+21|18||Indirect speech of: He said, "Good bye, my friend."||He bade his friend goodbye.
+21|19||He said, "Farewell, my friends." (Indirect)||He bade farewell to his friends.
+21|20||He said, "I could solve the problem if I tried". The indirect form of this speech is ___.||He said that he could solve the problem if he had tried.
+21|21||She said to me, "Do you mind opening the window?" The indirect form of this speech is ___.||She asked me whether I minded her opening the window.
+21|22||I said to him, 'Why are you working so hard?' (Indirect)||I asked him why he was working so hard.
+21|23||The teacher said to his students, "Do not neglect your studies." (Indirect)||The teacher advised his students not to neglect their studies.
+21|24||He asked me, "Do you speak English?" The indirect narration of it would be ___.||He asked me if I spoke English.
+21|25||He said, "You are a fool". (Make it indirect.)||He called me a fool.
+21|26||He said to me, "I know who killed the tiger". The correct indirect speech is ___.||He told me that he knew who had killed the tiger.
+21|27||He said, "The horse died in the night." (Indirect)||He said that the horse had died in the night.
+21|28||"When I got home, I found I had lost my umbrella," Laila said. (Indirect)||Laila said that when she got home she found that she had lost her umbrella.

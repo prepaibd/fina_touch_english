@@ -1,0 +1,5 @@
+# topic|number|reason
+24|16|None of + plural noun: has and have both acceptable; book marks have (debatable)
+24|1|is/was: only is fits continuous spending; garbled tense, minor
+26|2|so that + could/should both possible; book marks could (debatable)
+26|13|source sentence is slightly awkward (he would rather not live)

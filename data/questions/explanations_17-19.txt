@@ -1,0 +1,209 @@
+17|1|2|Frailty (দুর্বলতা) একটি গুণ বা অবস্থার নাম, আর thy name is-এর subject। তাই এটি Noun।
+17|2|2|Patience ও Honesty গুণের নাম, বাক্যের subject হিসেবে বসেছে। তাই এরা Noun।
+17|3|2|The-এর পরে বসা tale (গল্প) একটি জিনিসের নাম। Tail (লেজ) থেকে আলাদা, তবে দুটোই Noun।
+17|4|2|No-এর পরে wrong বসেছে, আর has done-এর object। এখানে wrong মানে অন্যায়, তাই Noun। No-এর পরে সাধারণত noun আসে।
+17|5|2|Collecting-এর object হিসেবে material (উপকরণ) বসেছে। এটি কাজের জিনিসের নাম, তাই Noun।
+17|6|2|Causes for concern: for-এর পরে concern (উদ্বেগ) বসেছে। Preposition-এর পরে noun আসে, তাই Noun।
+17|7|1|The round মানে hospital-এ ডাক্তারের রাউন্ড দেওয়া। The-এর পরে বসেছে বলে এটি Noun, adjective নয়।
+17|8|2|For-এর পরে a while (কিছুক্ষণ) হলো সময়ের নাম। a-এর পরে বসা while তাই Noun।
+17|9|2|His-এর পরে look মানে চেহারা বা দৃষ্টি, এটি see-এর object। Possessive শব্দের পরে noun বসে, তাই Noun।
+17|10|2|The warning of the authority-তে The-এর পরে warning বসেছে এবং এটি বাক্যের subject। তাই এটি Noun-এর কাজ করছে।
+17|11|2|The last of the butter-এ The-এর পরে last (শেষ অংশ) noun। দ্বিতীয় বাক্যে last verb came-কে modify করছে, তাই সেটি adverb।
+17|12|3|Few students-এ Few বহুবচন noun students-এর আগে বসে সংখ্যা বোঝাচ্ছে। Noun-কে modify করে বলে এটি Adjective।
+17|13|3|Is-এর পরে hereditary (বংশগত) Depression-এর গুণ বলছে। Be verb-এর পরে গুণ বোঝালে Adjective।
+17|14|3|I am online-এ am-এর পরে online আমার অবস্থা বলছে। Be verb-এর পরে বসে subject-কে বর্ণনা করে, তাই Adjective।
+17|15|3|Downtrodden (নিপীড়িত) those-কে বর্ণনা করছে। Feel-এর পরের গুণবাচক শব্দ Adjective।
+17|16|3|Are-এর পরে frightening বসে Examinations-এর গুণ বলছে। Be verb-এর পরে adjective বসে।
+17|17|3|Best analyzed-এ best verb analyzed-কে modify করছে, আর gravely concerned-এ gravely মানে গুরুতরভাবে। দুটোই Adverb। -ly শেষ আসা শব্দ প্রায়ই adverb।
+17|18|3|Already told-এ already verb told-কে কখন তা বলছে। সময় বোঝানো modifier মানে Adverb।
+17|19|3|Round যখন verb-এর পরে এসে direction বোঝায় (came round to), তখন এটি adverb। বইয়ের উত্তর এই বাক্যটি।
+17|20|3|Go home-এ home কোথায় যাবে তা বলছে, verb go-কে modify করছে। তাই Adverb (Noun নয়)।
+17|21|3|Went down-এ down কীভাবে বা কোথায় গেল তা বলছে, verb-কে modify করে। তাই Adverb।
+17|22|3|Vigilantly sat-কে modify করছে (সতর্কভাবে বসল)। Adjective vigilant + ly = Adverb।
+17|23|3|Is drawing near-এ near verb drawing-কে modify করছে। তাই Adverb, adjective নয়।
+17|24|3|Twice told-কে modify করে কতবার তা বলছে। এটি number বা frequency-র Adverb।
+17|25|4|Except Friday-তে except-এর পরে noun Friday আছে। Noun-এর আগে বসা except হলো Preposition (ছাড়া)।
+17|26|4|Every day except Friday: except-এর পরে noun থাকায় এটি Preposition। এটি আগের প্রশ্নের মতোই।
+17|27|4|Past the village-এ past-এর পরে noun the village। Noun-এর আগে বসে স্থান বোঝালে Preposition।
+17|28|4|Like a cat-এ like-এর পরে noun a cat, তাই Preposition (মতো)। Like + clause হলে conjunction হতো।
+17|29|4|Regarding your work-এ regarding-এর পরে noun your work আছে। এটি about-এর মতো Preposition (সম্পর্কে)।
+17|30|4|Following the wedding-এ following (পরে) এর পরে noun the wedding। এখানে after-এর মতো Preposition।
+17|31|4|Although দুটি clause জুড়েছে: the economy is recovering ও inflation remains high। তাই Conjunction, preposition নয়।
+17|32|4|Before I came-এ before-এর পরে I came (subject + verb)। দুটি clause জুড়েছে বলে Conjunction।
+17|33|4|But দুটি অংশ জুড়ে বিপরীত অর্থ দিচ্ছে (could not win, but learnt)। তাই Conjunction।
+17|34|3|Travels better-এ better verb travels-কে modify করছে। এটি Adverb। অন্য বাক্যে better মানে ভালো, তাই adjective।
+17|35|3|Drive so fast-এ fast verb drive-কে modify করছে, তাই Adverb। Muslims fast-এ fast verb (রোজা রাখা)।
+17|36|5|-or দিয়ে শেষ হওয়া শব্দ (tormentor) সাধারণত যে কাজ করে তাকে বোঝায়। তাই Noun।
+17|37|5|-ence দিয়ে শেষ হওয়া Divergence Noun। Divergent হলো Adjective।
+17|38|5|-ity দিয়ে শেষ Productivity Noun। এই ending দেখলেই noun ধরো।
+17|39|5|-cide দিয়ে শেষ Genocide (গণহত্যা) একটি Noun। Suicide, homicide একইভাবে noun।
+17|40|5|-ity দিয়ে শেষ Gravity (মাধ্যাকর্ষণ/গুরুত্ব) Noun।
+17|41|3|An-এর পরে Early riser-এ early noun riser-কে modify করছে। তাই Adjective। Verb-কে modify করলে adverb হতো।
+17|42|6|-some শেষ Wholesome (স্বাস্থ্যকর) Adjective। Tiresome, troublesome একই রকম।
+17|43|3|Cowardly attack-এ cowardly noun attack-কে modify করছে। Noun + ly হলে সাধারণত adjective (friendly, lovely)।
+17|44|6|Rare মানে বিরল, এটি গুণ বোঝায়। a rare bird-এর মতো noun-এর গুণ বলে, তাই Adjective।
+17|45|6|Massive diasporas-এ massive noun diasporas-এর আগে বসে আকার বোঝাচ্ছে। তাই Adjective। -ive দেখলে adjective ধরো।
+17|46|6|-ive দিয়ে শেষ imitative (অনুকরণমূলক) Adjective।
+17|47|6|-ous দিয়ে শেষ Infectious Adjective (ছোঁয়াচে)।
+17|48|6|-ate দিয়ে শেষ Proportionate (আনুপাতিক) এখানে Adjective।
+17|49|5|Tariff মানে শুল্ক, একটি জিনিসের নাম, তাই Noun। অর্থ দেখে বুঝতে হবে, ending থেকে নয়।
+17|50|6|Devastating (ধ্বংসাত্মক) -ing শেষ হয়ে গুণ বোঝায়, তাই Adjective।
+17|51|6|Economic crisis-এ economic noun crisis-কে modify করছে। -ic শেষ শব্দ সাধারণত Adjective।
+17|52|7|Bitter (তেতো) এর verb হলো embitter, অর্থাৎ তিক্ত করা। En-/em- যোগ করে verb হয়।
+17|53|7|Deep (adjective) + en = deepen (গভীর করা)। -en যোগ করে verb হয়।
+17|54|7|Danger (noun) এর আগে en- যোগ করে endanger (বিপদে ফেলা)।
+17|55|7|-ize দিয়ে শেষ Democratize (গণতান্ত্রিক করা) Verb।
+17|56|7|Economy (noun) থেকে -ize যোগ করে economize (মিতব্যয়ী হওয়া)। Verb।
+17|57|7|-ify শেষ Glorify (গৌরবান্বিত করা) Verb। Joyously -ly শেষ বলে adverb।
+17|58|7|Retch মানে বমি করার চেষ্টা, এটি Verb। Rectitude -tude শেষ বলে noun।
+17|59|7|Foment মানে উসকে দেওয়া (foment trouble), এটি Verb।
+17|60|7|Substantiate মানে প্রমাণ করা। -ate শেষ হয়ে Verb।
+17|61|7|Interest এখানে verb (আগ্রহ জাগানো) হিসেবে ধরা হয়েছে। Intellect শুধু noun, তাই Interest বাছাই করা হয়।
+17|62|3|Works hard-এ hard verb works-কে modify করে। Hard এখানে কঠোরভাবে অর্থে Adverb।
+17|63|3|How fast the boy runs-এ fast verb runs-কে modify করছে। তাই Adverb।
+17|64|3|Not verb is enjoying-কে অস্বীকার করে। Not সবসময় Adverb।
+17|65|4|After we had left-এ after-এর পরে subject + verb। দুটি clause জুড়েছে, তাই Conjunction।
+17|66|3|Better worker-এ better noun worker-কে modify করে। তাই Adjective। Than এখানে তুলনা করছে।
+17|67|4|Before you leap-এ before-এর পরে you leap (subject + verb)। তাই Conjunction।
+17|68|4|But tired ও happy এই দুটি বিপরীত অংশ জুড়েছে। তাই Conjunction।
+17|69|3|বইয়ের উত্তর Verb। তবে Down with the tyrant! এ down আসলে অব্যয়মূলক বিস্ময়সূচক শব্দ, সাধারণত adverb ধরা হয়। বইয়ের উত্তর verb ধরে মুখস্থ রাখো (down = নামিয়ে দেওয়া)।
+17|70|3|Writes well-এ well verb writes-কে modify করছে। তাই Adverb।
+17|71|3|Still waters-এ still (শান্ত) noun waters-কে বর্ণনা করছে। তাই Adjective।
+17|72|3|Little, well, safely সবই verb-কে modify করছে। তাই সবগুলো Adverb।
+17|73|3|The more you read-এ more মানে যত বেশি, এটি পরিমাণে modifier। এখানে more Adverb।
+17|74|4|But দুটি অংশ (behind me ও in front of you) জুড়ে বিপরীত অর্থ দিচ্ছে। তাই Conjunction।
+17|75|3|Was found-এর পরে unhurt (অক্ষত) subject-এর অবস্থা বলছে। Be/found-এর পরে গুণ হলে Adjective।
+17|76|3|All alone-এ all, alone-কে modify করে মানে সম্পূর্ণ। Adjective-কে modify করলে Adverb।
+17|77|5|Predict (verb) + -ion = Prediction (noun, ভবিষ্যদ্বাণী)।
+17|78|5|Confrontation হলো noun। Confronting parties-তে confronting adjective। Logic-এর পরে of events ও a confrontation noun।
+17|79|5|Repeat এর noun হলো repetition (পুনরাবৃত্তি)। Repeatation ভুল, -ition যোগ হয়।
+17|80|5|Beautify verb। এর noun হলো beautification (সৌন্দর্যবৃদ্ধি)। -ify থেকে noun হয় -ification।
+17|81|9|Justification noun। এর verb হলো justify। -ification বাদ দিয়ে -ify হয়।
+17|82|9|Resume এর noun হলো resumption (পুনরায় শুরু), এটি অনিয়মিত। Resume-ও noun হয় (জীবনবৃত্তান্ত) কিন্তু বইয়ের উত্তর resumption।
+17|83|5|Refuse এর noun refusal। Verb + -al noun হয়: refuse, refusal; propose, proposal।
+17|84|5|Propose + -al = Proposal (প্রস্তাব)। এটি noun form।
+17|85|8|Various (adjective) + -ly = Variously (adverb)। Adjective + ly = Adverb।
+17|86|6|Independence noun। এর adjective হলো independent। -ence বদলে -ent হয়।
+17|87|5|Equivalent (adjective) এর noun হলো equivalence। -ent বদলে -ence হয়।
+17|88|8|Rotation noun, adjective rotational, আর adverb rotationally। -al শেষ adjective + ly = -ally।
+17|89|7|Habit (অভ্যাস) এর verb হলো habituate (অভ্যস্ত করা)। -ate যোগ করে verb।
+17|90|5|Beneficial adjective, এর noun benefit (উপকার)। -ial বাদ দিয়ে noun।
+17|91|6|Benefit noun, এর adjective beneficial (উপকারী)। -ial শেষ adjective।
+17|92|5|Forget verb। Forgetful adjective + -ness = Forgetfulness (noun)। Forgetfully adverb।
+17|93|5|Conclude (verb) এর noun Conclusion। -de বদলে -sion হয়। Conclusive হলো adjective।
+17|94|6|Home (noun) + -ly = Homely (adjective, ঘরোয়া)। Noun + ly সাধারণত adjective।
+17|95|6|Authority noun। Adjective হলো authoritative। -ive শেষ adjective।
+17|96|6|Literature (noun) এর adjective Literary (সাহিত্যিক)। -ary শেষ adjective।
+17|97|6|Rigidity noun, এর adjective rigid (শক্ত)। -ity বাদ দিয়ে adjective।
+17|98|6|বইয়ের উত্তর variable। Variance (পার্থক্য) এর adjective হিসেবে variable দেওয়া হয়েছে, যদিও variant ও চলে। -able শেষ adjective।
+17|99|7|Vigor (শক্তি) এর verb invigorate (সতেজ করা)। In- + -ate যোগ হয়ে verb।
+17|100|5|Retard (verb) + -ation = Retardation (noun, পিছিয়ে পড়া)।
+17|101|7|Prison noun, im- যোগ করে imprison (বন্দী করা) verb। Noun থেকে verb হতে in-/im- যোগ হয়।
+17|102|7|Origin (noun) + -ate = Originate (উদ্ভব হওয়া)। -ate শেষ verb।
+17|103|6|বইয়ের উত্তর Heartening (উৎসাহব্যঞ্জক)। এটি heart থেকে adjective, যদিও hearty ও চলে। -ing শেষ adjective।
+17|104|5|Vain (adjective) এর noun Vanity (অহংকার)। -ity শেষ noun।
+17|105|8|Increase (verb) থেকে adverb Increasingly (ক্রমশ)। Increasing (adjective) + -ly।
+17|106|7|Able (সক্ষম) এর আগে en- যোগ করে enable (সক্ষম করা), যা verb।
+17|107|6|Width noun। এর adjective হলো wide। Length - long, depth - deep একই ধরনের।
+17|108|5|Depart (verb) এর noun Departure। -ure যোগ হয়ে noun।
+17|109|9|Brief এর noun brevity (সংক্ষিপ্ততা)। এটি অনিয়মিত জোড়া, মুখস্থ রাখো।
+17|110|9|Brevity এর adjective Brief। Brief ↔ brevity জোড়াটি মুখস্থ রাখো।
+17|111|6|Technology noun। Technological (-al শেষ) এর adjective।
+17|112|7|Globalization noun। এর verb হলো globalize। -ization বাদ দিয়ে -ize।
+18|1|4|That she recommended noun the book-কে বর্ণনা করছে। Noun-কে modify করে বলে এটি Relative (Adjective) clause।
+18|2|2|Which is red হলো subordinate clause, কারণ এটি একা অর্থ দেয় না। I have a cow একা পূর্ণ অর্থ দেয়, তাই এটি Principal clause।
+18|3|2|Look একা আদেশ বোঝায়, অন্য clause-এর ওপর নির্ভর করে না। তাই এটি Principal clause। Before you leap হলো subordinate।
+18|4|2|I know একা অর্থ বোঝায়, এটি principal clause। That he will come হলো noun clause (subordinate)।
+18|5|2|What you want একা অর্থ দেয় না, know-এর object হয়ে গেছে। তাই এটি Subordinate clause (বিশেষ করে noun clause)।
+18|6|3|We know-এর object হিসেবে that the earth is a planet বসেছে। যা জানা হচ্ছে তা noun clause।
+18|7|3|Tell me-এর object হিসেবে why you did this বসেছে। Why দিয়ে শুরু এবং object-এর কাজ করে, তাই Noun clause।
+18|8|4|The amount-এর পরে I had in the bank noun amount-কে modify করে (that উহ্য)। দ্বিতীয় বাক্যে what I do হলো noun clause।
+18|9|6|Kith and kin (আত্মীয়স্বজন) have-এর object হিসেবে noun-এর মতো কাজ করছে। এটি Noun phrase।
+18|10|6|An eyesore to me বাক্যের complement হিসেবে noun-এর কাজ করছে। তাই Noun phrase।
+18|11|6|Writing a diary (diary লেখা) হলো subject, noun-এর কাজ করছে। এই ধরনের -ing শুরুর অংশ Noun phrase।
+18|12|7|To depend on noun man-কে বর্ণনা করছে (যার ওপর নির্ভর করা যায়)। Noun-কে modify করলে Adjective phrase।
+18|13|3|That he will be a BCS cadre হলো dream-এর ব্যাখ্যা (appositive), subject-verb আছে। এটি Noun clause।
+18|14|6|To win a prize (পুরস্কার জেতা) বাক্যের subject, noun-এর কাজ করছে। তাই Noun phrase।
+18|15|4|I lost noun book-কে modify করে (that উহ্য)। Noun-এর পরে বসে বর্ণনা দিলে Adjective clause।
+18|16|4|Who have poor diets noun People-কে বর্ণনা করছে। Who দিয়ে শুরু, তাই Adjective clause।
+18|17|4|Who came here yesterday noun boy-কে বর্ণনা করছে। Who শুরু ও noun-এর পরে, তাই Adjective clause।
+18|18|3|Where he was born is not known-এ clause টি subject-এর কাজ করছে। Subject হলে Noun clause।
+18|19|5|So weak that he cannot walk-এ that-clause ফল বোঝাচ্ছে এবং weak (adjective)-কে modify করছে। তাই Adverb clause। I am sure that বাক্যে that-clause noun clause।
+18|20|5|Only if you are a student শর্ত বোঝায় এবং can be allowed-কে modify করে। If দিয়ে শুরু তাই Adverb clause।
+18|21|8|Sitting happily Verb-ing দিয়ে শুরু, noun chicken-কে বর্ণনা করছে এবং এতে subject নেই। তাই Participle phrase।
+18|22|7|With great speed ran-কে modify করে, কীভাবে ছুটল তা বলে। Subject-verb নেই, তাই Adverb phrase।
+18|23|5|While the iron is hot-এ subject-verb আছে এবং সময় বোঝায়। While দিয়ে শুরু, তাই Adverbial clause।
+18|24|7|With all sincerity worked-কে modify করছে, কীভাবে কাজ করল তা বলে। এটি Adverbial phrase।
+18|25|7|For the bus হলো preposition for + noun। তাই এটি Prepositional phrase।
+18|26|7|Fast enough কীভাবে চলছে তা বলে, moving-কে modify করছে। তাই Adverbial phrase।
+18|27|8|As well as দুটি noun (Fahim ও his friends) জুড়েছে। শব্দগুচ্ছ মিলে conjunction-এর কাজ, তাই Conjunctional phrase।
+19|1|1|Shut up আদেশ বোঝায়, verb দিয়ে শুরু। তাই Imperative। What is your name? প্রশ্ন, তাই interrogative।
+19|2|1|May দিয়ে শুরু এবং প্রার্থনা বোঝায়। তাই Optative sentence।
+19|3|1|In my opinion... একটি মত বা তথ্য জানাচ্ছে। তাই Declarative (Assertive)।
+19|4|1|Let দিয়ে শুরু হয়ে অনুরোধ বা নির্দেশ দিচ্ছে (So let freedom ring)। বই এটিকে Imperative ধরেছে।
+19|5|1|Get some cold water একটি আদেশ, verb দিয়ে শুরু। তাই Imperative। What a wonderful picture it is! বিস্ময় বোঝায়, তাই exclamatory।
+19|6|1|Let us + verb অনুরোধ বা পরামর্শ বোঝায়। তাই Imperative।
+19|7|1|আদেশ, নিষেধ, অনুরোধ ও উপদেশ বোঝায় যে বাক্য, তার নাম Imperative sentence।
+19|8|1|May God speed up your recovery প্রার্থনা বোঝায় এবং May দিয়ে শুরু। তাই Optative। I hope... সাধারণ assertive।
+19|9|2|Do or die-এ দুটি independent clause or দিয়ে জুড়ে আছে। তাই Compound। Complex-এ subordinate clause থাকে।
+19|10|2|I saw an old man walking past me-এ একটিই finite verb saw, walking phrase মাত্র। তাই Simple। Do or die compound।
+19|11|2|Lest you should miss the train subordinate clause (lest = না হয় যেন)। তাই Complex।
+19|12|2|Else (নইলে) দুটি independent clause জুড়েছে। তাই Compound sentence।
+19|13|2|But দুটি independent clause জুড়েছে (he had many acquaintances, but he had few friends)। তাই Compound।
+19|14|2|None but the brave-এ but মানে except (ছাড়া), এটি preposition। একটিই verb deserves, তাই Simple।
+19|15|2|There is no mother but loves her child-এ but মানে who does not। এতে অন্তর্নিহিত relative clause আছে, তাই Complex। He is poor but honest compound।
+19|16|2|একটি subject-verb, কোনো subordinate clause নেই। তাই Simple।
+19|17|2|When I was reading a book একটি subordinate clause এবং he came principal clause। তাই Complex।
+19|18|3|I know you-এর object you একজন ব্যক্তি। Complex করতে I know who you are লিখতে হয় (who + subject + verb)। Were নয়, tense এক রাখো।
+19|19|5|Had to (বাধ্য হওয়া) এর negative হলো could not but + V1। অর্থ একই থাকে।
+19|20|4|As দিয়ে শুরু complex বাক্যকে compound করতে as ফেলে দাও এবং দুটি clause and দিয়ে জোড়ো। দ্বিতীয় clause-এর subject he ফেলে দেওয়া যায়।
+19|21|3|Simple বাক্যে after the long struggle ছিল (phrase)। Complex-এ although দিয়ে clause বানানো হয়: Although the struggle was long। বই-এর উত্তর অনুসারে এটি সঠিক।
+19|22|3|Because he had seen the police clause কে Seeing the police (V-ing phrase) করে simple করা হয়। Because + subject + verb → V-ing।
+19|23|6|Wiser than he appears-এর negative হলো does not appear as wise as he is। Comparative → not as/so ... as।
+19|24|3|Since the water was hot clause কে The water being very hot (absolute phrase) করে simple করা যায়। Since/as clause → -ing phrase।
+19|25|3|The man said this and went away compound ছিল। Complex করতে and ফেলে after he had said this বসে। Past perfect + past।
+19|26|4|Compound I had done the work and went home-কে simple করতে Having done the work (Having + V3) বসে। এটি participle phrase।
+19|27|3|A corrupt man (adjective) কে adjective clause who is corrupt বানিয়ে complex করা হয়। Adjective → who is + adjective।
+19|28|3|It is man who is the maker (cleft sentence) কে সরল করে Man is the maker বলা হয়। It is...who বাদ দিলে simple।
+19|29|3|Where he was born (clause) এর simple রূপ his native village (phrase)। Place clause → native + noun।
+19|30|3|Tell me your name-এ your name বদলে what your name is (what + subject + verb) বসিয়ে noun clause করা হয়। Embedded question-এ is শেষে আসে।
+19|31|3|Certainly-এর বদলে It is certain that দিয়ে clause বানানো হয়। এতে noun clause আছে, তাই Complex।
+19|32|3|Which was expensive adjective clause-কে শুধু expensive adjective করে dress-এর আগে বসালে simple হয়।
+19|33|3|A rolling stone-এ rolling participle। এটি adjective clause that rolls বানিয়ে complex হয়। Participle → who/that + verb।
+19|34|3|Because of my illness (phrase) কে Since I was ill (clause) করলে complex হয়। Because of + noun → since/because + clause।
+19|35|4|The student was disobedient and so the teacher punished him (compound) কে simple করতে for disobedience (phrase) ব্যবহার হয়। And so বাদ যায়।
+19|36|3|Five years have passed since his father died-এর simple হলো His father died five years ago। Since... passed → ago।
+19|37|3|In spring (phrase) কে When it is spring (clause) করে complex বানানো হয়। Time phrase → when clause।
+19|38|4|Move and die-এর simple রূপ By moving, you will die। And-যুক্ত command → by + V-ing।
+19|39|4|Move or die = If you do not move, you will die। Simple-এ In case of your failure to move ব্যবহার হয়। Or-যুক্ত command → In case of failure।
+19|40|4|If he does not move, he will die-এর compound Let him move or he will die। If not → or। Command + or।
+19|41|4|Without working hard (phrase) কে compound করলে Work hard or you cannot succeed। Without... = Command + or।
+19|42|4|Though ... (বিপরীত) compound-এ but হয় (He is poor but honest)। And নয়, কারণ দুটি অর্থ বিপরীত।
+19|43|3|So dishonest that he cannot-কে simple করতে too dishonest to speak হয়। So...that...not → too...to।
+19|44|3|So weak that he cannot walk-কে simple করতে too weak to walk লেখা হয়। So...that cannot → too...to।
+19|45|3|To succeed (infinitive) কে clause করলে so that you can succeed হয়। So that + subject + can।
+19|46|3|Certainly (adverb) কে It is certain that + clause করলে Complex হয়। প্রশ্নটি আগের 31 নম্বরের মতো।
+19|47|5|Missed (মিস করা) এর negative হলো did not catch। Positive verb-কে opposite অর্থের verb দিয়ে না করে ব্যবহার করো।
+19|48|5|Only an honest man-এর negative হলো None but an honest man। Only (ব্যক্তি) → None but।
+19|49|5|Only the evening star-এ only জিনিস বা তারার কথা বলছে, তাই Nothing but। বই এটি Nothing but ধরেছে।
+19|50|5|Cannot but do = must do। You cannot but do it-এর affirmative You must do it।
+19|51|5|Had to (বাধ্য) এর negative হলো could not but + V1। He could not but suffer।
+19|52|5|Every mother-এর negative হলো There is no mother but loves। Every + noun → There is no + noun + but।
+19|53|7|Everyone hates (সবাই ঘৃণা করে) কে প্রশ্ন বানালে Does anyone like? Rhetorical negative প্রশ্ন। Everyone → anyone।
+19|54|5|There is nobody who will not die মানে সবাই মরবে। Double negative কেটে Everybody will die।
+19|55|5|Always এর opposite never, honour-এর opposite dishonour। তাই We never dishonor our teacher।
+19|56|6|Money is sweeter than honey (comparative) → Honey is not so sweet as money। Comparative → not so...as।
+19|57|7|Affirmative বাক্য থেকে negative প্রশ্ন বানানো হয়েছে: Didn't he come home yesterday? Past tense-এ Did, তাই Didn't + V1।
+19|58|7|Took (past) বদলে Didn't + take (V1)। Interrogative: Didn't the Dillingham's youngs take...?
+19|59|7|The man read a book-এর negative interrogative Did the man not read a book? Did + subject + not + V1।
+19|60|7|Everyone hates → Does anyone like? Everyone-এর বদলে anyone, hates-এর বদলে like (opposite), প্রশ্ন Does + subject + V1। আগের 53 নম্বরের মতো।
+19|61|7|Nobody wishes-এর interrogative Who wishes? Nobody → Who।
+19|62|8|Man is indeed a wonderful creation-কে exclamatory করতে What a + adjective + noun + subject + verb! হয়: What a wonderful creation a man is!
+19|63|8|Cricket is a very exciting game → What an exciting game cricket is! Very বাদ গেছে, What an (vowel শব্দের আগে) বসেছে।
+19|64|8|How + adjective + subject + verb! এর assertive Night is very beautiful। How → very।
+19|65|9|If I had died! (আফসোস) এর assertive I wish I had died। Wish-এ exclamatory → I wish + subject + verb।
+19|66|9|I wish I were... বাসনা বোঝায়। Exclamatory-তে If I were an ideal teacher! If দিয়ে শুরু হয়ে !
+19|67|9|You should not kill your time-এর imperative Don't kill your time। Should not → Don't।
+19|68|9|Let us love our country (অনুরোধ) এর assertive We should love our country। Let us → We should।
+19|69|9|You will live long-এর optative May you live long। May + subject + V1।
+19|70|9|May our cricket team win-এর assertive I wish that + subject + would/could + verb। বই could ধরেছে।

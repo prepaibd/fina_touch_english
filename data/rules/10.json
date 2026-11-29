@@ -1,0 +1,26 @@
+[
+[
+"হ্যাঁ-বোধক বাক্যের পরে: So + auxiliary + subject",
+"প্রথম অংশ হ্যাঁ-বোধক হলে 'আমিও/সেও' বোঝাতে: So + auxiliary + subject। ছক: Affirmative sentence, and so + aux + subject। ওই auxiliary-ই বসে যা প্রথম অংশে আছে।",
+"He is hardworking and so am I. / Glass is mineral and so is water.",
+"'so I am' ভুল। So-এর পরে আগে auxiliary, তারপর subject। 'I am so' নয়।"
+],
+[
+"না-বোধক বাক্যের পরে: Neither + auxiliary + subject",
+"প্রথম অংশ না-বোধক হলে 'আমিও না' বোঝাতে: Neither/Nor + auxiliary + subject। ছক: Negative sentence, and neither + aux + subject। অথবা শেষে either: I can't either। Neither নিজেই না-বোধক, তাই আর not বসে না।",
+"She can't drive and neither can her husband. / Peter can't go and I can't either.",
+"'either did Tanu' ভুল। Either কেবল বাক্যের শেষে বসে: I can't either। 'neither do I not' দুই না নয়।"
+],
+[
+"কোন Auxiliary বসবে",
+"প্রথম অংশের verb দেখো। be verb → am/is/are/was/were। have → have/has/had। Modal → একই modal। অন্য main verb (relies, like, see) → do/does/did। Tense এবং person মিলাতে হবে।",
+"California relies on fruit, and so does Florida. / Times have changed and so have I.",
+"Relies (present simple) → does। didn't see → did। Subject plural/singular দেখে does/do, was/were ঠিক করো।"
+],
+[
+"সাধারণ ফাঁদ",
+"১. So/Neither শুরুতে এলে verb (auxiliary) আগে, subject পরে। ২. Neither নিজেই না-বোধক, তাই সঙ্গে আর not বসে না। ৩. না-বোধক বাক্যের পরে so নয়, neither বা either। ৪. হ্যাঁ-বোধক বাক্যের পরে neither নয়, so।",
+"My sister does not like backbiting and neither do I.",
+"'and I do either' ভুল: either বসলে verb না-বোধক হতে হয় (I don't either)। 'I do neither' ভুল, সঠিক: neither do I।"
+]
+]

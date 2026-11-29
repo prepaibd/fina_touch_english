@@ -1,0 +1,134 @@
+[
+[
+"p",
+"He is ------ honest man.",
+[
+"a",
+"an",
+"the",
+"no article"
+],
+1,
+"honest-এর h উচ্চারিত হয় না, উচ্চারণ শুরু স্বরধ্বনিতে, তাই an। 📘 নিয়ম ১"
+],
+[
+"b",
+"She is ------ European girl.",
+[
+"an",
+"a",
+"the",
+"no article"
+],
+1,
+"European-এর উচ্চারণ 'ইউ' (য-ধ্বনি), তাই a বসে, an নয়। বানান নয়, উচ্চারণ দেখো। 📘 নিয়ম ১"
+],
+[
+"b",
+"It took me ------ hour to reach there.",
+[
+"a",
+"an",
+"the",
+"one a"
+],
+1,
+"hour-এর h নীরব, উচ্চারণ স্বরধ্বনি দিয়ে শুরু, তাই an hour। 📘 নিয়ম ১"
+],
+[
+"p",
+"------ Himalayas are the highest mountains in the world.",
+[
+"A",
+"An",
+"The",
+"No article"
+],
+2,
+"পর্বতমালা, নদী, সাগরের নামের আগে the বসে। The Himalayas। 📘 নিয়ম ৩"
+],
+[
+"r",
+"------ sun rises in the east.",
+[
+"A",
+"An",
+"The",
+"No article"
+],
+2,
+"সূর্য একটাই, অদ্বিতীয় বস্তুর আগে the। the east-ও দিক নির্দেশ করে। 📘 নিয়ম ৩"
+],
+[
+"r",
+"Choose the correct sentence.",
+[
+"Man is mortal.",
+"The man is mortal.",
+"A man is mortal for all.",
+"Men are the mortal."
+],
+0,
+"সাধারণ অর্থে মানবজাতি বোঝাতে 'Man' বসে, আগে article লাগে না। 📘 নিয়ম ৪"
+],
+[
+"p",
+"He is ------ one-eyed man.",
+[
+"a",
+"an",
+"the",
+"no article"
+],
+0,
+"one-এর উচ্চারণ 'ওয়ান' (য/ব-ধ্বনি দিয়ে শুরু), তাই a। বানান o দেখে an বসানো ভুল। 📘 নিয়ম ১"
+],
+[
+"r",
+"The poet and ------ statesman is dead. (একজনই ব্যক্তি: কবি ও রাষ্ট্রনায়ক)",
+[
+"a",
+"the",
+"an",
+"no article"
+],
+3,
+"একজন ব্যক্তির দুই পরিচয় হলে article একবারই, প্রথম শব্দের আগে। তাই দ্বিতীয় জায়গায় article বসবে না। 📘 নিয়ম ৫"
+],
+[
+"b",
+"------ Padma is a long river of Bangladesh.",
+[
+"A",
+"An",
+"The",
+"No article"
+],
+2,
+"নদীর নামের আগে the। The Padma। 📘 নিয়ম ৩"
+],
+[
+"p",
+"He plays ------ cricket every afternoon.",
+[
+"a",
+"an",
+"the",
+"no article"
+],
+3,
+"খেলার নামের আগে article বসে না। 📘 নিয়ম ৪"
+],
+[
+"r",
+"Choose the correct one.",
+[
+"The rich are not always happy.",
+"Rich are not always happy.",
+"A rich are not always happy.",
+"An rich are not always happy."
+],
+0,
+"the + adjective দিয়ে সেই শ্রেণির মানুষ বোঝায়: the rich = ধনীরা। 📘 নিয়ম ৩"
+]
+]

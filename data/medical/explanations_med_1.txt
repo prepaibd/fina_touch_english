@@ -1,0 +1,195 @@
+1|0|1|cow একটি প্রাণী, চোখে দেখা ও ছোঁয়া যায়, তাই Concrete noun (বস্তুবাচক)। infancy ও stupidity গুণ বা অবস্থার নাম, তাই Abstract। (sky-ও দেখা যায়, তবে বইয়ে উত্তর cow।)
+1|1|6|money গণনা করা যায় না (uncountable), তাই আগে a little বসে; a few/many গোনা যায় এমন noun-এর আগে বসে। still-এর সাথে 'এখনও সামান্য টাকা আছে' অর্থ মানায়।
+1|2|4|childhood (শৈশব) একটি অবস্থার নাম, চোখে দেখা যায় না, তাই Abstract noun। child, boy হলো Common noun আর family হলো Collective noun।
+1|3|5|information একটি uncountable noun (গোনা যায় না), তাই এর কখনো plural রূপ হয় না। mouse-mice, woman-women, inventor-inventors সবারই plural আছে।
+1|4|5|furniture uncountable noun, তাই এর আগে a few বসে না। I do need some furniture এবং I do not need furniture দুটিই ঠিক; বইয়ের উত্তর D। B ও C একই লেখা ও ভুল।
+1|5|4|discipline (শৃঙ্খলা) একটি গুণ বা অভ্যাসের নাম, ধরা যায় না। এমন নাম হলো Abstract noun।
+1|6|3|gold একটি ধাতু, ওজনে মাপা হয় কিন্তু গুনে নয়। এমন পদার্থের নাম Material noun।
+1|7|2|class মানে একদল ছাত্রের সমষ্টি, তাই এটি Collective noun (দলবাচক)। মনে রাখো: class, team, family দল বোঝায়।
+1|8|6|work uncountable, তাই works হয় না এবং many/much-এর বদলে a lot of work ঠিক। much works ভুল কারণ works-এ গোনা-যায়-এমন রূপ হয়ে গেছে।
+2|0|3|কোনো জাতি বা গোষ্ঠীকে সামগ্রিকভাবে (generic) বোঝাতে The বসে: The Bengalis are intelligent. All/Most/Some দিলে অর্থ ভিন্ন হয়ে যায়।
+2|1|4|sea, school, bed, prison-এর মতো জায়গা তার সাধারণ কাজের উদ্দেশ্যে (এখানে নাবিকের পেশা) ব্যবহৃত হলে article বসে না: goes to sea। 'The sea' বললে নির্দিষ্ট সমুদ্র বোঝায়।
+2|2|2|perfect নিজেই চূড়ান্ত অর্থ দেয়, তাই এর আগে most/very বসে না। সঠিক বাক্য: He is a perfect judge।
+2|3|5|একজন ব্যক্তির দুটি পরিচয় থাকলে প্রথমটির আগে article বসে, দ্বিতীয়টির আগে নয়। তাই 'the actress and singer' বইয়ের উত্তর, যদিও an actress and singer আরও স্বাভাবিক।
+2|4|3|The Taj Mahal ও The Ganges-এর আগে the বসে (নদী, স্মৃতিসৌধ)। Sahara ও Bay of Bengal-এর আগেও the দরকার (the Sahara, the Bay of Bengal), তাই B ও D ভুল।
+2|5|5|একই ব্যক্তির দুটি গুণ থাকলে শুধু প্রথমটির আগে article বসে, both বসে না। তবে 'a poet and a philosopher' বিকল্পও ব্যাকরণে চলে।
+2|6|5|একই ব্যক্তি দুটি পরিচয়ের অধিকারী হলে শুধু প্রথমটির আগে article বসে: Iqbal was a poet and philosopher। both ও the যুক্ত বিকল্পগুলো ভুল।
+3|0|4|medium-এর plural media; তাই media আসলে plural। এই প্রশ্নে agenda বর্তমানে singular হিসেবে চলে, তাই বইয়ের উত্তর বিতর্কিত।
+3|1|6|ethics (নীতিশাস্ত্র) -s দিয়ে শেষ হলেও বিষয়ের নাম হিসেবে singular verb নেয়। books, universities, princes সাধারণ plural, তাই singular হয় না।
+3|2|6|cattle নিজেই plural, তাই cattles ভুল। গোনার সময় head-এর plural হয় না: ten head of cattle (zero plural)।
+3|3|4|Latin শব্দ appendix-এর plural appendices (-ix → -ices)। তাই singular হলো appendix।
+3|4|4|Radii হলো radius-এর plural (Latin -us → -i)। Agendum ও Physics singular, Civics বিষয় হিসেবে singular ধরা হয়।
+3|5|4|Latin শব্দ appendix-এর plural appendices (-ix → -ices)। তাই singular হলো appendix।
+3|6|4|Bacteria হলো bacterium-এর plural (-um → -a)। Analysis ও Vertebra singular, Furniture uncountable।
+4|0|1|Virgin সবসময় Feminine, এর আলাদা পুরুষবাচক শব্দ নেই। Maid-এর পুরুষ servant, Bride-এর Bridegroom এবং Hen-এর Cock আছে।
+4|1|7|death (মৃত্যু) কে প্রাণ আছে এমন ধরে নিলে (personification) শক্তিশালী বিষয় বলে Masculine ধরা হয়। miss মানুষ হিসেবে feminine, spring ও liberty feminine ধরা হয়।
+4|2|3|bee-এর (মৌমাছি) পুরুষ রূপ drone। Drake হাঁসের পুরুষ, Dam প্রাণীর মা, Doe হরিণীর রূপ।
+5|0|2|Neither of + plural-এর পরে singular verb বসে এবং girls স্ত্রীলিঙ্গ বলে possessive her হবে: her homework। hers-এর পরে noun বসে না।
+5|1|5|anybody কোনো নির্দিষ্ট ব্যক্তিকে বোঝায় না, তাই এটি Indefinite pronoun। অন্যান্য উদাহরণ: some, any, none।
+5|2|4|whoever (যেই হোক) অনির্দিষ্ট antecedent বোঝায় এবং who + ever দিয়ে গঠিত, তাই এটি compound relative pronoun। বইয়ে 'compound pronoun' ধরা হয়েছে।
+5|3|5|any কাউকে নির্দিষ্ট না করে অনির্দিষ্টভাবে বোঝায়, তাই Indefinite pronoun। this হলো Demonstrative, either Distributive।
+5|4|3|those কোনো ব্যক্তি বা বস্তুকে আঙুল তুলে নির্দিষ্ট করে, তাই Demonstrative pronoun। yourself Reflexive, he Personal, who Relative/Interrogative।
+5|5|4|who, what ও which একটি clause-কে অন্য clause-এর সাথে যোগ করে এবং আগের noun-এর কথা বলে, তাই Relative pronoun। প্রশ্নে ব্যবহৃত হলে এরা Interrogative।
+5|6|8|car-এর আগে মালিকানা বোঝাতে possessive adjective বসে। 'আমাদের গাড়ি' = our car।
+5|7|3|This is my coat-এ this নিজেই বিষয় (subject), noun-এর আগে নয়, তাই Demonstrative pronoun। বাকি বাক্যে these/this/that noun-এর আগে বসে adjective হয়েছে।
+5|8|1|There was a river in the distance-এ কোনো I, we, she, him-এর মতো personal pronoun নেই। অন্য তিনটিতে us, we, she, him ইত্যাদি আছে।
+5|9|5|দুজন একে অপরকে চেনে বোঝাতে each other বসে। 'ourselves' বসালে বোঝায় প্রত্যেকে নিজেকে চেনে।
+5|10|6|না-বোধক বাক্যে (don't remember) something/everything বসে না, anything বসে। nothing বসালে double negative হয়ে যায়।
+5|11|7|একসাথে তিন person থাকলে ক্রম 2-3-1, অর্থাৎ You, he and I। (আত্মদোষ স্বীকারে 1 আগে বসে।) তাই A ঠিক।
+5|12|8|One-এর possessive হলো one's, তাই One should obey one's parents। their বা the বসানো ভুল। (নোট: parent একবচন, ছাপায় ছোট ত্রুটি আছে, তবু one's যুক্ত বিকল্পটিই সঠিক।)
+5|13|7|তিন person একসাথে থাকলে ক্রম 2nd, 3rd, 1st (231)। অর্থাৎ You, she and I। I সবসময় শেষে।
+5|14|8|athlete (ক্রীড়াবিদ) পুরুষ ধরে leg-এর আগে his বসেছে। an/the নির্দিষ্টভাবে কার পা বোঝায় না; its প্রাণীর ক্ষেত্রে।
+6|0|1|few মানে খুব কম, প্রায় নেই, অর্থাৎ hardly any। এটি a few (কিছু আছে) থেকে আলাদা।
+6|1|7|flight আসলে noun, কিন্তু passenger-এর পরে বসে বিশেষণের মতো কাজ করছে। No passenger flight-এ passenger noun হয়ে flight-কে বর্ণনা করছে (noun as adjective)।
+6|2|3|What book do you want?-এ what, book noun-কে বর্ণনা করছে (কোন বই), তাই Interrogative adjective। C-তে what একা বসেছে, সেটি pronoun।
+6|3|1|Positive attitude-এর positive (যথার্থ/নিশ্চিত) জোর দেওয়ার মতো করে ধরা হয়েছে। এই উত্তর সন্দেহজনক, কারণ এখানে positive সাধারণ গুণবাচক।
+6|4|1|lighted candle-এ lighted একটি verb থেকে তৈরি কিন্তু candle-কে বর্ণনা করছে, তাই এটি Participle adjective। She has lighted a candle-এ lighted verb।
+7|0|4|as fast as he (can) যেখানে can উহ্য থাকতে পারে, তাই C ও D দুটিই ঠিক। বইয়ের উত্তর C: as he সরাসরি comparison ঠিক রাখে।
+7|1|4|আগের দিনের তুলনায় ভালো বোঝাতে comparative better বসে, এবং comparatively বাড়তি। good...than ও best...than ভুল।
+7|2|1|Nurul is the best boy in the class-এ the best বসেছে, যা দলের মধ্যে সর্বোচ্চ বোঝায়। বাকি বাক্যে so...as/ very few positive রূপ।
+7|3|4|than যুক্ত বাক্য Comparative; as...as বা so...as যুক্ত বাক্য Positive। A-তে taller than আছে, তাই এটি positive নয়।
+7|4|3|one of the most + plural noun superlative-এর চিহ্ন, তাই Hamlet is one of the most popular dramas সঠিক। B-তে more...than আছে, সেটি comparative।
+7|5|4|অ্যালুমিনিয়াম রুপা ও সোনা বাদে সবার চেয়ে ভালো, অর্থাৎ রুপা ও সোনা অ্যালুমিনিয়ামের চেয়ে ভালো পরিবাহী। C ঠিক এই অর্থ দেয়।
+7|6|5|superlative-এর আগে the বসে; little-এর superlative হলো least। তাই I have the least money।
+7|7|2|Superlative → Negative করতে No other/No + comparative + than। No friend is better than he — he সাবজেক্ট রূপ, কারণ than-এর পরে verb উহ্য আছে।
+7|8|7|বেতন (salary) কে শিক্ষকের সাথে নয়, শিক্ষকের বেতনের সাথে তুলনা করতে হয়, তাই than that of a teacher। that of = the salary of।
+7|9|4|as + adjective + as হলো Positive degree; than যুক্ত বাকি তিনটি Comparative। তাই Dina is as tall as Mona comparative নয়।
+8|0|1|shortly (শীঘ্রই) leaving ক্রিয়ার সময় জানাচ্ছে, তাই এটি adverbial (adverb-এর কাজ করা শব্দ)। এটি subject বা complement নয়।
+8|1|3|taste/smell/feel linking verb, তাই এর পরে adjective (bad) বসে, badly নয়। তবে play ক্রিয়ার পরে adverb লাগে, তাই 'played bad' ভুল। The medicine does not taste too bad সঠিক।
+8|2|1|সাধারণত adverb (manner) verb/object-এর পরে বসে: speaks English fluently। rarely ও always সাধারণত verb-এর আগে বসে, আর walks rarely his dog-এ জায়গা ভুল।
+11|0|1|We make baskets-এ make-এর পরে object (baskets) আছে; object ছাড়া অর্থ সম্পূর্ণ হয় না, তাই transitive verb (সকর্মক ক্রিয়া)।
+11|1|3|এই প্রশ্নে বইয়ের মতে primary ও modal মিলিয়ে নির্দিষ্ট তালিকা ধরে উত্তর twelve। am, is, are, was, were, do, does, did, have, has, had, be গুনে বারোটি হয়।
+11|2|7|pressing এসেছে press ক্রিয়া থেকে, কিন্তু need noun-কে বর্ণনা করছে, তাই এটি verbal adjective (ক্রিয়া থেকে তৈরি বিশেষণ)।
+11|3|1|Fire burns-এ burn-এর পরে কোনো object নেই এবং অর্থ সম্পূর্ণ, তাই Intransitive verb (অকর্মক ক্রিয়া)।
+11|4|1|loves-এর পরে object me আছে (কাকে ভালোবাসে?), তাই Transitive verb।
+11|5|6|to + verb-এর মূল রূপ (take) থাকলে to হলো infinitive marker। to-এর পরে noun থাকলে সেটি preposition হতো।
+11|6|4|Inchoative verb শুরু হওয়া বা হয়ে ওঠা বোঝায়। It is growing dark মানে অন্ধকার হয়ে আসছে, তাই B ঠিক; is dark শুধু অবস্থা।
+11|7|7|bearing ঠিক participle। A-তে blow ভুল (blew হবে), B-তে came ভুল (come হবে), D-তে go ভুল (went হবে)।
+11|8|3|subject it singular, তাই present tense-এ verb-এর শেষে -s/es বসে: it faces। face বা facing এখানে ঠিক হয় না।
+12|0|1|I love reading books-এ reading হলো object, অর্থাৎ noun-এর কাজ করছে, তাই Gerund। অন্য বাক্যগুলোতে reading/running adjective বা participle-এর কাজ করে।
+12|1|5|to have + V3 (to have acted) হলো Perfect infinitive। এটি tense নয়, তাই past continuous ইত্যাদি ভুল।
+12|2|5|would rather ... than-এর দুই পাশে to ছাড়া verb-এর মূল রূপ বসে: starve than beg। to beg বা begging ভুল।
+12|3|5|Gerund (leaving)-এর আগে possessive (his) বসে, him বা he নয়। insisted on his leaving মানে সে বাড়ি ছাড়তে জোর করল।
+12|4|5|কোনো কাজের উদ্দেশ্য বোঝাতে to + verb (infinitive) বসে: came to England to learn English। for to learn ভুল।
+12|5|5|forbid-এর পরে to + verb বসে: forbade him to go। forbid-এর সাথে নিজে না-বোধক অর্থ আছে, তাই not বসে না।
+12|6|2|Hearing the noise-এ hearing আগের কাজের সময় বোঝায় এবং boy-কে বর্ণনা করছে, তাই Present participle। noun হলে subject/object হতো।
+12|7|1|Walking is a good exercise-এ walking বাক্যের subject, অর্থাৎ noun-এর কাজ করছে, তাই Gerund।
+12|8|1|fond of (preposition)-এর পরে verb-ing বসে এবং তা noun-এর কাজ করে, তাই playing হলো Gerund।
+12|9|5|give up-এর পরে verb-ing (gerund) বসে: gave up playing football। to play বা play ভুল।
+12|10|5|hear him-এর পরে চলমান কাজ বোঝাতে verb-ing বসে: I heard him saying this। said ভুল, কারণ V3 এখানে চলে না।
+12|11|4|launching of the ship-এ launching হলো verbal noun (the + V-ing + of): আগে the এবং পরে of আছে। বাকি বাক্যে এই গঠন নেই।
+12|12|1|Singing to myself হলো gerund, বাক্যের subject-এর কাজ করছে। of swim, eat voraciously, by read ভুল, কারণ preposition ও subject-এর পরে -ing বসে।
+13|0|1|swim-swam-swum: Past participle (V3) হলো swum। swam হলো Past (V2)।
+13|1|3|choose-chose-chosen: V3 হলো chosen। chose হলো V2।
+13|2|3|know-knew-known: simple past হলো knew। fall-এর past fell, arise-এর arose, draw-এর drew, অর্থাৎ fallen, arisen, drawn হলো V3।
+13|3|3|forget-forgot-forgotten: V3 হলো forgotten। freeze-এর V3 frozen, hide-এর hidden, go-এর gone, তাই A, B, C ভুল।
+13|4|3|প্রশ্নে V3 ধরা হলে overwrite-overwrote-overwritten। তবে undid, sank, smote সবই V2 হিসেবে ঠিক, তাই প্রশ্ন অস্পষ্ট।
+14|0|1|সময়ের মধ্যে (এখন থেকে ১৫ মিনিটের ভেতর) বোঝাতে in বসে: in 15 minutes। by দিলে নির্দিষ্ট সময়ের আগে বোঝায়।
+14|1|3|across the country মানে সারা দেশজুড়ে। into/for এখানে অর্থ মেলায় না।
+14|2|5|দাম বোঝাতে at ব্যবহৃত হয়: at such price। অন্য বাক্যে at the district (in the district), in 11 o'clock (at 11 o'clock), into his bedroom (in his bedroom) ভুল।
+14|3|5|দাম বোঝাতে at/for বসে, তাই at 5000 taka ঠিক। তবে A (to the river bank) ও ঠিক, কারণ গন্তব্য বোঝাতে to বসে, তাই প্রশ্ন সন্দেহজনক।
+14|4|3|He walked across the stage সঠিক preposition-যুক্ত, অর্থাৎ 'across' ঠিক বসেছে। প্রশ্নটি 'not appropriate' চাইলেও সব বাক্যই ঠিক দেখা যায়, তাই বইয়ের উত্তর যাচাইযোগ্য।
+14|5|5|জিনিস কেনার দাম বোঝাতে buy ... for/at বসে: bought for 500 taka। বাকি বাক্যে on Thursday, at 11 o'clock, in February হবে।
+14|6|7|'আবিষ্কারের আগে' বোঝাতে prior to the বসে। with the বা after the অর্থ উল্টো করে দেয়।
+15|0|1|দুটি বিকল্প (গ্রহণ করতে পারো, ফেরাতে পারো) বোঝাতে or বসে। but বসালে বিপরীত অর্থ হতো।
+15|1|1|There is no mother but loves-এ but মানে who does not (যে ভালোবাসে না এমন নেই), তাই এটি negative relative।
+15|2|3|প্রশ্নে though-এর সাথে yet সবচেয়ে স্বাভাবিক জোড়া। বইয়ের উত্তর occasionally (মাঝেমধ্যে), যা বাক্যে বসে কিন্তু সবচেয়ে ভালো উত্তর নয়।
+15|3|1|so মানে ফলে/তাই, কারণ থেকে সিদ্ধান্ত বোঝায়, তাই এটি illative conjunction: He was sincere and so he gained prominence।
+16|0|1|moral শব্দের আগে im- যোগ করে immoral (অনৈতিক) হয়েছে, তাই এতে prefix আছে। immediate, immense, important-এর im- মূল শব্দের অংশ।
+16|1|1|irritable শব্দের ir- মূল শব্দের অংশ (irritate থেকে), prefix নয়। irrational, irresponsible, irregular-এ ir- না-বোধক prefix।
+16|2|3|over- prefix মানে অতিরিক্ত, আর populated মানে জনবহুল। তাই overpopulated = too many people।
+18|0|1|Principal clause একা অর্থ সম্পূর্ণ করে: I have a cow। which is red কোনো noun-কে ধরে থাকে, তাই Subordinate clause।
+18|1|6|no kith and kin (কোনো আত্মীয়স্বজন) হলো object-এর অংশ, অর্থাৎ noun-এর কাজ করছে, তাই Noun phrase।
+18|2|2|The man ... is an architect হলো principal clause এবং who sat next to me হলো subordinate clause। একটি principal ও একটি subordinate থাকলে Complex sentence।
+18|3|5|He is so weak that he cannot walk-এ that-clause weak (বিশেষণ)-এর ফল জানায়, তাই Adverb clause। অন্য বিকল্পগুলোর clause noun বা adjective-এর কাজ করে।
+18|4|5|if you are a student শর্ত বোঝায় এবং allowed ক্রিয়ার সাথে যুক্ত, তাই Adverb clause (শর্ত)। অন্যগুলো noun-কে বর্ণনা করে (adjective clause)।
+18|5|4|The amount (that) I had in the bank-এ clause noun amount-কে বর্ণনা করছে, তাই Adjective clause। বাকিগুলো noun বা adverb clause।
+18|6|7|at sunset-এ কোনো subject-verb নেই, তাই এটি clause নয়, phrase। এটি সময় জানায়, তাই Adverb phrase।
+18|7|2|This letter proves that he is honest-এ দুটি clause that দিয়ে যুক্ত, তাই Complex sentence। বাকিগুলোতে একটিই clause, তাই Simple।
+18|8|7|আন্ডারলাইন করা অংশ প্রশ্নে না থাকলেও marked উত্তর prepositional phrase। by dint of hard work-এর মতো preposition দিয়ে শুরু হওয়া গুচ্ছই prepositional phrase।
+17|0|7|habit (অভ্যাস) noun; verb রূপ habituate (অভ্যস্ত করা), -ate verb-এর চিহ্ন। habitual ও habitable adjective, habitat noun।
+17|1|4|Bravo! বাহবা বোঝায়, হঠাৎ আবেগ প্রকাশ করে, তাই Interjection।
+17|2|8|noun rotation + -ally = rotationally (adverb)। rotatory ও rotational adjective, rotating verb-এর রূপ।
+17|3|1|twice (দুবার) repeated ক্রিয়া কতবার হয়েছে তা জানায়, তাই Adverb।
+17|4|5|beneficial (উপকারী) adjective; এর noun হলো benefit (উপকার)। beneficiary মানে উপকারভোগী ব্যক্তি, তাই সঠিক নয়।
+17|5|8|softly হলো adjective soft + -ly দিয়ে তৈরি adverb। livelihood, responsibility ও friendliness noun।
+17|6|8|fluently-এর -ly suffix adverb বানায় এবং spoke ক্রিয়ার ধরন জানায়। অন্য বাক্যের solvable, structural, spectacular adjective।
+17|7|1|early এখানে riser noun-কে বর্ণনা করছে, তাই Adjective। এটি adverb হতো যদি ক্রিয়ার সাথে বসত।
+17|8|6|Wholesome (স্বাস্থ্যকর) -some suffix দিয়ে adjective। যেমন handsome, troublesome।
+17|9|5|conclude-এর noun হলো conclusion (-sion noun বানায)। Conclusively adverb, Conclusive adjective।
+17|10|6|benefit-এর adjective হলো beneficial (-ial adjective-এর চিহ্ন)। Beneficially adverb, Beneficiary noun।
+17|11|5|forget-এর noun হলো forgetfulness। Forgotten হলো V3, Forgetfully adverb, Forgetful adjective।
+17|12|8|Fairly -ly যুক্ত adverb, noun নয়। Childhood, Purity, Loneliness সবই abstract noun।
+17|13|1|It will right itself-এ right একটি ক্রিয়া (শুধরে নেওয়া), কারণ will-এর পরে verb বসেছে। অন্য বাক্যে right noun বা adjective বা adverb।
+17|14|4|None but the brave-এ but মানে except (ছাড়া), এবং পরে noun (the brave) আছে, তাই এটি preposition। We tried hard but...-এ but conjunction।
+17|15|1|I have told you twice-এ twice ক্রিয়া told-কে কতবার জানাচ্ছে, তাই Adverb।
+17|16|3|enough adjective-এর পরে বসে ক্রিয়ার মাত্রা জানাচ্ছে (wise enough), তাই এখানে Adverb। noun-এর আগে হলে adjective হতো।
+17|17|6|home-এর adjective হলো homely (-ly noun-এর পরে adjective বানাচ্ছে, যেমন friendly)। homelike কম প্রচলিত, homage অর্থ ভিন্ন।
+17|18|6|contempt-এর adjective হলো contemptible (-ible adjective-এর চিহ্ন)। Contemptation ভুল শব্দ।
+17|19|1|All spoke...-এ All কোনো noun-এর আগে নেই, নিজেই subject-এর কাজ করছে, তাই Pronoun।
+17|20|1|took the 'round'-এ the-এর পরে বসায় round noun (হাসপাতাল ঘুরে দেখা)। the-এর পরের শব্দ সাধারণত noun।
+17|21|6|extraordinary (অসাধারণ) -ary দিয়ে শেষ হওয়া adjective। এটি কিছুর গুণ বর্ণনা করে।
+17|22|4|before-এর পরে I came (subject + verb) আছে, তাই এটি দুটি clause যুক্ত করছে। এখানে before conjunction। noun বা pronoun থাকলে preposition হতো।
+17|23|6|Homely noun home + -ly দিয়ে তৈরি adjective (ঘরোয়া)। সাধারণত -ly মানে adverb নয়, এটি ব্যতিক্রম।
+17|24|8|Weak-এর adverb হলো weakly, verb নয়। প্রশ্ন 'adjective → verb' জোড়া চাইলে weakly মেলে না। False-falsify, Sure-ensure ও Able-enable ঠিক।
+17|25|6|contempt-এর adjective হলো contemptible (-ible adjective-এর চিহ্ন)। Contempting ও Contemptation ভুল।
+17|26|1|know-how = verb know + adverb how, অর্থাৎ 'দক্ষতা'। hold-all, hear-say, make-up অন্য গঠন।
+17|27|7|-ify হলো verb-এর suffix: glorify (গৌরবান্বিত করা)। idiocy noun, joyously adverb, horrible adjective।
+17|28|2|ricochet (গুলি লেগে ফিরে আসা) ও imprimatur (অনুমতি) দুটিই noun। ordain ও pontificate verb, তাই A ও C উভয় সঠিক।
+17|29|7|reconnoitre (গোপনে দেখা) ও retch (বমি করার চেষ্টা) দুটিই verb। rectitude noun, retardant noun/adjective।
+17|30|1|best-seller = adjective best + noun seller। short-cut ও easy-chair-ও adjective+noun গঠন, তাই প্রশ্নে অস্পষ্টতা আছে।
+17|31|8|economically (-ically) adverb। economize verb, economic ও economical adjective।
+17|32|3|hoity-toity মানে উদ্ধত, যা adjective। hokum ও hogwash noun (বাজে কথা)।
+17|33|1|He is the right man-এ right noun man-কে বর্ণনা করছে, তাই adjective। Serve him right-এ right adverb, matter of right-এ noun।
+17|34|7|I can assure you-এ can-এর পরে assure verb। dependent adjective, trouble noun, silently adverb।
+17|35|8|cautiously (-ly) ক্রিয়া proceeded-কে বর্ণনা করছে, তাই Adverb। অথচ A-তে correctly-ও adverb, তাই প্রশ্ন অস্পষ্ট।
+17|36|7|Jab (খোঁচা মারা) verb হতে পারে। misleading ও Lacklustre adjective, Dealer noun (-er)।
+17|37|1|came round to their belief-এ round ক্রিয়া came-এর সাথে adverb। first round-এ noun, round table-এ adjective।
+17|38|1|the reason why he did it-এ why আগের noun reason-কে ধরে clause যোগ করছে, তাই relative adverb। Why did he come? প্রশ্নে interrogative।
+17|39|1|Down went the Royal George-এ down ক্রিয়ার আগে বসে দিক জানাচ্ছে, তাই Adverb। down train-এ adjective, to down him-এ verb।
+17|40|1|round hole-এ round noun hole-কে বর্ণনা করছে, তাই adjective। first round-এ noun।
+17|41|8|Enticingly (-ly) adverb। Entrench, Entice, Entomb verb।
+17|42|5|Levity (-ity) noun (হালকা মেজাজ)। Levelly adverb, Lewd ও Lexical adjective।
+17|43|1|men of like build-এ like (সমান) build-এর noun-কে বর্ণনা করছে, তাই adjective। his like-এ noun, children like-এ verb।
+17|44|8|প্রশ্ন 'adjective → verb' জোড়া খুঁজছে। weak-এর verb weaken, weakly adverb, তাই weak-weakly ভুল জোড়া।
+17|45|1|Draw near and listen-এ near ক্রিয়া draw-এর পরে এসে দিক বোঝায়, তাই Adverb। relation-এর আগে adjective, nears verb।
+17|46|9|fittable-fit জোড়া উল্টো; verb fit-এর adjective fittable। enterance-ও ভুল বানান (entrance হবে), তাই দুটি ভুল জোড়া আছে।
+17|47|2|eyesore (চোখের কাঁটা) an-এর পরে বসেছে এবং noun। an-এর পর noun বা adjective + noun বসে।
+19|0|3|Simple → Complex করতে object-এর জায়গায় noun clause বসে: I know who you are। বাক্যটি present tense, তাই were বা be ঠিক নয়, আর who you are-এ subject আগে বসে (are you নয়)।
+19|1|5|had to suffer = suffer ছাড়া উপায় ছিল না। তাই negative হলো He could not but suffer (but = ছাড়া)। A ও B অর্থ বা গঠনে মেলে না।
+19|2|1|কাউকে কিছু দেওয়া হলে যাকে দেওয়া হয় সে indirect object, আর যা দেওয়া হয় সে direct object। এখানে him হলো indirect object, certificate হলো direct object।
+19|3|3|If-clause বাদ দিয়ে noun বসিয়ে simple বাক্য হয়: Your success will make me happy। if you succeed → your success।
+19|4|5|Only = None but। Only an honest man is happy → None but an honest man is happy। No honest man is unhappy-এ অর্থ বদলে যায় না কিন্তু ছক ঠিক নয়।
+19|5|3|Complex করতে noun clause: Tell me what your name is। what-এর পরে subject (your name) আগে, verb পরে বসে, তাই 'what is your name' ভুল।
+19|6|5|Every + noun + Positive → There is no + noun + but + verb। অর্থাৎ There is no mother but loves her child। A ও D-এর অর্থ আলাদা হয়ে যায়।
+19|7|9|May you live long শুভকামনা বা প্রার্থনা বোঝায়। May দিয়ে শুরু শুভেচ্ছা বাক্যকে Optative sentence বলে।
+19|8|5|Only = None but। তাই None but an honest man is happy হলো সঠিক negative বাক্য।
+19|9|3|where he was born = জন্মস্থান, তাই native village দিয়ে বাক্য সংক্ষিপ্ত হয়: He died in his native village। এটি সবচেয়ে সংক্ষিপ্ত simple form।
+19|10|5|Every + noun → There is no + noun + but/who does not। দুটি বিকল্প ঠিক: There is no mother who does not love her child এবং There is no mother but loves her child।
+19|11|5|cannot but do = do না করে পারে না = must do। তাই affirmative হলো You must do it।
+19|12|1|মূল ডেটায় উত্তর চিহ্নিত নেই; সঠিক উত্তর B (You are a rogue, and must go away at once)। এটি সাধারণ assertive বাক্য, বাকিগুলো degree পরিবর্তনের উদাহরণ।
+19|13|2|Compound sentence-এ দুটি স্বাধীন clause and/but/or/so দিয়ে যুক্ত থাকে: I did this and so offended him। because থাকলে complex।
+19|14|2|If he helps us-এ if দিয়ে subordinate clause আছে, তাই Complex। or যুক্ত বাক্য compound।
+19|15|1|চারটিই সাধারণ তথ্য বা অভিমত জানাচ্ছে, কোনো প্রশ্ন বা আদেশ নেই, তাই সবগুলোই Assertive।
+19|16|2|Let us read or we shall not pass-এ or দুটি স্বাধীন clause যুক্ত করছে, তাই Compound। if/when থাকলে complex।
+19|17|2|The evil that men do-এ that men do clause noun evil-কে বর্ণনা করছে, তাই Complex। বাকিগুলোতে শুধু একটি clause।
+19|18|5|সবগুলো বাক্যই হ্যাঁ-বোধক (not নেই), তাই Affirmative।
+19|19|4|Besides being a physician-এ besides + gerund phrase আছে, তাই prepositional phrase। তবে During sorting-ও prepositional phrase, তাই প্রশ্ন বিতর্কিত।
+19|20|7|Negative প্রশ্ন বানাতে Didn't + subject + V1 বসে: Didn't ... take mighty pride in ...? did-এর পরে verb-এর মূল রূপ take বসে, took নয়।
+19|21|4|As he felt ..., he blessed → He felt a great love for them and blessed them। Compound-এ and দিয়ে দুটি clause জোড়া লাগে। 'fell' বানান ভুল।
+19|22|1|সাধারণ বিবরণ দেওয়া বাক্য Affirmative। A ও C ঠিক, B-তে of no avail না-বোধক অর্থ দেয়, আর D বিস্ময়সূচক (What a ...!), তাই Exclamatory।
+19|23|1|সাধারণ কথা বা তথ্য দিলে Assertive। I have ever been round the sun ভুল গঠন, কারণ ever-এর জায়গা ঠিক নয়।
+19|24|4|Compound → Simple: but = in spite of + V-ing। তাই In spite of being terribly unhappy। off/in/on ভুল preposition।
+19|25|5|সব ঠিক Affirmative বাক্য statement। How big they are! বিস্ময় প্রকাশ করছে, তাই Exclamatory।
+19|26|4|but = in spite of + V-ing: In spite of being terribly unhappy, he did not blame the girl। off/in/on বসালে preposition ভুল হয়।
+19|27|2|who is reported clause noun woman-কে বর্ণনা করছে, তাই Complex। A ও C-তে participle phrase আছে, clause নেই, তাই simple।
+19|28|1|warning আগে, funnel cloud দেখা গেছে পরে। বইয়ের উত্তর C, তবে এতে ক্রম উল্টে যায়, তাই উত্তর বিতর্কিত।
+19|29|9|Do it at once আদেশ বোঝায় এবং subject (you) অনুক্ত। বাকিগুলো statement বা প্রশ্ন।
+19|30|5|Affirmative → Negative: Man is mortal → No man is immortal। No man is mortal অর্থ উল্টে দেয়।
+19|31|5|Whenever there is smoke, there is fire → There can be no smoke without fire। অন্য বিকল্পে ব্যাকরণ ভুল।
+19|32|5|Only = None but। তাই Only the evening star has appeared → None but the evening star has appeared।
+19|33|2|I offered him a gift as he did a good job-এ as দিয়ে subordinate clause আছে, তাই Complex। বাকি তিনটি and/or/therefore দিয়ে compound।
+19|34|9|Do not go near the water ও Never tell a lie উভয়ই আদেশ/নিষেধ, তাই Imperative। Unless... শর্ত, তাই complex।
+19|35|1|Quackery-র আবেদন শিক্ষিত লোকদের কাছেও শক্তিশালী, অর্থাৎ শিক্ষিতরাও আকৃষ্ট হয়। D ঠিক এই অর্থ দেয়।
+19|36|6|Despite = inspite of the fact that, অর্থাৎ আকার, আকৃতি ও কাজ আলাদা হলেও 46টি chromosome একই। D ঠিক এই অর্থ দেয়।
+19|37|9|May + subject দিয়ে শুভকামনা বোঝায় (May you pass), তাই Optative। Long live the king-ও optative, কিন্তু বইয়ে প্রথমটি ধরা।

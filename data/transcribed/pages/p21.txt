@@ -1,0 +1,31 @@
+23|34||Choose from below to complete the sentence: Walk carefully lest you ___.|should fall down~may fall down|should fall down|lest এর পরে should + V1।
+23|35||Rishan walks as if he ___ lame.|were~is|were|as if এর পরে কাল্পনিক ভাব, তাই were।
+23|36||I ___ to meet you ever since I read your first novel.|hope~have hoped|have hoped
+23|37||It was quite long since we ___ any letter from you.|received~had not received|had not received
+23|38||The thief ran away ___ he should be caught.|lest~unless|lest
+23|39||He said that he ___ be faithful to his promise.|will~would|would
+23|40||Hasan informs that Zara ___ the work already.|finished~has finished|has finished
+23|41||The thief said that he was ashamed of what he ___.|did~had done|had done
+23|42||She spoke as though she ___ all.|had known~knew|had known
+23|43||They ___ the jewellery and walked out of the retail outlet as if they hadn't done anything.|have stolen~stole|stole
+23|44||We eat ___ we may live.|so that~because|so that
+23|45||We have been working hard ___ we can win this year's challenge.|that~so that|so that
+24|1||He as well as his parents ___ spending vacation abroad.|is~was|is|as well as এর আগের subject (He) অনুযায়ী verb।
+24|2||These books ___ me.|belongs to~belong to|belong to
+24|3||Rina, as well as her sister, ___ gone shopping.||has
+24|4||The principal along with his students ___ planting trees for two hours.||has been
+24|5||The verb agrees with its subject in:|The mother together with the daughter was walking slowly.~The mother together with the daughter were walking slowly.|The mother together with the daughter was walking slowly.
+24|6||The decoration of the new office block, including the furniture and curtains, ___.|is most pleasing~are most pleasing|is most pleasing
+24|7||Neither the moon nor the stars ___ visible last night.||were|nor এর কাছের subject (stars) অনুযায়ী verb।
+24|8||Which sentence is correct?|One of my sisters is a nurse.~One of my sister's are a nurse.|One of my sisters is a nurse.
+24|9||Choose the correct sentence.|All of it are depending on you.~All of it depends on you.|All of it depends on you.
+24|10||Slow and steady ___ the race.||wins
+24|11||At least one of the students ___ full marks every time.|gets~get|gets
+24|12||Identify the error in the following sentence: 'Each of the students are responsible for their homework.'||are|Each of + বহুবচন = একবচন verb (is)।
+24|13||The news ___ always bad nowadays.||is
+24|14||Three-fourths of the work ___ finished.|has been~have been|has been
+24|15||Coffee and tea ___ served in the dinner party.|was~were|were
+24|16||Which of these is correct?|None of his friends has taken breakfast.~None of his friends have taken breakfast.|None of his friends have taken breakfast.
+24|17||One of the crucial ___.|problems of the day is price spiral~problem of the day is price spiral|problems of the day is price spiral
+24|18||Two-thirds of the mega city ___.|has been destroyed by dynamite~have been destroyed by dynamite|has been destroyed by dynamite
+24|19||Identify the correct sentence.|Each of the student has completed their assignment.~Each of the students has completed her or his assignment.|Each of the students has completed her or his assignment.

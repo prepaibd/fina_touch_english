@@ -1,0 +1,169 @@
+20|0|7|Passive-এ has been lost (Present Perfect) আছে, তাই Active-এ has/have + V3 হবে। by me-র me হলো Active-এর subject I, তাই I have lost my book। had lost হলো Past Perfect, ভুল।
+20|1|3|have to একটি modal-এর মতো কাজ করে। Passive-এ have/has to be + V3 বসে: This has to be admitted by you। had to Past, তাই ভুল।
+20|2|4|Let দিয়ে শুরু আদেশ-বাক্যের Passive: Let + object + be + V3 + by...। তাই Let it be done by him। be-এর পরে to বসে না।
+20|3|2|Active বাক্য Past Indefinite (undertook)। Passive-এ was/were + V3 বসে এবং object (the sea voyage) subject হয়: The sea voyage was undertaken by Elizabeth unwillingly।
+20|4|5|Who দিয়ে প্রশ্নের Passive-এ by whom বা who ... by আসে। Who was it painted by সঠিক গঠন। বাকি অপশনে auxiliary বা by/with-এর ক্রম ভুল।
+20|5|5|Who-প্রশ্নের Passive শুরু হয় By whom দিয়ে। taught (Past) → was taught, আর object grammar হয় subject: By whom was grammar taught you? বইয়ের উত্তর B।
+20|6|2|Passive বাক্যে be verb + V3 থাকে। The room has been cleaned-এ has been + cleaned আছে, অর্থাৎ Passive। বাকি তিনটি Active, কারণ কাজ করছে Somebody বা They।
+20|7|7|Passive-এ by-phrase নেই। তাই Active-এ general subject People বসাও। is spoken (Present) → speak, People বহুবচন বলে speaks ভুল।
+20|8|7|was being helped (Past Continuous Passive) → Active-এ were helping। by-এর পরের some boys হলো Active-এর subject। were helped ভুল।
+20|9|6|What do you want? Present Indefinite, তাই Passive-এ What is wanted by you? (do ফেলে is + V3)। wanting বসানো ভুল।
+20|10|7|Passive-এ কে করছে বলা নেই, তাই Active-এ সাধারণ subject One বসাও। One-এর সাথে one's বসে, his নয়। তাই One should keep one's promises।
+20|11|5|Who is calling me? Present Continuous। Passive: By whom am I being called? Continuous-এর Passive-এ am/is/are + being + V3 বসে।
+20|12|1|Object (idle people) এখন subject। don't like → are not liked। do/does ফেলে be verb + not + V3 বসাও। by us ঠিক।
+20|13|5|Who-প্রশ্ন Passive হলে By whom দিয়ে শুরু। Present Continuous-এর জন্য am being called। have been called ভুল, কারণ Tense মেলে না।
+20|14|4|Let দিয়ে শুরু বাক্যের Passive: Let + object + be + V3 + by...। sing-এর V3 হলো sung (sang নয়)। তাই Let a song be sung by her।
+20|15|3|can থাকলে Passive-এ can be + V3 বসে: The poem can be recited by me। could Past, তাই এখানে চলবে না।
+20|16|2|এই প্রশ্নে মূল Active বাক্য নেই। Past Indefinite-এর সাধারণ Passive হলো was + V3: The signal was opened by the traffic police। B-তে is being, C-তে opend বানান ভুল, D-তে was to be অর্থ বদলে দেয়।
+20|17|1|Reflexive object মানে কাজের ফল নিজের ওপরেই পড়ে: He was hurt by himself। এতে Passive আছে এবং himself নিজেকে বোঝায়। B-তে president হলো complement।
+20|18|8|The rose smells sweet-এ verb Active হলেও অর্থ Passive-এর। এর complement sweet: The rose is sweet when it is smelt। বাকি অপশনে সাধারণ Continuous Passive আছে।
+20|19|1|elect, make, call, name-এর পরে object-এর পরিচয় বোঝাতে আরেকটি অংশ থাকে (factitive object)। He was made king-এ king সেই অংশ। বাকি বাক্যে এমন অংশ নেই।
+20|20|8|laugh at, talk of এই group verb Passive হলেও preposition (at) রেখে দিতে হয়: The lame man was laughed at by the boys। এখানে laugh intransitive (object নেই), তাই preposition-সহ Passive হয়।
+20|21|4|আদেশ-বাক্যের Passive: Let + object + be + V3। take care of-এর Passive taken care of, preposition of বাদ যাবে না। তাই Let your health be taken care of।
+20|22|2|Fayeza is singing a song Present Continuous। Passive-এ is being + V3: A song is being sung by Fayeza। sung ঠিক, sang ভুল।
+20|23|8|make + object + V1 Active-এর গঠন। Passive-এ make-এর পরে to + V1 বসে: He was made to go outside। turned out অর্থ বদলে দেয়।
+20|24|7|Passive-এর agent (by him) হয় Active-এর subject। It is known to me মানে I know। how it was done by him-এর Active হলো how he did it, Past was done → did।
+20|25|8|decided to sell the house-এর Passive সাধারণত It was decided by him to sell the house। অন্য অপশনে shall to sold, is selling ভুল।
+20|26|8|see + object + V1 Active-এর গঠন। Passive-এ সেই V1-এর আগে to বসে: The companions were seen to fall down dead। to ছাড়া (A) ভুল।
+20|27|7|Passive-এর object (the beauty of the girl) Active-এ subject হয়, তাই The beauty of the girl marvelled him। প্রশ্নবাক্যটি অস্পষ্ট (marvel at সাধারণত ব্যবহৃত), তাই বইয়ের উত্তর ধরা হয়েছে।
+20|28|8|laugh at একটি group verb। Passive-এ at থেকে যায়: He was laughed at by all his friends। at ছাড়া laughed by ভুল।
+20|29|2|The peon opened the gate Past Indefinite। Passive-এ was + V3: The gate was opened by the peon। was being Continuous, তাই ভুল।
+20|30|5|Who দিয়ে শুরু প্রশ্নের Passive By whom দিয়ে শুরু হয়, তারপর was the door opened (was + subject + V3)। By whom the door was opened ভুল, কারণ প্রশ্নে auxiliary আগে আসে।
+20|31|7|কে কাজ করেছে জানা নেই, তাই Active-এ Someone বা Somebody বসে এবং has picked। দুটি অপশনই (B ও D) সঠিক, মূল ডেটায় দুটি উত্তর চিহ্নিত।
+20|32|2|Kabir is reading this book Present Continuous। Passive-এ is being + V3: This book is being read by Kabir। being reading ভুল, V3 বসাতে হয়।
+20|33|5|Who দিয়ে শুরু প্রশ্নের Passive By whom দিয়ে শুরু হয়। তারপর auxiliary was, subject the door, আর V3 opened: By whom was the door opened?
+20|34|5|Who did this? এর Passive By whom দিয়ে শুরু হয় এবং প্রশ্নের ক্রম বজায় থাকে: By whom was this done? অন্য অপশনে by who বা ক্রম ভুল।
+20|35|1|please verb-এর Passive-এ সাধারণত with বসে (pleased with)। তাই We were pleased with him। to/upon ভুল।
+21|0|3|Assertive বাক্যে said-এর পরে that বসে। reporting verb Past, তাই am going → was going, today → that day, I → she।
+21|1|2|Reporting verb Past (said)। Reported-এর Past Indefinite (went) Indirect-এ Past Perfect হয়: had gone। We → they।
+21|2|6|had better থাকলে Indirect-এ advised + person + to + V1 হয়। তাই He advised me to see a doctor। that-clause বসালে অর্থ ও person ভুল হয়ে যায়।
+21|3|6|আদেশ-বাক্য Indirect-এ told/ordered + person + to + V1 হয়। Come here → go there (here → there)। told that বসানো ভুল।
+21|4|6|আদেশ-বাক্যে said-এর বদলে অর্থ অনুযায়ী urged/advised/ordered বসে। Be quiet and listen... → to be quiet and listen to his words। my → his।
+21|5|2|Reporting verb Past (said), তাই taught (Past Indefinite) → had taught (Past Perfect)। সাথে that বসানো ভালো। educated শব্দটি অর্থ বদলে দেয়।
+21|6|2|Reporting verb Present (says) হলে Tense বদলায় না। Indirect-এ did not go থাকলে Direct-এ I did not go ফিরে আসে। he → I।
+21|7|5|প্রশ্ন Indirect হলে ask/inquire + if/whether বসে এবং বাক্যক্রম সাধারণ হয়ে যায়। inquired whether I knew him-এ do → knew। that ও whether একসাথে ভুল।
+21|8|5|Yes/No প্রশ্ন Indirect-এ if/whether দিয়ে হয়। reporting verb Past (asked), তাই know → knew, you → he। Present knows মেলে না।
+21|9|7|Exclamation Direct-এ What a + adjective + noun + subject + verb গঠনে হয়। What a nice thing it is! সঠিক। What a nice it is-এ noun নেই, ভুল।
+21|10|7|Exclamation Indirect-এ exclaimed with wonder/joy + that বসে। Past অনুযায়ী is → was। তাই exclaimed with wonder that the scenery was very charming।
+21|11|5|প্রশ্ন Indirect-এ asked + wh-word + subject + verb। will stay → would stay। উত্তরের অংশে replied that he would stay সঠিক।
+21|12|5|প্রশ্ন Indirect-এ asked + if। Are you ill? → if I was ill। No-এর উত্তরে replied that I was not। am not থাকলে Past-এর সাথে মেলে না।
+21|13|5|Indirect থেকে Direct-এ ফিরলে whether-clause সরাসরি প্রশ্ন (Can...?) হয় এবং শেষে প্রশ্নচিহ্ন বসে। an egg-এ vowel শব্দের আগে an, আর stand base form।
+21|14|2|Reporting verb Past (said), তাই Reported-এ is → was, helps → helped। সাথে that বসে। say ভুল, কারণ Past বলা হয়েছে।
+21|15|6|requested Direct-এ said to me এবং Please-যুক্ত আদেশ হয়। kindly → Please। say ভুল, কারণ Tense Past।
+21|16|2|চিরন্তন সত্যের (earth moves round the sun) Tense Indirect-এও বদলায় না। তাই Galileo declared that the earth moves round the sun। moved ভুল।
+21|17|5|Yes/No প্রশ্ন Indirect-এ if/whether দিয়ে হয়। asked Past, তাই Are → was। you → I। had been বসালে subject I নেই, ভুল।
+21|18|2|The more...the more গঠন Indirect-এও থাকে এবং told + person + that বসে। বইয়ের উত্তর C, কিন্তু অপশনে the read টাইপো আছে; A-তে told to ভুল, B-তে you অপরিবর্তিত।
+21|19|5|প্রশ্ন Indirect-এ asked + whether/if। reporting verb Past, তাই know → knew। Present knows বসালে Tense মেলে না।
+21|20|2|Reporting verb Past, তাই Present Perfect Continuous (have been working) Indirect-এ Past Perfect Continuous (had been working) হয়। I → he।
+21|21|5|প্রশ্ন Indirect-এ asked + if। Isn't the soup boiling? → if the soup was not boiling। yet → by that time। asked Past, তাই Past was ঠিক।
+21|22|2|must থাকলে Indirect-এ had to বসে (বাধ্যবাধকতা বোঝাতে)। তাই Nafisa said that she had to write a letter। should/would অর্থ বদলে দেয়।
+21|23|3|Indirect-এ would go home the following day থাকলে Direct-এ I will go home tomorrow। would → will, the following day → tomorrow।
+21|24|5|Yes/No প্রশ্নের Indirect-এ asked/inquired + if/whether। He inquired whether I knew him সঠিক। asked that whether, told that if ভুল।
+21|25|4|said to থাকলে Indirect-এ told + person হয়। Present are → was। তাই The teacher told me that I was wrong। said to me that-ও চলে, কিন্তু told বেশি স্বাভাবিক।
+21|26|6|ask + person + to + V1 গঠন। to-এর পরে base form hold হয় (held ভুল)। said me ভুল, কারণ said-এর পরে সরাসরি person বসে না।
+21|27|4|said to me Indirect-এ told me হয়। don't believe → did not believe। you → me। He told me that he did not believe me সঠিক।
+21|28|3|can → could, now → then। Past reporting-এর কারণে Tense পিছিয়ে যায়। now অপরিবর্তিত থাকলে ভুল।
+21|29|4|Reporting verb Past (said)। don't believe → didn't believe, you → him। that সহ I said that I didn't believe him সঠিক। Present don't বসানো ভুল।
+21|30|6|আদেশ-বাক্য Indirect-এ urged/ordered + person + to + V1 হয়। Be quiet and listen to my words → to be quiet and listen to his words। বাকি অপশনে অর্থ বা গঠন ভুল।
+22|0|3|When-এর পরে Past (entered) থাকলে প্রধান কাজটি তখন চলছিল, তাই Past Continuous (was studying)। had studied হলে আগেই শেষ হয়ে যেত।
+22|1|6|Future Perfect-এর গঠন: shall/will + have + V3। He will have known it সেই গঠন। will know হলো Future Indefinite।
+22|2|4|before-এর পরে Present (he comes) থাকলে আগের অংশে Future Perfect বসে: shall have finished। finished বা finishing গঠনে ভুল।
+22|3|6|had been + V-ing = Past Perfect Continuous। before I moved (Past)-এর আগে পাঁচ বছর ধরে কাজটি চলছিল।
+22|4|6|will be + V-ing = Future Continuous (ভবিষ্যতে চলতে থাকবে)। Future Perfect-এ will have + V3 থাকে।
+22|5|5|by the time-এর পরে Present Indefinite (I finish) থাকলে আগের অংশে Future Perfect হয়: will have studied।
+22|6|6|has/have been + V-ing = Present Perfect Continuous। The baby has been crying সঠিক। The baby been crying-এ has নেই, ভুল।
+22|7|2|এখনও পর্যন্ত দীর্ঘ সময় বোঝাতে for a long time বসে। since long ভুল, কারণ since-এর পরে নির্দিষ্ট শুরুর সময় বসে। for long-ও চলে, তবে বইয়ের উত্তর B।
+22|8|7|মূল ডেটায় উত্তর চিহ্নিত নেই; সঠিক উত্তর কোনো অপশনেই নেই। Present Perfect হলো has/have + V3 (have just seen)। C-তে এই গঠন আছে, কিন্তু saw ভুল, seen হওয়া উচিত।
+22|9|3|was raining চলছিল, তখন got up (Past) ঘটল। চলমান কাজের অংশ was raining হলো Past Continuous।
+22|10|6|has been + using + for the last five years = Present Perfect Continuous। for-এর সাথে সময়ের ব্যাপ্তি বোঝায়।
+22|11|8|This is the second time-এর পরে Present Perfect বসে: has happened। is happening বা happened বসানো ভুল।
+22|12|7|এখন আর Dhaka-য় থাকে না, তাই কাজটি শেষ হয়ে গেছে। শেষ হওয়া কাজে Past Indefinite (lived) বসে। has lived চালু অবস্থা বোঝায়।
+22|13|6|has/have been + V-ing = Present Perfect Continuous। It has been raining সঠিক। rained Past Indefinite, was raining Past Continuous, had been raining Past Perfect Continuous।
+22|14|7|has/have + V3 = Present Perfect। Ashraf has gone-এ has gone আছে। Ashraf has been to-ও Present Perfect, তাই প্রশ্নটি অস্পষ্ট; বইয়ের উত্তর C।
+22|15|1|এখন কাজ চলছে (am trying), তাই Present Continuous। Past tried বা was trying এখানে মেলে না।
+22|16|6|will be leaving = will be + V-ing, Future Continuous। Present Continuous হলে am leaving হতো।
+22|17|3|while we were having dinner (Past Continuous) চলার মধ্যে আরেকটি ছোট কাজ ঘটে, যা Past Indefinite: phoned।
+22|18|6|were + working = were + V-ing, তাই Past Continuous।
+22|19|6|has been + using + for the last five years = Present Perfect Continuous। Past Perfect Continuous-এ had been থাকে।
+22|20|2|for five years-এর সাথে Present Perfect Continuous বসে: have been living। since five years ভুল, কারণ since-এর পরে সময়ের শুরু বসে।
+22|21|6|Floods destroy crops-এ কর্তা কাজ করছে (Active) এবং সাধারণ সত্য বলছে (Present Indefinite)। বাকি তিনটি Continuous বা Perfect।
+22|22|2|has been here since Monday-এ has been + since আছে, Present Perfect। Tanveer has been suffering আসলে Present Perfect Continuous। began ... since ভুল।
+22|23|6|was doing = was + V-ing, Past Continuous (Past Progressive)। বাকি অপশনে had + V3 বা had been + V-ing আছে।
+22|24|6|had been writing... for two months = had been + V-ing, Past Perfect Continuous। অন্য অপশনে Past Perfect বা Present Perfect Continuous।
+22|25|6|shall/will have been + V-ing = Future Perfect Continuous। I shall have been doing সেই গঠন। shall have done হলো Future Perfect।
+23|0|3|until-এর পরে সাধারণত Past Indefinite বসে, যখন প্রধান কাজ Past (waited)। তাই until the plane took off।
+23|1|1|Main clause Past (believed), তাই পরের clause-এও Past (was)। The earth was the centre... সঠিক। is বসালে Tense মেলে না।
+24|0|9|jury একটি Collective noun। সবাই একজোটে সিদ্ধান্ত নিলে singular verb (has) বসে। আলাদা মত বোঝালে have চলত, তবে এখানে has বইয়ের উত্তর।
+24|1|3|Each of + plural noun + singular verb। Each ... has been। have been বা were বহুবচন, ভুল।
+24|2|8|প্রথমে subject খোঁজো: One problem একবচন, তাই was ঠিক। B-তে Nasima অনুযায়ী wants, C-তে Traffic jams বহুবচন তাই were, D-তে Somebody-র সাথে wants হবে।
+24|3|1|in addition to থাকলে verb প্রথম subject অনুযায়ী হয়। Ford একবচন, তাই are ভুল, is বসবে। এজন্য D ভুল বাক্য।
+24|4|3|One of + plural noun + singular verb। One of my friends is a doctor। are ভুল। friend's বা friends' ভুল, কারণ এখানে অধিকার বোঝানো হয়নি।
+24|5|6|Mathematics নামের বিষয় দেখতে বহুবচন মনে হলেও একবচন, তাই is। are বসানো ভুল।
+24|6|9|এটি প্রবাদ: Man proposes but God disposes। Man ও God একবচন, তাই proposes/disposes-এ -s বসে।
+24|7|9|প্রবাদ: All that glitters is not gold। All that এখানে everything বোঝায়, তাই singular verb is। are বা glitter ভুল।
+24|8|7|the + adjective (the virtuous) = ভালো মানুষেরা, বহুবচন। তাই verb are। is ভুল, কারণ এটি একজন নয়।
+24|9|8|No orders বহুবচন, তাই verb have। has বসবে না। had বা are Tense মেলে না।
+25|0|3|If I ... a bird কল্পনা বোঝায়, তাই If-এর পরে Past Indefinite। be verb হলে সব subject-এর সাথে were বসে: If I were a bird।
+25|1|3|If + Past Indefinite (drove) হলে main clause-এ would + V1 বসে। অপশনে would have পাওয়া যায় বলে C ধরা হয়েছে। প্রশ্নটির গঠন ঠিক নয়; আসলে would avoid হওয়া উচিত।
+25|2|3|If I had (Past) = Type 2 (কল্পনা)। তাই পরের অংশে would/could + V1: could help the poor। could have bought Type 3-এ যায়।
+25|3|2|সম্ভাব্য ভবিষ্যৎ হলে If + Present Indefinite, shall/will + V1। If I win the lottery, I shall buy... সঠিক। If I won, I bought মেলে না।
+25|4|4|If he had tried (Past Perfect) = Type 3, তাই main clause-এ would have + V3। would have been arrested সঠিক। would বা must be Type 3-এ মেলে না।
+25|5|4|If she had studied harder (Past Perfect) হলে পরে would have + V3 হয়। She would have done well সঠিক। would have do ভুল।
+25|6|3|If I were you (Type 2)। পরের অংশে would + base verb: would handle। would have handle গঠনে ভুল।
+26|0|1|এখন বন্ধু অপেক্ষা করছে বলে অনুমান করা হচ্ছে। চলমান কাজের অনুমানে must be + V-ing বসে: must be waiting। must have been অতীতের অনুমান বোঝায়।
+26|1|1|need Modal ও Main verb দুটোই হতে পারে: He needs help (Main), Need he go? (Modal)। do, could, mind-এর এমন দুই ব্যবহার এখানে প্রযোজ্য নয়।
+27|0|1|প্রশ্নটি Grammar নয়, চিঠির সমাপ্তি-সম্বোধন নিয়ে। বইয়ের উত্তর sincerely yours (আন্তরিকভাবে)। humility বোঝাতে অন্য অপশনও যুক্তিসঙ্গত, তাই এটি মুখস্থ করে নেওয়াই ভালো।
+27|1|1|Passage-এ বলা আছে WHO-এর ৪০ মিলিয়নের অনুমান বাস্তব সংখ্যার (১১০ মিলিয়ন) চেয়ে অনেক কম হবে (will fall far short)। তাই far less than।
+27|2|1|Passage-এ high-risk গোষ্ঠী হিসেবে প্রথমেই homosexuals-এর নাম এসেছে। বইয়ের উত্তর এটিই, তবে female sex workers-ও উল্লেখ আছে, তাই প্রশ্নটি একটু অস্পষ্ট।
+27|3|1|Passage-এর শেষ বাক্যে আছে: majority of AIDS victims will be heterosexual women and their young children। তাই উত্তর B।
+27|4|1|Photosynthesis-এ সূর্যের শক্তি রাসায়নিক শক্তি হিসেবে মজুত থাকে। stored-এর কাছাকাছি অর্থ retained (ধরে রাখা)। converted বা discovered অর্থে মেলে না।
+27|5|1|Passage অনুযায়ী ভাইরাস জীবিত, কারণ তারা সীমাহীন সংখ্যায় multiply করতে পারে। অন্য অপশন passage-এ জীবনের কারণ হিসেবে বলা হয়নি।
+28|0|1|have + object + base verb (drink) গঠনে have মানে কাউকে দিয়ে কাজ করানো। had me drink milk সঠিক। drank বা drinking ভুল।
+28|1|5|প্রশ্নটি অস্পষ্ট। সাধারণত cause, make, let, have, get Causative verb। বইয়ের উত্তর help, কারণ help-এর পরে object + V1 বা to V1 আসে। do ও happen Causative নয়।
+29|0|1|lest-এর পরে should বসে: Walk carefully lest you should fall down। lest নিজেই না-বোধক, তাই will বা can বসে না।
+29|1|5|I wish-এর পরে Past রূপ বসে। ভবিষ্যৎ ইচ্ছায় would: I wish he would come tomorrow। will বা shall Present রূপ, তাই ভুল।
+30|0|6|neither ... nor-এর পরে একই ধরনের শব্দ (mangoes, bananas) বসে। I eat neither mangoes nor bananas সঠিক। অন্য অপশনে neither verb-এর আগে বা nor উল্টো জায়গায় আছে।
+30|1|6|neither ... nor-এর দুই পাশে একই ধরনের অংশ চাই। I eat neither mangoes nor bananas-এ দুটোই noun। I neither eat mangoes nor bananas-এ neither verb-এর আগে, তাই মেলে না।
+30|2|4|prefer + noun/V-ing + to + noun/V-ing। Karim preferred reading to writing। prefer-এর পরে than বসে না।
+30|3|1|তালিকার সব অংশ একই গঠনে থাকে (parallel)। বইয়ের উত্তর D (to abolish), তবে বাক্যে আসল অমিল দেখাচ্ছে developing (eliminate, develop, abolish সব to + V1 হওয়া উচিত); প্রশ্নটি সন্দেহজনক।
+33|0|2|প্রশ্ন বাক্যের ভেতরে এলে (Do you know when...) বাক্যক্রম সাধারণ হয়: wh-word + subject + verb। when the results will be published সঠিক। are the results ভুল ক্রম।
+33|1|2|সরাসরি প্রশ্নে wh-word + auxiliary + subject + verb: what time did you go to bed। A ও D অসম্পূর্ণ। C-তে tell me-র পরে why you have come হওয়া উচিত।
+33|2|2|সরাসরি প্রশ্নে Where do you want to go now? ঠিক। A-তে how much it is, B-তে where they were going হবে, C-তে Why are you angry হবে।
+33|3|2|know-এর পরে প্রশ্ন বাক্যের ভেতরে এলে subject আগে, verb পরে: what the cause is। what is the cause ভুল ক্রম।
+34|0|6|some time মানে কিছু সময়, আলাদা দুটি শব্দ। sometimes মানে মাঝে মাঝে, sometime মানে কোনো এক সময়। I spent some time with the patient সঠিক।
+35|0|1|advice uncountable noun, তাই advices হয় না। some advice সঠিক। very better ভুল, requested of ভুল।
+35|1|8|An idle man cannot prosper in life সঠিক। A-তে work properly (Adverb) হবে, proper নয়। C-তে How time flies হবে, D-তে What a tragic story হবে।
+35|2|10|Try heart and soul মানে পূর্ণ আন্তরিকতায় চেষ্টা করো, অভিধানসম্মত অভিব্যক্তি। Until নিজেই negative অর্থের, তাই do not ভুল। most best ভুল, know nothing ভুল।
+35|3|5|বইয়ের নির্দিষ্ট পৃষ্ঠা খুলতে Open at page 10 ব্যবহৃত হয়। Open page 10-ও সাধারণ ব্যবহারে চলে, তাই প্রশ্নটি একটু সন্দেহজনক।
+35|4|5|কিছুর অস্তিত্ব বিশ্বাস করা বোঝালে believe in। She believes in ghost সঠিক। of, on, at এই অর্থে বসে না।
+35|5|4|resemble একটি transitive verb, তাই এর পরে সরাসরি object বসে। He resembles his father। to, as, like বসালে ভুল হয়।
+35|6|4|await transitive verb, এর পরে preposition বসে না: I await your decision। wait-এর পরে for বসে। await for বা wait your ভুল।
+35|7|7|Past প্রশ্নে did + subject + V1। Why did they go... সঠিক। did-এর পরে went (V2) বসে না।
+35|8|2|Mathematics-এর সাথে singular verb বসে। বইয়ের উত্তর D, যদিও reasonable thinking শব্দ-পছন্দে একটু অদ্ভুত। অন্য অপশনে eatable (edible হবে) বা gracious enough to give us a dinner ভুল।
+35|9|8|বইয়ের উত্তর A, কিন্তু afraid সাধারণত noun-এর আগে বসে না (the afraid boy-এর বদলে frightened boy হবে)। নিয়ম অনুযায়ী B সঠিক মনে হয়; প্রশ্নটি সন্দেহজনক।
+35|10|5|popular with হয়। prefer-এর পরে to বসে, than নয়। preferable-ও to-এর সাথে। related to হবে, with নয়। তাই He is very popular with his pupils সঠিক।
+35|11|10|Read French before you go to France সঠিক ও অর্থপূর্ণ। take off her visit, took off his sit এবং to know English ভুল অর্থ বা ভুল শব্দ।
+35|12|10|find + it + adjective + to + V1 গঠন হয়: I find it difficult to go। it ছাড়া বা in going বসালে ভুল।
+35|13|10|such-এর পর adjective + noun বসে। বইয়ের উত্তর such short time। তবে so short a time স্বাভাবিক ইংরেজি, তাই প্রশ্নটি সন্দেহজনক।
+35|14|10|while-এর পরে clause দরকার (subject + verb)। while he was a high official সঠিক। while a high official-এর পরে verb নেই, তাই ভুল।
+35|15|10|ক্যামেরা ও ছবির সম্পর্ক বোঝাতে বইয়ের উত্তর D। তবে In spite of their small size, their cameras take ... বাক্যটিও ব্যাকরণে ঠিক, তাই প্রশ্নটি অস্পষ্ট।
+36|0|4|proud of বা pride oneself on হয়। pride of ভুল। You should not pride of your health-এর বদলে be proud of your health হবে।
+36|1|1|subject over eating একবচন, in addition to ... শুধু বাড়তি অংশ। verb প্রথম subject অনুযায়ী হয়, তাই are ভুল, is হবে।
+36|2|1|babies নিজে কাজ করেনি, তাদের জন্ম হয়েছে। তাই Passive are born হবে। শুধু born ভুল, কারণ be verb নেই।
+36|3|4|marry-এর পরে with বসে না: She was married to a rich man। cured of, died of, succeed in সঠিক।
+36|4|3|বইয়ের উত্তর B (has an), কিন্তু has an important place সঠিক। আসল ভুল হলো their, কারণ Magnesium একবচন, তাই its বসবে। প্রশ্নের উত্তর সন্দেহজনক।
+38|0|2|বক্তৃতা সহজে বোঝা গেছে, তাই Lucid (স্পষ্ট ও সহজ)। illegible মানে পড়া যায় না, supercilious মানে অহংকারী।
+38|1|1|give a speech ও make a speech দুটিই ঠিক। বইয়ের উত্তর gave a good speech। uttered ও pronounced এই বাক্যে স্বাভাবিক নয়।
+38|2|1|hard work-এর কারণে বা বদৌলতে বোঝাতে by dint of বসে। এটি একটি fixed expression।
+38|3|2|বইয়ের উত্তর: এটি দেশের আইন (the law of the country)। তবে for your own safety-ও যুক্তিসঙ্গত, তাই প্রশ্নটি সন্দেহজনক।
+38|4|2|No one can ... that he is clever। কেউ অস্বীকার করতে পারবে না, তাই deny। admire বা defy এখানে অর্থ দেয় না।
+38|5|1|discipline-এর সাথে adherence to the rules (নিয়ম মেনে চলা) বসে। adherence to একটি fixed collocation। respectful বা awareness এখানে মেলে না।
+38|6|2|কাউকে জাগাতে চাই না, তাই আমরা খুব আস্তে ঘরে ঢুকেছি। We came in very quietly যুক্তিসঙ্গত। shops shut বা walk by the sea-র সাথে সম্পর্ক নেই।
+38|7|2|tube well পরীক্ষায় arsenic positive (পাওয়া গেছে) এবং তাই unsafe (অনিরাপদ) ঘোষণা করা হয়েছে। অর্থের সাথে মেলে। বাকি জোড়া অর্থ ভুল।
+38|8|2|advent মানে আগমন, futile মানে নিরর্থক। তথ্যপ্রযুক্তির আগমনের সাথে media censorship নিরর্থক হওয়াটা যুক্তিসঙ্গত।
+38|9|2|বইয়ের উত্তর drunk ... banned। তবে reckless ... revoked আরও স্বাভাবিক (license revoked), তাই প্রশ্নটি সন্দেহজনক।
+39|0|5|Heart-এর কাজ pump করা। Stomach-এর কাজ digest করা। তাই Stomach : digest। অন্য অপশনে কাজ নয়, অবস্থা বা ক্ষতি বোঝানো হয়েছে।
+39|1|3|Renovate-এর সমার্থক renew, বিপরীত damage। অর্থাৎ renew : damage জোড়ায় প্রথম শব্দ সমার্থক ও দ্বিতীয় শব্দ বিপরীত। অন্য জোড়ায় এই সম্পর্ক নেই।
+41|0|4|Elegy হলো শোকের কবিতা (poem of lamentation), যা কারও মৃত্যুতে লেখা হয়। Satire ব্যঙ্গ, limerick পাঁচ লাইনের মজার কবিতা, hymn ধর্মীয় স্তুতি।
+41|1|1|Hamlet হলো Shakespeare-এর বিখ্যাত tragedy। Auden, Wordsworth ও Yeats কবি।
+41|2|1|Treasure Island-এর লেখক R. L. Stevenson। Dumas, Shakespeare ও Dickens অন্য লেখক।

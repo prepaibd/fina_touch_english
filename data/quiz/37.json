@@ -1,0 +1,12 @@
+[
+["p","He is a doctor, ------?",["isn't he","doesn't he","is he","don't he"],0,"Positive বাক্যের পরে negative tag: isn't he। 📘 নিয়ম ১"],
+["b","She doesn't like tea, ------?",["does she","doesn't she","is she","did she"],0,"Negative বাক্যের পরে positive tag: does she। 📘 নিয়ম ১"],
+["r","They went there, ------?",["didn't they","don't they","did they","weren't they"],0,"went (Past), auxiliary নেই, তাই did → didn't they। 📘 নিয়ম ২"],
+["p","I am late, ------?",["am I not","aren't I","isn't I","am not I"],1,"I am-এর tag: aren't I। 📘 নিয়ম ৪"],
+["b","Let's go for a walk, ------?",["shall we","will we","don't we","let us"],0,"Let's-এর tag: shall we। 📘 নিয়ম ৪"],
+["r","Open the door, ------?",["will you","don't you","won't he","did you"],0,"Imperative-এর tag: will you। 📘 নিয়ম ৪"],
+["p","Nobody came, ------?",["did they","didn't they","did he","didn't he"],0,"Nobody negative অর্থ, tag positive এবং they: did they। 📘 নিয়ম ৫"],
+["b","He has never lied, ------?",["has he","hasn't he","did he","does he"],0,"never negative অর্থ, tag positive: has he। 📘 নিয়ম ৫"],
+["r","Everybody is present, ------?",["isn't he","aren't they","isn't they","are they"],1,"Everybody → they, positive বাক্য, negative tag: aren't they। 📘 নিয়ম ৬"],
+["p","You can swim, ------?",["can't you","don't you","won't you","can you"],0,"Auxiliary can-ই আবার: can't you। 📘 নিয়ম ৩"]
+]

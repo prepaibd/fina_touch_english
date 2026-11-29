@@ -1,0 +1,10 @@
+# Batch F review: book answer wrong/debatable or garbled source
+32|3|Book answer "Flying out the window, the papers were grabbed by him" is a dangling modifier; option 2 (he grabbed the papers) is correct
+34|7|Options missing in source (blank question); answer quite assumed
+35|14|"not so difficult" is also acceptable; book picks "too difficult"
+35|15|"Open at page 10" vs "Open page 10": usage debatable; matches past exam answer
+35|40|"almost ate" vs "ate almost": meaning-based, debatable
+35|4|"It is me who am" is clearly wrong but "I am to blame" fine; low risk
+36|3|Past exam key says "has an" (garbled) while book says "their"; "its weight" is the real error
+30|5|"go shopping or do something": answer shopping, do is fine but option wording odd
+35|12|"found my pulse" vs "examined": word-choice, not strictly ungrammatical

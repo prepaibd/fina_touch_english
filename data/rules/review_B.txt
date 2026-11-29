@@ -1,0 +1,13 @@
+# topic|number|reason
+11|12|Auxiliary count debatable: strictly 3 primary + 10 modals; book counts 13 listed items
+11|18|Underlined word not shown in source; answer Cognate verb is nonstandard (cognate object is usual)
+11|20|Underlined word not shown in source
+11|21|raise as Causative is debatable (it is simply transitive)
+11|24|He is called a genius is passive, not truly a linking verb; debatable
+11|30|Source sentence garbled (blank before me); correct form: phoned to invite me
+12|6|walking stick as gerund is book convention; some call it compound noun
+12|18|enlightening is an adjective-participle; book answer Participle debatable
+13|5|Underlined word missing from source; answer Laud taken to be from lauded
+14|8|along vs across both plausible for ran ___ the road
+15|2|Answer field garbled (or / and); only or fits
+15|17|Multiple answers listed (Besides/Furthermore/Also/In addition); no single key

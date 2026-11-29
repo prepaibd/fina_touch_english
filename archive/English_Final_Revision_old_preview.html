@@ -1,0 +1,846 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>English Final Revision</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: one phone-width column, fixed bottom menu, exercises as answer-sheet rows */
+:root{
+  --bg:#eef1f6; --surface:#ffffff; --ink:#14213d; --muted:#55627b; --line:#d5dbe7;
+  --accent:#1d4ec7; --on-accent:#ffffff; --soft:#e3eafb;
+  --good:#12704a; --good-soft:#def2e8; --bad:#b3342a; --bad-soft:#fbe5e2; --guess:#8a5600; --guess-soft:#fdf0d5;
+  --display:'Anek Bangla','Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;
+  --body:'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1422; --surface:#181f31; --ink:#e9edf7; --muted:#a2adc6; --line:#2e3850;
+  --accent:#8fabff; --on-accent:#0d1530; --soft:#222d4c;
+  --good:#6fd3a4; --good-soft:#153528; --bad:#ff9b90; --bad-soft:#43211f; --guess:#f0bf62; --guess-soft:#3d2f12; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1422; --surface:#181f31; --ink:#e9edf7; --muted:#a2adc6; --line:#2e3850;
+  --accent:#8fabff; --on-accent:#0d1530; --soft:#222d4c;
+  --good:#6fd3a4; --good-soft:#153528; --bad:#ff9b90; --bad-soft:#43211f; --guess:#f0bf62; --guess-soft:#3d2f12; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body)}
+main{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px 110px;display:flex;flex-direction:column;gap:14px}
+h1,h2,h3{font-family:var(--display);line-height:1.25;margin:0;text-wrap:balance}
+h1{font-size:1.55rem;font-weight:800} h2{font-size:1.2rem;margin-top:6px} h3{font-size:1.02rem}
+p{margin:0} .muted{color:var(--muted);font-size:.9rem}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 14px;min-height:44px}
+button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button:disabled{cursor:default}
+.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:700}
+.big{width:100%;font-size:1.12rem;min-height:54px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.between{justify-content:space-between}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.count{width:92px;height:92px;border-radius:50%;border:5px double var(--accent);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--display);line-height:1}
+.count b{font-size:2.2rem;font-variant-numeric:tabular-nums}.count span{font-size:.8rem;color:var(--muted);margin-top:3px}
+.bar{height:9px;background:var(--soft);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+.item{display:grid;grid-template-columns:1fr auto;gap:4px 10px;text-align:left;width:100%;align-items:center}
+.item .bar{grid-column:1/-1;height:5px}
+.item strong{display:block;min-width:0;overflow-wrap:anywhere}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.9rem;color:var(--muted)}
+.chip{display:inline-block;font-size:.75rem;font-weight:700;border-radius:99px;padding:1px 9px;background:var(--soft);color:var(--accent)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.tabs button{padding:8px 4px;font-weight:600}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.marks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.marks button{font-weight:700;border-width:2px}
+.ok{color:var(--good);border-color:var(--good);background:var(--good-soft)}
+.no{color:var(--bad);border-color:var(--bad);background:var(--bad-soft)}
+.gs{color:var(--guess);border-color:var(--guess);background:var(--guess-soft)}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%}
+.opt i{flex:0 0 26px;height:26px;border-radius:50%;border:2px solid var(--muted);display:grid;place-items:center;font:600 .8rem/1 var(--body);font-style:normal}
+.opt.sel{border-color:var(--accent);background:var(--soft)}.opt.sel i{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.opt.ok,.opt.no{border-width:2px}
+.ex{background:var(--soft);border-radius:10px;padding:10px 12px}
+.en{font-weight:600}
+.rule{display:flex;flex-direction:column;gap:6px}
+.eg{background:var(--soft);border-radius:8px;padding:8px 10px}
+.trap{color:var(--bad);font-size:.92rem}
+.warn{background:var(--guess-soft);color:var(--guess);border-radius:10px;padding:10px 12px}
+.timer{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;font-weight:700;font-variant-numeric:tabular-nums}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+input[type=text],textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+textarea{min-height:200px;font-size:.9rem}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding:6px max(6px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px));z-index:9}
+nav div{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+nav button{border:0;padding:5px 2px;font-size:.8rem;font-weight:600;color:var(--muted);line-height:1.3}
+nav button[aria-current="page"]{background:var(--soft);color:var(--accent)}
+nav b{display:block;font-size:1.05rem;font-variant-numeric:tabular-nums}
+label.tick{display:flex;gap:10px;align-items:center;min-height:36px}
+label.tick input{width:20px;height:20px;accent-color:var(--accent);flex:0 0 auto}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.stats div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column}
+.stats b{font-family:var(--display);font-size:1.7rem;line-height:1.2;color:var(--accent)}.stats span{font-size:.82rem;color:var(--muted)}
+.rank{display:grid;grid-template-columns:1fr auto;gap:4px 10px;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:6px 0}
+.rank .bar{grid-column:1/-1;height:6px}.rank span{min-width:0}
+.qrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;border-top:1px solid var(--line);padding:8px 0;scroll-margin:80px}
+.qinfo{min-width:0;overflow-wrap:anywhere}.qinfo b{font-variant-numeric:tabular-nums;margin-right:4px}.qinfo p{font-weight:500;font-size:.93rem;margin-top:3px}
+.qinfo details{color:var(--guess);font-size:.9rem}
+.mini{display:flex;gap:6px}
+.mini button{width:42px;height:42px;min-height:42px;border-radius:50%;padding:0;font-weight:700;border-width:2px}
+.mini button:not(.on){background:var(--surface);border-color:var(--line);color:var(--muted)}
+.mini button.on{color:var(--surface)}.mini .ok.on{background:var(--good)}.mini .no.on{background:var(--bad)}.mini .gs.on{background:var(--guess)}
+.marks button.on{outline:3px solid currentColor;outline-offset:1px}
+.bignum{font-family:var(--display);font-size:2rem;font-weight:800;text-align:center;line-height:1.35}
+.filters{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.filters button{padding:6px 2px;font-size:.86rem;font-weight:600}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+select{font:inherit;color:inherit;width:100%;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.nowrap{flex-wrap:nowrap}
+</style>
+
+<main id="app" aria-live="polite"></main>
+<nav aria-label="প্রধান মেনু"><div id="nav"></div></nav>
+
+<script>
+"use strict";
+/* ---------- Book map: [no, name, [[printed page, first q, last q]...], info-twist page] ---------- */
+const T = [
+[1,'Noun',[[255,1,41]],258],[2,'Article',[[255,1,26]]],[3,'Number',[[256,1,44]],258],[4,'Gender',[[256,1,27]]],
+[5,'Pronoun',[[257,1,42]],258],[6,'Adjective',[[258,1,14]],260],[7,'Degree of Comparison',[[258,1,2],[259,3,20]]],[8,'Adverb',[[259,1,15]],260],
+[9,'Inversion',[[260,1,6]]],[10,'Affirmative & Negative Agreement',[[260,1,9]]],[11,'Verb',[[261,1,30]],262],[12,'Gerund, Participle & Verbal Noun',[[261,1,23]],263],
+[13,'Conjugation of Verbs',[[262,1,18]],263],[14,'Preposition',[[262,1,24]],263],[15,'Conjunction, Linker & Interjection',[[263,1,17]],266],[16,'Prefix & Suffix',[[263,1,12]],266],
+[17,'Parts of Speech',[[264,1,38],[265,39,112]],266],[18,'Phrases & Clauses',[[266,1,12],[267,13,27]],272],[19,'Sentence: Types & Transformation',[[267,1,26],[268,27,51],[269,52,70]],272],
+[20,'Voice',[[270,1,30],[271,31,47]],273],[21,'Narration',[[271,1,28]],273],[22,'Tense',[[273,1,21]],278],
+[23,'Sequence of Tense',[[273,1,3],[274,4,33],[275,34,45]],278],[24,'Subject-Verb Agreement',[[275,1,19],[276,20,37]],278],[25,'Conditionals',[[276,1,23]],279],
+[26,'Modal Auxiliary',[[277,1,20]],279],[27,'Some Highly Important Rules',[[277,1,12]],279],[28,'Causative Verb',[[277,1,10]],279],[29,'Subjunctive Verb',[[278,1,8]],279],
+[30,'Parallelism',[[279,1,10]]],[31,'Redundancy',[[280,1,8]],283],[32,'Dangling Modifier',[[280,1,7]]],[33,'Embedded Question',[[280,1,6]],283],
+[34,'Commonly Misused Words',[[280,1,13]]],[35,'Grammatical Error',[[281,1,27],[282,28,57]]],[36,'Pin Point Error',[[282,1,4],[283,5,10]]],[37,'Tag Questions',[[283,1,17]]],
+[38,'Sentence Completion',[[283,1,9],[284,10,31]]],[39,'Analogy',[[284,1,19]]],[40,'Translation',[[285,1,47],[286,48,65]],286],[41,'Literature',[[286,1,22]]],
+[42,'Appropriate Preposition',[[287,1,62],[288,63,129]],288],[43,'Synonym & Antonym',[[289,1,46],[290,47,97],[291,98,153],[292,154,200]],292],
+[44,'Spelling',[[293,1,54]],297],[45,'Idioms & Phrases',[[293,1,32],[294,33,78]]],[46,'Phrasal Verb',[[294,1,20],[295,21,46]]],[47,'Proverb',[[295,1,31]]],
+[48,'One Word Substitution & Foreign Words',[[296,1,54],[297,55,65]]]
+].map(([id,name,seg,twist])=>({id,name,seg,twist,total:seg[seg.length-1][2]}));
+const topic = id => T[id-1];
+const TOTAL = T.reduce((s,t)=>s+t.total,0);
+
+const BOOKNOTE = {
+ '8:13':'দুটি অপশনই Verb + adverb দিয়ে তৈরি মনে হতে পারে। বইয়ের উত্তর Know-how। শিক্ষকের সাথে মিলিয়ে নাও।',
+ '15:2':'বইয়ে উত্তর "or/and"। এখানে or বেশি উপযুক্ত।',
+ '45:9':'বইয়ে "price" লেখা আছে। সম্ভবত শব্দটি "prize"।',
+ '17:103':'বইয়ে "heart" এর Adjective লেখা Heartening। বেশি সঠিক উত্তর: Hearty।',
+ '40:2':'বইয়ের উত্তরে "will have to require to work hard" আছে। সঠিক: "will have to work hard"।',
+ '41:19':'বইয়ে Personification লেখা, কিন্তু বাক্যটি "like" দিয়ে তুলনা করছে। সঠিক উত্তর: Simile।'
+};
+
+/* ---------- Lessons (newly written) ---------- */
+const RULES = {
+22:[
+ ['সময়ের শব্দ দেখে Tense চেনো','yesterday, ago, last week, in 2020 থাকলে Past Indefinite (V2)।','She visited Sylhet last week.','have/has visited ... last week ভুল।'],
+ ['since / for','কাজ আগে শুরু হয়ে এখনো চলছে: has/have been + V-ing। শুরুর সময় হলে since, কতক্ষণ হলে for।','I have been reading since morning. / for two hours.','"I am reading for two hours" ভুল।'],
+ ['অতীতের দুটি কাজ','আগের কাজ Past Perfect (had + V3), পরের কাজ Past Indefinite।','The film had started before we reached the hall.','দুটির মধ্যে কোনটি আগে ঘটেছে, সেটি খোঁজো।'],
+ ['If / when / before এর পরে','ভবিষ্যৎ বোঝালেও এই অংশে Present Indefinite বসে।','If it rains, we will stay home.','"If it will rain" ভুল।'],
+ ['by + ভবিষ্যৎ সময়','will have + V3 বসে।','By June, I will have finished the course.','"by" দেখলেই বাকি অংশের সময় দেখো। অতীত হলে had + V3।']],
+20:[
+ ['মূল ৩ ধাপ','Object → Subject, তারপর be verb + V3, তারপর by + পুরোনো Subject।','He writes a letter. → A letter is written by him.','he → him, they → them, I → me হবে।'],
+ ['Tense অনুযায়ী be verb','Present: am/is/are। Past: was/were। Future: will be। Continuous: be verb + being। Perfect: has/have/had + been। সবগুলোর পরে V3।','He is painting the wall. → The wall is being painted by him.','Continuous এ "being" বাদ দিও না।'],
+ ['Modal থাকলে','modal + be + V3।','We should obey rules. → Rules should be obeyed.','"must saved" ভুল, "must be saved" ঠিক।'],
+ ['Imperative','Let + object + be + V3।','Close the window. → Let the window be closed.','না-বোধক: Let not the window be closed.'],
+ ['Who এবং by ছাড়া preposition','Who → By whom। কিছু verb এর পরে by বসে না: known to, surprised at, pleased with, filled with।','I know him. → He is known to me.','"known by me" ভুল।']],
+42:[
+ ['জোড়া হিসেবে মুখস্থ করো','শব্দ + preposition একসাথে পড়ো। বাংলা অর্থ থেকে অনুবাদ করে বসিও না।','married to, congratulate on','"married with" ভুল।'],
+ ['to বসে','accustomed to, addicted to, devoted to, similar to, senior to, superior to, preferable to।','This pen is superior to that one.','senior, superior, preferable এর পরে than বসে না।'],
+ ['of বসে','afraid of, fond of, proud of, capable of, aware of।','She is proud of her school.','"proud for" ভুল।'],
+ ['at / in / for / with','good at, interested in, weak in, famous for, responsible for, satisfied with, familiar with।','He is weak in English but good at drawing.','good "at", কিন্তু weak "in"।'],
+ ['একই শব্দ, ভিন্ন অর্থ','angry with (ব্যক্তি), angry at (বিষয়)। agree with (ব্যক্তি), agree to (প্রস্তাব)। die of (রোগ), die from (অতিরিক্ত কিছুর ফল)।','I agree with you. I agree to your plan.','পরের শব্দটি ব্যক্তি নাকি বিষয়, দেখো।']]
+};
+
+/* [question, options, correct index, Bangla explanation] */
+const QUIZ = {
+22:[
+['Rina ___ to Cumilla two days ago.',['goes','went','has gone','had gone'],1,'ago আছে, তাই Past Indefinite: went।'],
+['We ___ in this house since 2019.',['live','lived','have been living','are living'],2,'since + এখনো চলছে, তাই have been living।'],
+['When I reached the stop, the bus ___ already.',['has left','had left','leaves','will leave'],1,'পৌঁছানোর আগেই বাস চলে গেছে। আগের অতীত কাজ: had left।'],
+['If it ___ tomorrow, we will cancel the picnic.',['rains','will rain','rained','had rained'],0,'If অংশে ভবিষ্যৎ বোঝাতেও Present: rains।'],
+['By next March, she ___ her course.',['completes','completed','will have completed','has completed'],2,'by + ভবিষ্যৎ সময়: will have + V3।'],
+['Look! The baby ___.',['sleeps','is sleeping','slept','has slept'],1,'Look! মানে কাজটি এখন চলছে।'],
+['The sun ___ in the east.',['rise','rises','is rising','rose'],1,'চিরসত্য, তাই Present Indefinite: rises।'],
+['I ___ him at the market yesterday.',['have seen','saw','had been seeing','see'],1,'yesterday এর সাথে Past Indefinite: saw।'],
+['They ___ cricket when the rain started.',['play','were playing','have played','are playing'],1,'অতীতে একটি কাজ চলছিল, তখন আরেকটি ঘটল: were playing।'],
+['"He has been reading for two hours." Which tense?',['Present Perfect','Present Perfect Continuous','Past Perfect Continuous','Present Continuous'],1,'has been + V-ing = Present Perfect Continuous।']],
+20:[
+['Passive: "Mim cooks rice."',['Rice is cooked by Mim.','Rice was cooked by Mim.','Rice is being cooked by Mim.','Rice cooked by Mim.'],0,'Present Indefinite: is + V3।'],
+['A kite ___ by the boy. (Active: The boy is flying a kite.)',['is flown','is being flown','has been flown','was being flown'],1,'Present Continuous: is being + V3।'],
+['The thief ___ by the police. (Active: The police have caught the thief.)',['was caught','has been caught','have been caught','is being caught'],1,'Perfect Tense। নতুন subject "The thief" singular, তাই has been।'],
+['Water must ___.',['saved','be saved','be save','have saving'],1,'modal + be + V3।'],
+['Passive: "Open the door."',['Let the door be open.','Let the door be opened.','Let open the door.','The door was opened.'],1,'Imperative: Let + object + be + V3।'],
+['Passive: "Who wrote this poem?"',['Who was this poem written?','By whom was this poem written?','By who this poem was written?','Whom was written this poem?'],1,'Who → By whom, তারপর was + subject + V3।'],
+['Your brother is known ___ me.',['by','to','with','of'],1,'known এর পরে to।'],
+['We were surprised ___ the news.',['at','of','from','on'],0,'surprised at।'],
+['Active: "A letter was posted by Karim."',['Karim posts a letter.','Karim posted a letter.','Karim has posted a letter.','Karim was posting a letter.'],1,'was + V3 হলে Active এ V2: posted।'],
+['Passive: "They will build a bridge here."',['A bridge will build here.','A bridge will be built here.','A bridge would be built here.','A bridge is built here.'],1,'Future: will be + V3।']],
+42:[
+['My sister is very good ___ mathematics.',['in','at','on','for'],1,'good at।'],
+['The child is afraid ___ snakes.',['of','from','to','with'],0,'afraid of।'],
+['For me, tea is preferable ___ coffee.',['than','to','from','over'],1,'preferable to। than বসে না।'],
+['The town is famous ___ its sweets.',['by','for','of','in'],1,'famous for।'],
+['Nila is interested ___ painting.',['at','on','in','for'],2,'interested in।'],
+['The teacher was angry ___ me.',['with','on','to','for'],0,'ব্যক্তির উপর রাগ: angry with।'],
+['Many people die ___ cancer every year.',['by','with','of','for'],2,'রোগে মারা গেলে die of।'],
+['The committee agreed ___ our proposal.',['of','to','from','at'],1,'প্রস্তাবে রাজি হওয়া: agree to।'],
+['You are responsible ___ this mistake.',['of','to','for','with'],2,'কোনো কাজ বা ভুলের জন্য: responsible for।'],
+['Mr. Rahman is senior ___ my father in service.',['than','to','from','of'],1,'senior to। than বসে না।']]
+};
+
+/* mock bank: [topic id, question, options, correct, explanation] */
+const MOCK = [
+[1,'"Honesty" is which kind of noun?',['Proper','Common','Abstract','Material'],2,'যা ধরা বা দেখা যায় না, শুধু অনুভব করা যায়: Abstract noun।'],
+[2,'Kamal is ___ honest man.',['a','an','some','no article'],1,'honest এর h উচ্চারণ হয় না, শুরুতে vowel sound।'],
+[3,'The plural of "crisis" is ___.',['crisises','crises','crisis','crisi'],1,'-is → -es: crisis → crises।'],
+[5,'Each of the girls brought ___ own lunch.',['her','their','our','its'],0,'Each singular, তাই her।'],
+[24,'Neither of the answers ___ correct.',['is','are','have been','being'],0,'Neither of + plural noun এর পরে singular verb।'],
+[24,'The number of students ___ increasing.',['is','are','were','have'],0,'The number of এর পরে singular verb।'],
+[25,'If I had studied harder, I ___ the exam.',['will pass','would pass','would have passed','had passed'],2,'3rd conditional: If + had + V3, would have + V3।'],
+[22,'She ___ here since Monday.',['is','has been','was','will be'],1,'since থাকলে এবং এখনো চললে has been।'],
+[20,'Passive: "He is painting the wall."',['The wall is painted by him.','The wall is being painted by him.','The wall has been painted by him.','The wall was being painted by him.'],1,'is + V-ing → is being + V3।'],
+[21,'He said, "I am tired." Indirect:',['He said that I am tired.','He said that he was tired.','He said that he is being tired.','He told that I was tired.'],1,'I → he, am → was।'],
+[21,'She said to me, "Where do you live?"',['She asked me where did I live.','She asked me where I lived.','She told me where do I live.','She asked me that where I live.'],1,'প্রশ্ন indirect হলে subject আগে, verb পরে।'],
+[37,'Rana can swim, ___?',['can he','can\'t he','doesn\'t he','isn\'t he'],1,'বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, একই auxiliary।'],
+[42,'He is addicted ___ mobile games.',['in','with','to','at'],2,'addicted to।'],
+[42,'I am not satisfied ___ my result.',['on','with','of','to'],1,'satisfied with।'],
+[43,'A synonym of "abundant" is ___.',['plentiful','scarce','tiny','rare'],0,'abundant = প্রচুর = plentiful।'],
+[43,'An antonym of "ancient" is ___.',['old','modern','antique','historic'],1,'ancient = প্রাচীন, বিপরীত modern।'],
+[44,'Choose the correct spelling.',['Occurrence','Occurence','Ocurrence','Occurrance'],0,'cc, rr এবং -ence: Occurrence।'],
+[44,'Choose the correct spelling.',['Comittee','Committee','Commitee','Committe'],1,'mm, tt, ee: Committee।'],
+[45,'"A piece of cake" means ___.',['a sweet food','something very easy','a small share','a reward'],1,'খুব সহজ কাজ।'],
+[45,'"To break the ice" means ___.',['to start a friendly talk','to end a friendship','to feel very cold','to break a rule'],0,'আলাপ শুরু করে জড়তা কাটানো।'],
+[46,'"Put off the meeting" means ___ the meeting.',['cancel forever','postpone','begin','attend'],1,'put off = পিছিয়ে দেওয়া।'],
+[46,'Please ___ the light before you sleep.',['turn off','turn up','turn down','turn into'],0,'turn off = বন্ধ করা।'],
+[48,'A doctor who treats skin diseases is a ___.',['dermatologist','neurologist','oncologist','paediatrician'],0,'Dermatologist = চর্মরোগ বিশেষজ্ঞ।'],
+[12,'"Reading improves the mind." Here "Reading" is a/an ___.',['participle','gerund','infinitive','adjective'],1,'V-ing বাক্যের subject হিসেবে noun এর কাজ করছে।'],
+[17,'"He drives carefully." "carefully" is a/an ___.',['adjective','adverb','noun','verb'],1,'কীভাবে চালায়? Adverb।'],
+[17,'The noun form of "decide" is ___.',['decisive','decision','decidedly','decided'],1,'decide → decision।'],
+[19,'"Since he was ill, he stayed home." This sentence is ___.',['Simple','Complex','Compound','Optative'],1,'Since যুক্ত অংশটি subordinate clause, তাই Complex।'],
+[40,'"সে দুই ঘণ্টা ধরে পড়ছে।"',['He is reading for two hours.','He has been reading for two hours.','He was reading since two hours.','He reads for two hours.'],1,'ধরে চলছে: has been + V-ing + for।'],
+[35,'Choose the correct sentence.',['He gave me many informations.','He gave me much information.','He gave me an information.','He gave me many information.'],1,'information uncountable: s বা an বসে না।'],
+[28,'I had the mechanic ___ my bike.',['repair','to repair','repaired','repairing'],0,'have + ব্যক্তি + V1।'],
+[29,'The doctor advised that he ___ rest.',['takes','take','took','taking'],1,'advise that এর পরে verb এর base form।'],
+[14,'Share the money ___ the two brothers.',['between','among','into','within'],0,'দুজনের মধ্যে between।']
+];
+
+/* spread the correct answer across A-D */
+[...Object.values(QUIZ),MOCK.map(x=>x.slice(1))].forEach((bank,b)=>bank.forEach((x,i)=>{
+  const row=b<Object.keys(QUIZ).length?x:MOCK[i], o=b<Object.keys(QUIZ).length?1:2, k=[2,0,3,1,1,3,0,2][i%8];
+  const opts=row[o]; row[o]=opts.map((_,j)=>opts[(j-k+4)%4]); row[o+1]=(row[o+1]+k)%4;
+}));
+
+const RAW=String.raw`1|1|D24|'Cow' is an example of which noun?||Concrete noun
+1|6|M23|'Childhood' is an example of which noun?||Abstract noun
+1|7|D23|What kind of noun is 'discipline'?||Abstract noun
+1|8|D23|This necklace is made of gold. What kind of noun is the word 'gold'?||Material noun
+1|12|D18|What kind of noun is 'class'?||Collective noun
+4|1|M20|The masculine gender for 'bee' is ___.||Drone
+4|16|M22|Which one is a masculine noun?|Spring~Death|Death
+5|2|D21|Which of the following is a correct example of a demonstrative pronoun?|This is my coat.~This dress belongs to me.|This is my coat.
+5|3|D23|Which of the following is a demonstrative pronoun?|Those~Any|Those
+5|5|M22|What kind of pronouns are "who, what and which"?||Interrogative pronoun
+5|6|D24|The word 'whoever' is an example of which pronoun?||Relative pronoun
+5|17|M23|"Anybody can apply for the post." Here 'anybody' is which pronoun?||Indefinite pronoun
+5|29|D05|Which of the following sentences is correct?|I, she and you ate snacks.~You, she and I ate snacks.|You, she and I ate snacks.
+8|1|M08|Which sentence uses the word 'down' as an adverb?|The down train has left the station.~Down went the royal George.|Down went the royal George.
+8|12|D08|"I know the reason why he did it." Here 'why' is a ___.||Relative adverb
+8|13|M11|Which of the following words is "Verb + adverb"?|Know-how~Make-up|Know-how
+11|6|D24|"We make baskets." The verb is ___.|Transitive~Intransitive|Transitive
+11|7|D23|"Fire burns." The verb is ___.|Transitive~Intransitive|Intransitive
+11|12|D23|The number of auxiliary verbs in English is ___.||13 (be, have, do, will, would, shall, should, can, could, may, might, must, ought)
+11|13|M22|Which verbs can be used as a modal as well as a main verb?||Need, Dare
+11|25|M24|The sentence "He seems to have acted rightly" has which infinitive?||Perfect infinitive
+12|22|M10|"We want to see the launching of the ship." Here 'launching' is a ___.||Verbal noun
+14|6|M18|'Polls took place peacefully ___ the country'.|to~across|across
+14|15|D17|The food is not ___ my taste.||to
+14|16|M10|Which of the following sentences has the correct use of preposition?|We were sitting into his bedroom.~You can't buy it at such a price.|You can't buy it at such a price.
+15|2|M24|You may accept the gift ___ you may refuse it.||or / and
+15|10|M24|The term 'Bravo' is ___.||An interjection
+16|1|M25|A word containing a prefix is ___.|immoral~immediate|immoral
+16|2|M25|The word without a prefix is ___.|irrational~irritable|irritable
+17|7|D17|"The doctor took the round in the hospital." Here 'round' is a/an ___.||Noun
+17|19|D08|Write a sentence in which the word 'round' is used as an adverb.||At last he came round to their belief.
+17|24|D19|"I have told you twice." Here 'twice' is ___.||Adverb
+17|25|M23|"We work every day except Friday." What part of speech is 'except'?||Preposition
+17|32|D16|'He had gone away before I came'. Here the word 'before' is a/an ___.||Conjunction
+17|41|M20 M18|"Are you an early riser?" Here 'early' is ___.||Adjective
+17|42|D20|The word 'wholesome' is which part of speech?||Adjective
+17|57|M10|Which of the following words is a verb?|Glorify~Joyously|Glorify
+17|58|M10|Which of the following words is a verb?|Rectitude~Retch|Retch
+17|88|M24|The adverb of the noun 'rotation' is ___.||rotationally
+17|89|M25|The verb of the word 'habit' is ___.||habituate
+17|90|M21|What is the noun form of the word 'beneficial'?||Benefit
+17|91|D20|What is the adjective form of the word 'benefit'?||Beneficial
+17|92|D20|What is the noun form of the word 'forget'?||Forgetfulness
+17|93|D20|What is the noun of the word 'conclude'?||Conclusion
+17|94|M18|What is the adjective form of the word 'home'?||Homely
+18|2|M24|"I have a cow which is red." The principal clause in the sentence is ___.||I have a cow
+18|8|D21|Which of the sentences contains an adjective clause?|The amount I had in the bank was exactly sixty pounds.~You may criticize what I do.|The amount I had in the bank was exactly sixty pounds.
+18|9|M22|"I have no kith and kin in this town." 'Kith and kin' is a ___.||Noun phrase
+18|10|D04|He is an eyesore to me. এই বাক্যে 'an eyesore to me' কোন Phrase?||Noun phrase
+18|19|M21|Which sentence has an adverb clause?|He is so weak that he cannot walk.~I am sure that I will pass.|He is so weak that he cannot walk.
+18|20|M21|Which of the sentences contains an adverb clause?|He is a man who is rich.~You can be allowed here only if you are a student.|You can be allowed here only if you are a student.
+19|18|M25|'I know you.' The complex form is ___.||I know who you are.
+19|19|M25|"He had to suffer for his sins." The negative form is ___.||He could not but suffer for his sins.
+19|20|M08|Compound form of: 'As he felt a great love for them, he blessed them from heart.'||He felt a great love for them and blessed them from the heart.
+19|29|M13|"He died in the village where he was born." The simple form is ___.||He died in his native village.
+19|30|D22|Change into a complex sentence: 'Tell me your name.'||Tell me what your name is.
+19|48|D16|'Only an honest man is happy'. Its negative form, without changing the meaning, is ___.||None but an honest man is happy.
+19|49|M03|'Only the evening star has appeared.' The correct negative sentence is ___.||Nothing but the evening star has appeared.
+19|50|M12|Correct affirmative form of: 'You cannot but do it.'||You must do it.
+19|52|M12|Correct negative form of: 'Every mother loves her child.'||There is no mother but loves her child.
+19|58|M08|Interrogative form without changing the meaning: 'The Dillingham's youngs took a mighty pride in their possession.'||Didn't the Dillingham's youngs take a mighty pride in their possession?
+20|2|M24|Change the voice: My book has been lost by me.||I have lost my book.
+20|3|M17|Change the voice: English is spoken all over the world.||People speak English all over the world.
+20|4|D17|Change the voice: The wounded man was being helped by some boys.||Some boys were helping the wounded man.
+20|5|M15|Change the voice: We don't like idle people.||Idle people are not liked by us.
+20|6|D05|Change the voice: Fayeza is singing a song.||A song is being sung by Fayeza.
+20|7|M03|Change the voice: The peon opened the gate.||The gate was opened by the peon.
+20|17|M12|Change the voice: I can recite the poem.||The poem can be recited by me.
+20|18|D16|Change the voice: Promises should be kept.||One should keep one's promises.
+20|23|M04|Change the voice: He decided to sell the house.||It was decided by him to sell the house.
+20|25|M04|Change the voice: He was marvelled at the beauty of the girl.||The beauty of the girl marvelled him.
+20|32|M20|Change the voice: Who taught you grammar?||By whom were you taught grammar?
+20|33|M03|Change the voice: Who opened the door?||By whom was the door opened?
+20|42|D24|Change the voice: Let him do it.||Let it be done by him.
+20|43|M13|Change the voice: Let her sing a song.||Let a song be sung by her.
+20|44|M06|Change the voice: Take care of your health.||Let your health be taken care of.
+21|2|M19|Change the narration: She said, "I taught in many schools."||She said that she had taught in many schools.
+21|3|M12 M03|Change the narration: He said, "Do you know me?"||He inquired whether I knew him.
+21|4|M11|Change the narration: "Do you know the way to the zoo?" she said to Robin.||She asked Robin whether he knew the way to the zoo.
+21|5|M08|Change the narration: She said, "Oh! How charming the scenery is!"||She exclaimed with wonder that the scenery was very charming.
+21|6|D08|Change the narration: He said to me, "Are you ill?" I replied, "No."||He asked me if I was ill. I replied that I was not.
+21|7|D08|Change the narration: I said to him, "How long will you stay?" He replied, "For five days."||I asked him how long he would stay. He replied that he would stay for five days.
+21|8|M06|Change the narration: He asked me, "Are you happy in your new job?"||He asked me if I was happy in my new job.
+21|9|M05|Change the narration: Amin said, "I have been working since 9 am."||Amin said that he had been working since 9 am.
+21|10|M04|Change the narration: Nafisa said, "I must write a letter."||Nafisa said that she had to write a letter.
+21|11|M04|Change the narration: Rumi said that he would go home the following day.||Rumi said, "I shall go home tomorrow."
+21|12|M03|Change the narration: The teacher said to me, "You are wrong."||The teacher told me that I was wrong.
+21|13|M02|Change the narration: I said to him, "I don't believe you."||I said that I didn't believe him.
+21|15|M06|Indirect speech: The man said, "Good morning, my friend."||The man wished good morning to his friend.
+22|1|D20|Which tense? "Habib has been using this pen for the last five years."||Present perfect continuous
+22|2|M19|Which tense? "Ashraf has gone to Faridpur."||Present perfect
+22|3|M19|Which tense? "Don't make so much noise; I am trying to work."||Present continuous
+22|4|M19|Which tense? "It has been raining hard all day."||Present perfect continuous
+22|7|M21|Which tense? "I had been studying English for five years before I moved to the USA."||Past perfect continuous
+22|8|D20|Which tense? "It was raining when I got up."||Past continuous
+22|9|D19|Which tense? "The workers were working on the building."||Past continuous
+22|12|M21|Which tense? "She will be starting her new job from tomorrow."||Future continuous
+22|13|D24|Which tense? "I will have studied every tense by the time I finish the course."||Future perfect
+22|14|D19|Which tense? "I will be leaving tomorrow."||Future continuous
+22|15|D24|I and he ___ come tomorrow.|would~will|will
+22|16|D24|Which one is in the future perfect tense?|He will have known it.~He will know it.|He will have known it.
+24|31|M05|The virtuous (be) always happy.||are
+25|2|M19|Which of the following sentences is correct?|If I won the lottery, I will buy a big house.~If I win the lottery, I shall buy a big house.|If I win the lottery, I shall buy a big house.
+28|1|D22|My mother had me ___ milk every day.|drink~to drink|drink
+31|1|M14|Choose the correct sentence.|I wait your decision.~I await your decision.|I await your decision.
+31|2|M14|Choose the correct sentence.|He resembles to his father.~He resembles his father.|He resembles his father.
+33|1|M22|Complete the sentence: Do you know when ___?|the results will be published~will the results publish|the results will be published
+35|1|M23|Choose the correct sentence.|I do need some furnitures.~I do not need furniture.|I do not need furniture.
+35|2|M22|Choose the correct sentence.|I am very better today.~He gave me some advice.|He gave me some advice.
+35|3|M16|Choose the correct sentence.|We have many works to do in summer.~We have a lot of work to do in summer.|We have a lot of work to do in summer.
+35|7|D19|Farid and I have known ___.|each other~one another|each other
+35|8|M12|The correct sentence is ___.|You should not pride of your health.~I shall avail myself of the morning bus.|I shall avail myself of the morning bus.
+35|17|D22|Identify the correct sentence.|My son does not like the vegetable.~Discuss the matter in detail.|Discuss the matter in detail.
+35|19|M17|Choose the correct sentence.|All that glitters is not gold.~All that glitters are not gold.|All that glitters is not gold.
+35|20|M13|Which one is the correct sentence?|He is cooperatively better today.~He is better today.|He is better today.
+35|23|D22|Choose the correct answer.|An idle man cannot prosper at life.~An idle man cannot prosper in life.|An idle man cannot prosper in life.
+35|24|D21|Choose the correct sentence.|The air in the sewer smelled badly.~The medicine does not taste too bad.|The medicine does not taste too bad.
+35|25|D21|Choose the sentence which has the correct word order.|He walks rarely his dog.~The girl speaks English fluently.|The girl speaks English fluently.
+35|26|M20|"I have not heard from him ___."|long since~for a long time|for a long time
+35|27|M18|Which of the following sentences is correct?|I forbade him from going.~I forbade him to go.|I forbade him to go.
+35|28|M18|Choose the correct sentence.|Man propose but God dispose.~Man proposes but God disposes.|Man proposes but God disposes.
+35|29|D17 D16|Which one is the correct sentence?|I eat neither mangoes nor bananas.~I neither eat mangoes nor bananas.|I eat neither mangoes nor bananas.
+35|30|D16|Pick the correct sentence.|Wait until I do not return.~Try heart and soul.|Try heart and soul.
+35|33|D05|Which of the following is correct?|The Ganges flows down from the Himalayas.~Bay of Bengal lies to the south of Bangladesh.|The Ganges flows down from the Himalayas.
+36|1|M06|Find the error: Overeating, in addition to [lack] of attention to nutrition, [are] said to [be] the major [cause] of obesity among the affluent.|lack~are~be~cause|are
+36|2|M01|Find the error: The aims of the European Economic Community (EEC) are to eliminate tariffs between member countries, [developing] common policies for agriculture, [labour], welfare, trade, and [transportation]; and [to abolish] trusts and cartels.|developing~labour~transportation~to abolish|developing
+36|3|D04|Find the error: Magnesium, [the lightest] of our structural metals, has an important place [among] common engineering materials [because of] [their] weight.|the lightest~among~because of~their|their
+38|1|M24|The chairperson ___.|made a good speech~uttered a good speech|made a good speech
+38|2|M14|No one can ___ that he is clever.|defy~deny|deny
+38|3|M05|'Though Bangladesh is blessed with rivers, it ___ scarcity of drinking water.'|faces~facein|faces
+40|1|D20|তোমাকে অবশ্যই তোমার কর্তব্য পালন করতে হবে।||You must perform your duty.
+40|2|M18|একজন নতুন শিক্ষার্থীকে ডাক্তার হবার জন্য পাঁচ বছর কঠোর পরিশ্রম করতে হয়।||An entrant will have to require to work hard for five years to become a physician.
+40|3|M18 M02|আমি তোমার নিকট বিশেষ কৃতজ্ঞ।||I am very grateful to you.
+40|4|D18|আমাদের দেশে ডেন্টাল কলেজে শিক্ষার ভাষা ইংরেজী।||The medium of education in Dental College of our country is English.
+40|5|D18|কর্তৃপক্ষ তাকে তিরস্কার করল।||The authorities took him to task.
+40|6|D18 M15|রবিবার হতে বৃষ্টি হইতেছিল।||It had been raining since Sunday.
+40|7|D18 M03|আমরা অলস লোকদের পছন্দ করি না।||We do not like idle people.
+40|8|M17|ভাবছি আমি যদি রাজা হতাম!||I wish I were a king!
+40|9|M17|তার পেশা কী?||What is he?
+40|10|M17|কাজটি আমি অবশ্যই করিয়ে নেবো।||I must have the work done.
+40|11|M17|তুমি কি আজ রাতে আসবে?||Will you come tonight?
+40|12|M17|ডাক্তার ডাক।||Call in a doctor.
+40|13|D17|কদাচিৎ সে এখানে আসে।||He seldom comes here.
+40|14|D17|এত সুন্দর একটা কলম হাতছাড়া কর না।||Do not part with such a good pen.
+40|15|M16|বাংলায় অনুবাদ করো: 'I cannot but go.'||আমি না যেয়ে পারি না।
+40|16|D16|এটা আমার সাধ্যাতীত।||This is beyond my reach.
+40|17|D16|ধূমপান স্বাস্থ্যের জন্য ক্ষতিকর।||Smoking is injurious to health.
+40|18|D16|আমার উপর রাগ করো না।||Do not be angry with me.
+40|19|D16|বাংলায় অনুবাদ করো: 'I have hardly any money.'||আমার কোন টাকা নেই বললেই চলে।
+40|20|M14|গরু ঘাস খেয়ে বাঁচে।||The cow lives on grass.
+40|21|M13|তাহার বুদ্ধি বড় মোটা।||He is a blockhead.
+40|22|M12|আমার বমি বমি লাগছে।||I feel nausea.
+40|23|M11|আমরা দুর্নীতিবাজ লোকদের পছন্দ করি না।||We do not like corrupted people.
+40|24|M11 M06|সূর্য অস্ত যাওয়ার পূর্বে আমরা কাজ করেছিলাম।||We had worked before the sun set.
+40|25|M10|তুমি কী খুঁজছ?||What are you looking for?
+40|26|M09|আমার যে ভাইকে আমি দুই বছর দেখি নাই, তিনি আমেরিকায় একটি বিশ্ববিদ্যালয়ে পড়িতেছেন।||My brother, whom I have not seen for two years, is studying in an American University.
+40|27|M07|আমরা আমাদের বিছানা ছেড়ে ওঠার আগেই সকালে ঘুম থেকে ওঠা ব্যক্তি তার কঠিন কাজের বেশির ভাগই শেষ করে ফেলে।||The early riser has done a large quantity of hard work before other men have got out of bed.
+40|28|M07|পাতাগুলো যখন ঝরে পড়বে তখন গাছগুলো ভিন্ন রূপ দেখাবে।||The trees will look different when the leaves have fallen off.
+40|29|M05|খাবার সময় মনে রাখতে হবে যে, আমরা শুধু ক্ষুধা নিবৃত করতে বা পেট ভরানোর জন্য খাই না।||While eating food, we should bear in mind that we do not eat just to satisfy hunger or to fill the belly.
+40|30|M05|কোন মানুষ একা বাস করতে পারে না।||No man can live alone.
+40|31|M04|এই বইগুলি ছাড়া আমার আরও অনেকগুলি বই আছে।||Besides these books I have many other books.
+40|32|M04|সাইন্স ল্যাবরেটরী ঢাকা সিটি কলেজের পূর্বে।||The Science Laboratory is to the east of Dhaka City College.
+40|33|M04|আর দেরী না করে তোমার ধূমপান ছেড়ে দেয়া উচিত।||You should give up smoking without delay.
+40|34|M04|বন্দুক তাক করতে না করতেই পাখিটি উড়ে গেল।||No sooner had he aimed at the bird than it flew away.
+40|35|D04|আমি তাকে যতটা দিয়েছিলুম, তারা তাকে ততটা দিয়েছিল।||They gave him as much as I.
+40|36|D03|ধনীরা সবসময় সুখী নয়।||The rich are not always happy.
+40|37|D02|পূর্বদিকে ঘুরেই আমি বাড়িটি পেয়ে গিয়েছিলাম।||Walking towards the east I found the house.
+41|1|M22|An 'elegy' is a ___.||Poem of lamentation
+41|2|M16|The play 'HAMLET' is written by ___.||William Shakespeare
+42|1|D21|He took advantage ___ my absence to steal my book.|for~of|of
+42|2|D21|They are not accustomed ___ such a lifestyle.|by~to|to
+42|3|D20|He has great ambition ___ fame.|over~for|for
+42|4|M17|The convict appeared ___ the court.|in~before|before
+42|5|M09|He acquiesced ___ the proposal.|in~on|in
+42|6|D05|Rowshan was admitted ___ the 1st year MBBS course in Comilla Medical College.|in~to|to
+42|7|M04|He has assured me ___ safety.|for~of|of
+42|8|M02|He is afraid ___ the dog.|with~of|of
+42|9|D02|Can you suggest an alternative ___ this proposal?|for~to|to
+42|16|D19|The appropriate preposition used with 'beware' is ___.|of~with|of
+42|17|D16|Are you blind ___ your own interests?|of~to|to
+42|18|M06|The tree has been blown ___ by the strong wind.|away~off|away
+42|19|D05|The girl burst ___ tears.|into~on|into
+42|25|M23|He complained to me ___ your conduct.|for~about|about
+42|26|M21|Which of the following sentences contains an incorrect appropriate preposition?|He was charged with theft.~Early rising is conducive with health.|Early rising is conducive with health.
+42|27|D21|Choose the sentence with the correct appropriate preposition.|This climate is congenial to my health.~We condoled to him on his loss.|This climate is congenial to my health.
+42|28|M17|'He came ___ a good family.'|of~from|of
+42|29|M12 M06|He died ___ accident.|of~by|by
+42|30|M04|He was nearly dead ___ the time he got back home.|by~in|by
+42|31|M03 M02|I shall do it ___ pleasure.|in~with|with
+42|32|D03|We have no control ___ fate.|over~in|over
+42|49|M20|I am glad ___ your glorious result in the examination.|for~at|at
+42|65|M20|A good teacher discovers the treasure hidden ___ each student.|inside~in|inside
+42|66|M18 M11 M05|'He lives ___ honest means.'|by~on|by
+42|68|D18 M11|Do not hanker ___ money.|on~after|after
+42|69|D05|I am looking ___ a good job.|for~into|for
+42|90|D17|I cannot make ___ his handwriting.|for~out|out
+42|95|D20 M15|Do not prevent me ___ going.|from~in|from
+42|96|M15|He persists ___ disturbing me.|on~in|in
+42|119|M10|We all thirst ___ happiness.|after~to|after
+42|120|M25|All his dreams were shattered ___ the event.||by
+43|1|M24|The word 'artisan' (কারিগর) means ___.||A craftsperson
+43|2|M23|The synonym of the word 'anarchy' (অরাজকতা) is ___.|Discipline~Lawlessness|Lawlessness
+43|3|M19|Which is not a synonym of 'ability' (দক্ষতা)?|Talent~Avail|Avail
+43|4|D16|Synonym of the word 'accuracy' (যথাযথতা):|Reality~Precision|Precision
+43|5|D16|Antonym of 'aware' (সচেতন):|Ignorant~Retain|Ignorant
+43|15|M20|Antonym of 'bizarre' (অদ্ভুত):|Messy~Normal|Normal
+43|16|D18|Which one is the synonym of 'bargain' (দর কষাকষি)?|Counter~Negotiate|Negotiate
+43|25|D21|Synonym of 'cheerful' (প্রফুল্ল):|Dull~Buoyant|Buoyant
+43|28|D18|Antonym of 'cunning' (ধূর্ত):|Manipulative~Guileless|Guileless
+43|29|M17|Synonym of 'courteous' (বিনয়ী):|Polite~Courting|Polite
+43|30|D17|Synonym of 'concern' (উদ্বেগ):|Indifference~Worry|Worry
+43|31|M16|Antonym of 'combination' (সংমিশ্রণ):|Aggregate~Separation|Separation
+43|32|M13|Antonym of 'concord' (মিলন / ঐক্য):|Harmony~Conflict|Conflict
+43|44|M21|Antonym of 'deceive' (প্রতারণা করা):|Mislead~Advise|Advise
+43|45|M15|Synonym of 'delinquent' (অপরাধী):|Offending~Mild|Offending
+43|46|D18|Synonym of 'degrading':|Lowering~Amplifying|Lowering
+43|61|D20|Antonym of 'exuberant' (উচ্ছ্বসিত):|Apathetic~Vigorous|Apathetic
+43|62|M15|Antonym of 'facilitate' (সহজ করা):|Hamper~Hide|Hamper
+43|63|M04|'Equivocal' শব্দের বিপরীতার্থক শব্দ:|Quaint~Clear|Clear
+43|76|D24|The word 'hoard' (মজুত করা) means:|To make a stock~To consume|To make a stock
+43|77|M22|Antonym of 'harbinger' (অগ্রদূত):|Educator~Follower|Follower
+43|78|M11|Antonym of 'grievance' (কষ্ট):|Happiness~Peace|Happiness
+43|79|M06|Synonym of 'hospitality' (আতিথেয়তা):|Welcome~Hospital|Welcome
+43|90|M23|Antonym of 'impediment' (বাধা):|Helpful~Hindrance|Helpful
+43|91|M20|Antonym of 'laud' (প্রশংসা):|Adore~Abhor|Abhor
+43|92|M25|Synonym of 'ideal':|good~perfect|perfect
+43|94|D19|Antonym of 'intrepid' (নির্ভীক):|Chivalrous~Timid|Timid
+43|95|M10|Synonym of 'libel' (মানহানি):|Annihilate~Misrepresentation|Misrepresentation
+43|113|M25|"We mobilized funds for his treatment." Here 'mobilized' means:|collected~spent|collected
+43|116|D23|Antonym of 'perpetual' (চিরস্থায়ী):|Everlasting~Momentary|Momentary
+43|117|M21|Synonym of 'polite' (ভদ্র):|Courteous~Kindness|Courteous
+43|118|D20|Synonym of 'pertinent' (প্রাসঙ্গিক):|Inappropriate~Relevant|Relevant
+43|119|M16|Antonym of 'native' (স্থানীয়):|Alien~Congenial|Alien
+43|143|M19|Antonym of 'refractory' (অবাধ্য):|Stubborn~Obedient|Obedient
+43|144|M18|Antonym of 'revenge' (প্রতিশোধ):|Grace~Wrath|Grace
+43|145|M15|Antonym of 'ruthless' (নির্দয়):|Merciful~Careless|Merciful
+43|154|D22|Synonym of 'trivial' (তুচ্ছ):|Insignificant~Uncertain|Insignificant
+43|155|M20|Synonym of 'unwavering' (অটুট):|Steady~Ensure|Steady
+43|156|D20|Antonym of 'solidarity' (সংহতি):|Empathy~Hostility|Hostility
+43|157|D19|Antonym of 'strict' (কঠোর):|Strong~Lenient|Lenient
+43|158|M16|Synonym of 'synergy' (সমন্বয়):|Autonomy~Alliance|Alliance
+43|159|M14|'Termination' (সমাপ্তি) means:|To start~To end|To end
+43|160|M04|Sanction (অনুমোদন) বলতে কী বোঝায়?|Prohibit~Authorization|Authorization
+43|161|D00|Synonym of 'sequel' (ধারাবাহিকতা):|Continuance~Prelude|Continuance
+43|162|D00|"Unequivocal" (দ্ব্যর্থহীন) means:|Unequal~Clear|Clear
+44|45|M23|বানান লেখো: রেনেসাঁ (ঐতিহাসিক পুনর্জাগরণ)||Renaissance
+44|48|M13|বানান লেখো: অতিরিক্ত||Excessive
+44|49|D20|বানান লেখো: সহস্রাব্দ||Millennium
+45|1|M25|"I heard the story from the horse's mouth." The phrase 'horse's mouth' means ___.||From an authentic source
+45|2|M25|The phrase that expresses 'humility' is ___.||Yours respectfully
+45|3|M25|The supervisor took him ___ task for his negligence.||to
+45|9|M24|He got the price ___ hard work.|by dint of~by|by dint of
+45|10|D24|Meaning of the phrase 'give away':||Donate
+45|11|D24|The idiom 'a gala day' means ___.||A festive day
+45|12|M23|"Call it a day" means ___.||Finish work
+45|13|M23|What does the phrase "keep your chin up" mean?||Be cheerful
+45|14|D23|The meaning of "to play fair" is ___.||To avoid cheating
+45|15|D23|What is the meaning of "out of the woods"?||Free from difficulties
+45|16|D23|"Carry the day" means ___.||Win
+45|17|D22|He "passed himself off" as a noble man. The words in quotation marks mean ___.||Pretended to be
+45|18|M21|"Read between the lines" means ___.||Understand what is implied, not what is explicitly stated
+45|19|D19 M06|'Hold water' means ___.||Bear examination
+45|20|M14|'White elephant' means ___.||A costly, troublesome possession
+45|21|M14|The idiom 'without issue' means ___.||Childless
+45|22|M13|'Footloose and fancy free' means ___.||Free to enjoy oneself
+45|23|M12|The words "block head" mean ___.||Foolish
+45|24|M11 M06|A person whose "head is in the clouds" is ___.||A day dreamer
+45|25|M05|Correct English idiom for "শাস্তি দেয়া":||Bring to book
+45|26|M04|"With open arms" বলতে বোঝায় ___.||Warmly
+46|1|M25|Correct the sentence: You should never look down the poor.||You should never look down upon the poor.
+46|2|M25|"I could hardly make out the traffic signs through the fog." 'Make out' means ___.||Distinguish
+46|3|M25|The team is ___ eleven players.||made up of
+46|4|M16|"Why are you looking so much ___?"|run down~run off|run down
+46|5|M05|'You need not ___ the secret from me.'|hold on~hold back|hold back
+47|1|M18|ইংরেজি করো: ইচ্ছা থাকলে উপায় হয়।||Where there is a will, there is a way.
+47|2|D18|ইংরেজি করো: দাঁত থাকিতে দাঁতের মর্যাদা নাই।||Blessings are not valued till they are gone.
+47|3|D17|ইংরেজি করো: সব ভাল তার শেষ ভাল যার।||All's well that ends well.
+47|4|D17|বাংলা করো: 'It takes two to make a quarrel.'||এক হাতে তালি বাজে না।
+47|5|M13|ইংরেজি করো: টাকায় টাকা আনে।||Money begets money.
+47|6|M03|ইংরেজি করো: সততাই সর্বোৎকৃষ্ট পন্থা।||Honesty is the best policy.
+48|1|M25|A person unable to pay back debts is called ___.||Bankrupt
+48|3|D23|A person who is indifferent to both pleasure and pain is called ___.||Stoic (নির্বিকার)
+48|4|D23|To talk disrespectfully of sacred things is called ___.||Blasphemy (ধর্মনিন্দা)
+48|5|D22|A learner of language is known as ___.||Philologist (ভাষাতত্ত্ববিদ)
+48|6|D22|"Incapable of being explained" is ___.||Inexplicable (ব্যাখ্যাতীত)
+48|7|M14|A person who writes about his own life writes ___.||An autobiography (আত্মজীবনী)
+`;
+
+/* ---------- Medical (MAT/DAT) questions: topic|number|tags|question|options|answer ---------- */
+const MED={};
+RAW.trim().split('\n').forEach(line=>{
+  const [t,n,tags,q,o,a]=line.split('|');
+  const opts=o?o.split('~'):null;
+  MED['b'+t+':'+n]={id:+t,n:+n,tags:tags.split(' ').map(x=>({e:x[0]==='M'?'MAT':'DAT',y:+x.slice(1)})),q,o:opts,a:opts?opts.indexOf(a):a};
+});
+const medOf=id=>Object.values(MED).filter(m=>m.id===id).sort((a,b)=>a.n-b.n);
+const yr=y=>String(y).padStart(2,'0')+'-'+String(y+1).padStart(2,'0');
+const tagHTML=m=>m.tags.map(t=>`<span class="chip">${t.e} ${yr(t.y)}</span>`).join(' ');
+
+/* ---------- Saved progress ---------- */
+const KEY='efr-v1';
+const blank=()=>({name:'',q:{},read:{},mocks:[],run:null});
+let S=blank(), canSave=true;
+try{const raw=localStorage.getItem(KEY); if(raw) S=Object.assign(blank(),JSON.parse(raw));}catch(e){canSave=false}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){canSave=false}}
+/* m: c correct, w wrong, g guessed. need = correct answers still required to leave the mistake list */
+function record(key,m){
+  const r=S.q[key]?Object.assign({},S.q[key]):{m:'',need:0};
+  if(m==='c') r.need=Math.max(0,r.need-1); else r.need=2;
+  r.m=m; S.q[key]=r; save();
+}
+
+/* ---------- Helpers ---------- */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const pad=n=>String(n).padStart(2,'0');
+const pageOf=(t,q)=>t.seg.find(s=>q>=s[1]&&q<=s[2])[0];
+const pagesText=t=>t.seg.length>1?bn(t.seg[0][0])+'–'+bn(t.seg[t.seg.length-1][0]):bn(t.seg[0][0]);
+const doneIn=id=>{let n=0;for(let q=1;q<=topic(id).total;q++)if(S.q['b'+id+':'+q])n++;return n};
+const bar=(a,b)=>`<div class="bar"><i style="width:${b?Math.round(a/b*100):0}%"></i></div>`;
+function dhakaDate(){const d=new Date(Date.now()+6*3600e3);return Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())}
+const daysLeft=()=>Math.round((Date.UTC(2026,11,18)-dhakaDate())/864e5);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const idOf=k=>k[0]==='m'?MOCK[+k.slice(2)][0]:+k.slice(1).split(':')[0];
+const numOf=k=>+k.split(':')[1];
+const sourceOf=k=>k[0]!=='b'?'new':MED[k]?'med':'book';
+const SRC={book:'বই',med:'মেডিকেল',new:'নতুন'};
+const MARK={c:'ঠিক',w:'ভুল',g:'আন্দাজ'};
+/* multiple-choice or reveal-answer item for any key */
+function itemOf(key){
+  if(key[0]==='z'){const x=QUIZ[idOf(key)][numOf(key)];return {q:x[0],o:x[1],a:x[2],e:x[3]}}
+  if(key[0]==='m'){const x=MOCK[numOf(key)];return {q:x[1],o:x[2],a:x[3],e:x[4]}}
+  const m=MED[key];return m?{q:m.q,o:m.o,a:m.a,e:BOOKNOTE[m.id+':'+m.n]?'শিক্ষকের নোট: '+BOOKNOTE[m.id+':'+m.n]:''}:null;
+}
+const mistakeKeys=()=>Object.keys(S.q).filter(k=>S.q[k].need>0);
+
+/* ---------- View state ---------- */
+let view='home', tid=22, tab='rules', quiz=null, ans={}, fSrc='all', fTop=0, held={}, askSubmit=false, askReset=false, lastResult=null, allTop=false;
+const VIEWS=['home','topics','mistakes','mock'];
+function go(hash){ if(location.hash==='#'+hash) route(); else location.hash=hash; }
+function route(){
+  const h=location.hash.slice(1), m=h.match(/^topic-(\d+)$/);
+  if(m&&topic(+m[1])){ if(tid!==+m[1]){quiz=null;tid=+m[1]} view='topic'; if(!RULES[tid]&&tab==='rules')tab='book'; }
+  else view=VIEWS.includes(h)?h:'home';
+  ans={}; held={}; askSubmit=askReset=false; render(); window.scrollTo(0,0);
+}
+function openTopic(id,to){
+  if(tid!==id)quiz=null;
+  tid=id; tab=to||(RULES[id]?'rules':'book');
+  go('topic-'+id);
+}
+
+/* ---------- Question card ---------- */
+const markButtons=(k,cur,act)=>`<div class="marks">${[['c','✓ ঠিক','ok'],['w','✕ ভুল','no'],['g','? আন্দাজ','gs']].map(([m,l,c])=>`<button class="${c} ${cur===m?'on':''}" data-a="${act}" data-k="${k}" data-m="${m}" aria-pressed="${cur===m}">${l}</button>`).join('')}</div>`;
+function qCard(k,head){
+  const it=itemOf(k), st=ans[k];
+  let h=`<section class="card">${head?`<div class="row between">${head}</div>`:''}<h3 class="en">${esc(it.q)}</h3>`;
+  if(it.o){
+    const done=!!st;
+    h+=it.o.map((o,i)=>{const c=done?(i===it.a?'ok':i===st.pick?'no':''):'';
+      return `<button class="opt ${c}" data-a="pick" data-k="${k}" data-i="${i}" ${done?'disabled':''}><i>${'ABCD'[i]}</i><span class="en">${esc(o)}${c==='ok'?' ✓':c==='no'?' ✕':''}</span></button>`}).join('');
+    if(done){const ok=st.pick===it.a;
+      h+=`<div class="ex"><b>${ok?'ঠিক হয়েছে।':'ভুল হয়েছে।'}</b> ${esc(it.e)}</div>`;
+      if(ok&&!st.guess)h+=`<button class="gs" data-a="guess" data-k="${k}">আন্দাজে দিয়েছিলাম</button>`;
+      if(st.guess)h+=`<p class="muted">ভুলের তালিকায় রাখা হলো।</p>`;}
+  } else if(!st) h+=`<button data-a="show" data-k="${k}">উত্তর দেখো</button>`;
+  else {
+    h+=`<div class="ex"><span class="muted">উত্তর</span><br><b class="en">${esc(it.a)}</b>${it.e?`<br>${esc(it.e)}`:''}</div>`;
+    h+=st.m?`<p class="muted">দাগ দেওয়া হয়েছে: ${MARK[st.m]}</p>`:`<p class="muted">নিজের উত্তর মিলিয়ে দাগাও।</p>${markButtons(k,'','self')}`;
+  }
+  return h+`</section>`;
+}
+
+/* ---------- Analysis ---------- */
+function analysis(){
+  const list=Object.values(MED), mat=list.filter(m=>m.tags.some(t=>t.e==='MAT')).length, dat=list.filter(m=>m.tags.some(t=>t.e==='DAT')).length;
+  const per=T.map(t=>{const x=list.filter(m=>m.id===t.id);return {t,n:x.length,recent:x.filter(m=>m.tags.some(g=>g.y>=21)).length}})
+    .filter(x=>x.n).sort((a,b)=>b.n-a.n||b.recent-a.recent);
+  return {total:list.length,mat,dat,both:mat+dat-list.length,per,top10:per.slice(0,10).reduce((s,x)=>s+x.n,0),
+    recent:list.filter(m=>m.tags.some(g=>g.y>=21)).length};
+}
+function topicStats(){
+  const st={};
+  for(const k in S.q){const id=idOf(k),s=st[id]||(st[id]={n:0,c:0}); s.n++; if(S.q[k].m==='c')s.c++;}
+  return st;
+}
+function reportData(){
+  const keys=Object.keys(S.q), c=keys.filter(k=>S.q[k].m==='c').length;
+  const rated=Object.entries(topicStats()).filter(([,s])=>s.n>=5).map(([id,s])=>({id:+id,p:Math.round(s.c/s.n*100)}));
+  return {book:keys.filter(k=>k[0]==='b').length,med:keys.filter(k=>MED[k]).length,n:keys.length,pct:keys.length?Math.round(c/keys.length*100):0,mis:mistakeKeys().length,
+    strong:rated.filter(x=>x.p>=80),weak:rated.filter(x=>x.p<60).sort((a,b)=>a.p-b.p)};
+}
+function reportText(){
+  const r=reportData(), list=a=>a.length?a.map(x=>topic(x.id).name+' ('+x.p+'%)').join(', '):'-';
+  return ['English Final Revision - Report','Name: '+(S.name||'-'),'Date: '+new Date(dhakaDate()).toISOString().slice(0,10),
+   'Book exercises done: '+r.book+'/'+TOTAL,'Medical previous questions done: '+r.med+'/'+Object.keys(MED).length,
+   'Correct: '+r.pct+'% of '+r.n+' answered','In mistake list: '+r.mis,'Strong topics: '+list(r.strong),'Weak topics: '+list(r.weak),
+   'Mock tests: '+(S.mocks.length?S.mocks.map(m=>m.day.slice(5)+' = '+m.score+'/'+MOCKN).join(', '):'-')].join('\n');
+}
+
+/* ---------- Pages ---------- */
+const V={};
+V.home=()=>{
+  const A=analysis(), r=reportData(), left=daysLeft(), max=A.per[0].n;
+  let h=`<header class="hero"><div class="count"><b>${left>0?bn(left):'০'}</b><span>দিন বাকি</span></div><div><h1>English Final Revision</h1><p class="muted">MBBS/BDS ভর্তি পরীক্ষা: ১৮ ডিসেম্বর ২০২৬</p>${S.name?`<p>স্বাগতম, <b>${esc(S.name)}</b></p>`:''}</div></header>
+  <h2>মেডিকেল প্রশ্ন বিশ্লেষণ</h2>
+  <div class="stats"><div><b>${bn(TOTAL)}</b><span>বইয়ের মোট অনুশীলন</span></div><div><b>${bn(A.total)}</b><span>MAT/DAT প্রশ্ন</span></div><div><b>${bn(A.mat)}</b><span>MAT (মেডিকেল)</span></div><div><b>${bn(A.dat)}</b><span>DAT (ডেন্টাল)</span></div></div>
+  <section class="card"><p><b>সবচেয়ে বেশি প্রশ্নের ১০টি টপিক থেকে ${bn(A.top10)}টি প্রশ্ন, অর্থাৎ ${bn(Math.round(A.top10/A.total*100))}%।</b> এগুলো আগে পড়ো।</p>
+  <p class="muted">২০২১-২২ থেকে ২০২৫-২৬: ${bn(A.recent)}টি প্রশ্ন। ${bn(T.length-A.per.length)}টি টপিকে কোনো MAT/DAT ট্যাগ নেই। ${bn(A.both)}টি প্রশ্নে MAT ও DAT দুটোই আছে।</p></section>
+  <section class="card"><div class="row between"><h3>টপিক অনুযায়ী</h3><span class="muted">মোট · সাম্প্রতিক</span></div>
+  ${(allTop?A.per:A.per.slice(0,10)).map((x,i)=>`<button class="rank" data-a="open" data-id="${x.t.id}" data-tab="book"><span><b>${bn(i+1)}. ${esc(x.t.name)}</b></span><span class="num">${bn(x.n)} · ${bn(x.recent)}</span>${bar(x.n,max)}</button>`).join('')}
+  <button data-a="alltop">${allTop?'শুধু প্রথম ১০টি দেখো':'সব '+bn(A.per.length)+'টি টপিক দেখো'}</button>
+  <p class="muted">হিসাবটি শুধু এই বইয়ের MAT/DAT ট্যাগ থেকে। এটি সব বছরের পূর্ণ প্রশ্নপত্র নয়।</p></section>`;
+  const list=(a,empty)=>a.length?a.map(x=>`<button class="item" data-a="open" data-id="${x.id}"><strong>${esc(topic(x.id).name)}</strong><span class="num">${bn(x.p)}%</span></button>`).join(''):`<p class="muted">${empty}</p>`;
+  h+=`<h2>আমার রিপোর্ট</h2>
+  <section class="card"><label for="nm"><b>নাম</b></label><div class="row nowrap"><input type="text" id="nm" maxlength="40" autocomplete="name" value="${esc(S.name)}"><button data-a="name">সেভ</button></div></section>
+  <section class="card"><div class="row between"><span>বইয়ের অনুশীলন</span><b>${bn(r.book)}/${bn(TOTAL)}</b></div>${bar(r.book,TOTAL)}
+  <div class="row between"><span>মেডিকেল প্রশ্ন</span><b>${bn(r.med)}/${bn(A.total)}</b></div>${bar(r.med,A.total)}
+  <div class="row between"><span>সঠিক (${bn(r.n)}টি উত্তরের মধ্যে)</span><b>${bn(r.pct)}%</b></div>
+  <div class="row between"><span>ভুলের তালিকায়</span><button data-a="nav" data-h="mistakes">${bn(r.mis)}টি দেখো</button></div></section>
+  <section class="card"><h3>দুর্বল টপিক</h3>${list(r.weak,'৬০% এর নিচে কোনো টপিক নেই (কমপক্ষে ৫টি উত্তর লাগে)।')}<h3>ভালো টপিক</h3>${list(r.strong,'৮০% বা বেশি হলে টপিক এখানে আসবে (কমপক্ষে ৫টি উত্তর লাগে)।')}</section>
+  <section class="card"><h3>মক টেস্ট</h3>${S.mocks.length?S.mocks.slice().reverse().map(m=>`<div class="row between"><span>${m.day}</span><b>${bn(m.score)}/${bn(MOCKN)}</b></div>`).join(''):'<p class="muted">এখনো কোনো মক টেস্ট দাওনি।</p>'}</section>
+  <section class="card"><button class="primary" data-a="copy">রিপোর্ট কপি করো</button><p class="muted" id="copied">কপি করে তোমার শিক্ষককে পাঠাও।</p><textarea id="rep" readonly aria-label="রিপোর্ট">${esc(reportText())}</textarea></section>
+  <p class="muted">অগ্রগতি শুধু এই ফোন বা কম্পিউটারের ব্রাউজারে থাকে।</p>
+  ${askReset?`<section class="card warn"><b>সব অগ্রগতি মুছে যাবে। নিশ্চিত?</b><div class="row"><button class="no" data-a="reset">হ্যাঁ, মুছো</button><button data-a="back">না</button></div></section>`:'<button data-a="askreset">সব অগ্রগতি মুছো</button>'}`;
+  if(!canSave)h+=`<p class="warn">এই ব্রাউজারে অগ্রগতি সেভ হচ্ছে না। পেজ বন্ধ করলে হিসাব মুছে যাবে।</p>`;
+  return h;
+};
+const tick=(k,label)=>`<label class="tick"><input type="checkbox" id="${k}" data-read="${k}" ${S.read[k]?'checked':''}><span>${label} পড়েছি</span></label>`;
+
+V.topics=()=>`<h1>সব টপিক</h1><p class="muted">${bn(T.length)}টি টপিক · বইয়ের ক্রম অনুযায়ী</p><label for="find" class="muted">টপিকের নাম খোঁজো</label><input type="text" id="find" placeholder="যেমন: Voice">`+
+ T.map(t=>{const k=doneIn(t.id),m=medOf(t.id).length;
+  return `<button class="item" data-a="open" data-id="${t.id}" data-name="${esc(t.name.toLowerCase())}"><span><strong>${bn(t.id)}. ${esc(t.name)}</strong><span class="muted">পৃষ্ঠা ${pagesText(t)}</span> ${m?`<span class="chip">মেডিকেল ${bn(m)}</span>`:''} ${RULES[t.id]?'<span class="chip">নিয়ম + নতুন কুইজ</span>':''}</span><span class="num">${bn(k)}/${bn(t.total)}</span>${bar(k,t.total)}</button>`}).join('')+
+ `<section class="card" data-group><h3>Rapid Review (বইয়ের পৃষ্ঠা ২৯৭–৩০৫)</h3>${[297,298,299,300,301,302,303,304,305].map(p=>tick('rr'+p,'পৃষ্ঠা '+bn(p))).join('')}</section>`;
+
+V.topic=()=>{
+  const t=topic(tid), k=doneIn(tid);
+  let h=`<div class="row"><button data-a="nav" data-h="topics">← সব টপিক</button></div><h1>${esc(t.name)}</h1><p class="muted">পৃষ্ঠা ${pagesText(t)} · ${bn(k)}/${bn(t.total)} হয়েছে</p>${bar(k,t.total)}
+  <div class="tabs" role="tablist">${[['rules','নিয়ম'],['book','বই'],['med','মেডিকেল'],['quiz','কুইজ']].map(([v,l])=>`<button role="tab" data-a="tab" data-v="${v}" aria-selected="${tab===v}">${l}</button>`).join('')}</div>`;
+  if(tab==='rules'){
+    h+=RULES[tid]?RULES[tid].map((r,i)=>`<section class="card"><h3>${bn(i+1)}. ${r[0]}</h3><p>${r[1]}</p><p class="eg en">${r[2]}</p><p class="trap"><b>সাবধান:</b> ${r[3]}</p></section>`).join('')+`<button class="primary big" data-a="tab" data-v="book">এবার বইয়ের অনুশীলন করো</button>`
+      :`<section class="card"><p>এই টপিকের সহজ নিয়ম পরের ভার্সনে যোগ হবে। এখন বই অনুশীলন করো।</p></section>`;
+  } else if(tab==='book') h+=bookList(t);
+  else if(tab==='med') h+=`<section class="card"><h3>শীঘ্রই আসছে (Coming soon)</h3><p>মেডিকেল বিগত বছরের প্রশ্ন এখানে যোগ হবে।</p></section>`;
+  else h+=quizHTML(t);
+  return h;
+};
+function bookList(t){
+  let h=`<p class="muted">${t.id===44?'বাংলা অর্থ দেখে শব্দটি ঢেকে খাতায় বানান লেখো, তারপর বইয়ের সাথে মিলাও।':'বইয়ে তীর চিহ্নের (→) পরের উত্তর ঢেকে রাখো। নিজে উত্তর দাও, মিলাও, তারপর দাগাও।'} একই বোতাম আবার চাপলে দাগ মুছবে।</p><button data-a="jump">প্রথম বাকি প্রশ্নে যাও</button>`;
+  h+=t.seg.map(([p,a,b])=>{let rows='';
+    for(let q=a;q<=b;q++){const key='b'+t.id+':'+q,r=S.q[key],m=MED[key],note=BOOKNOTE[t.id+':'+q];
+      rows+=`<div class="qrow ${r?r.m:''}" id="r${q}"><div class="qinfo"><b>${pad(q)}</b>${m?' '+tagHTML(m):''}${m?`<p class="en">${esc(m.q)}</p>`:''}${note?`<details><summary>শিক্ষকের নোট</summary>${esc(note)}</details>`:''}</div>
+      <div class="mini">${[['c','✓','ok'],['w','✕','no'],['g','?','gs']].map(([v,l,c])=>`<button class="${c} ${r&&r.m===v?'on':''}" data-a="mark" data-k="${key}" data-m="${v}" aria-pressed="${!!r&&r.m===v}" aria-label="প্রশ্ন ${q}: ${MARK[v]}">${l}</button>`).join('')}</div></div>`}
+    return `<section class="card"><h3>পৃষ্ঠা ${bn(p)} <span class="muted">প্রশ্ন ${pad(a)}–${pad(b)}</span></h3>${rows}</section>`}).join('');
+  if(t.twist)h+=`<section class="card"><h3>বইয়ের Information Twist</h3>${tick('it'+t.twist,'পৃষ্ঠা '+bn(t.twist))}</section>`;
+  return h;
+}
+
+/* ---------- Topic quiz ---------- */
+function quizPool(type,t){
+  if(type==='new')return QUIZ[t.id]?QUIZ[t.id].map((_,i)=>'z'+t.id+':'+i):[];
+  if(type==='med')return medOf(t.id).map(m=>'b'+t.id+':'+m.n);
+  const out=[];for(let q=1;q<=t.total;q++){const k='b'+t.id+':'+q;if(!MED[k])out.push(k)}return out;
+}
+function startQuiz(type){
+  const pool=shuffle(quizPool(type,topic(tid)));
+  const rank=k=>!S.q[k]?0:S.q[k].need?1:2; pool.sort((a,b)=>rank(a)-rank(b));
+  quiz={type,keys:shuffle(pool.slice(0,10)),n:0,res:{}}; ans={};
+}
+const QNAME={book:'বই অনুশীলন কুইজ',med:'মেডিকেল প্রশ্ন কুইজ',new:'নতুন কুইজ'};
+function quizHTML(t){
+  if(!quiz){
+    const info={book:'বই থেকে এলোমেলো নম্বর আসবে। বই দেখে সমাধান করে নিজে দাগাবে।',med:'বিগত বছরের MAT/DAT প্রশ্ন।',new:'বইয়ের বাইরের নতুন প্রশ্ন, বাংলা ব্যাখ্যাসহ।'};
+    return ['book','med','new'].map(type=>{const n=quizPool(type,t).length;
+      return `<section class="card"><h3>${QNAME[type]}</h3><p class="muted">${info[type]}</p>${n?`<button class="primary" data-a="quiz" data-type="${type}">শুরু করো (${bn(Math.min(10,n))}টি)</button>`:`<p class="muted"><b>${type==='new'?'পরের ভার্সনে যোগ হবে।':'এই টপিকে কোনো প্রশ্ন নেই।'}</b></p>`}</section>`}).join('');
+  }
+  const total=quiz.keys.length;
+  if(quiz.n>=total){const c=Object.values(quiz.res).filter(m=>m==='c').length;
+    return `<section class="card"><h3>${QNAME[quiz.type]}</h3><h2>স্কোর: ${bn(c)}/${bn(total)}</h2><p>ভুল ও আন্দাজ করা প্রশ্ন "ভুল" পাতায় আছে।</p><button class="primary" data-a="quiz" data-type="${quiz.type}">আরেকবার দাও</button><button data-a="quit">অন্য কুইজ বেছে নাও</button></section>`}
+  const key=quiz.keys[quiz.n], head=`<span class="muted">${QNAME[quiz.type]} · ${bn(quiz.n+1)}/${bn(total)}</span><button data-a="quit">বন্ধ করো</button>`;
+  let h;
+  if(quiz.type==='book'){const q=numOf(key);
+    h=`<section class="card"><div class="row between">${head}</div><p class="bignum">পৃষ্ঠা ${bn(pageOf(t,q))}<br>প্রশ্ন ${pad(q)}</p><p class="muted">উত্তর ঢেকে বই থেকে সমাধান করো, মিলাও, তারপর দাগাও।</p>${markButtons(key,quiz.res[key],'self')}</section>`;
+  } else h=qCard(key,head);
+  if(quiz.res[key])h+=`<button class="primary big" data-a="next">${quiz.n+1<total?'পরেরটি':'স্কোর দেখো'}</button>`;
+  return h;
+}
+
+/* ---------- Mistakes ---------- */
+V.mistakes=()=>{
+  const all=Array.from(new Set(mistakeKeys().concat(Object.keys(held))));
+  if(!all.length)return `<h1>আমার ভুল</h1><section class="card"><p>এখন কোনো ভুল জমা নেই। অনুশীলনে "ভুল" বা "আন্দাজ" হলে প্রশ্নটি এখানে আসবে।</p><button class="primary" data-a="nav" data-h="topics">টপিক বেছে নাও</button></section>`;
+  const live=mistakeKeys(), bySrc=s=>live.filter(k=>s==='all'||sourceOf(k)===s).length;
+  const ids=[...new Set(all.map(idOf))].sort((a,b)=>a-b); if(fTop&&!ids.includes(fTop))fTop=0;
+  let h=`<h1>আমার ভুল (${bn(live.length)})</h1><p class="muted">একটি প্রশ্ন ২ বার ঠিক হলে তালিকা থেকে চলে যাবে।</p>
+  <div class="filters" role="group" aria-label="উৎস">${[['all','সব'],['book',SRC.book],['med',SRC.med],['new',SRC.new]].map(([v,l])=>`<button data-a="src" data-v="${v}" aria-pressed="${fSrc===v}">${l} ${bn(bySrc(v))}</button>`).join('')}</div>
+  <label for="ftop" class="muted">টপিক</label><select id="ftop"><option value="0">সব টপিক</option>${ids.map(id=>`<option value="${id}" ${fTop===id?'selected':''}>${esc(topic(id).name)} (${live.filter(k=>idOf(k)===id&&(fSrc==='all'||sourceOf(k)===fSrc)).length})</option>`).join('')}</select>`;
+  const shown=all.filter(k=>(fSrc==='all'||sourceOf(k)===fSrc)&&(!fTop||idOf(k)===fTop)).sort((a,b)=>idOf(a)-idOf(b)||a.localeCompare(b,undefined,{numeric:true}));
+  if(!shown.length)return h+`<section class="card"><p>এই ফিল্টারে কোনো ভুল নেই।</p></section>`;
+  shown.forEach(k=>{
+    const t=topic(idOf(k)), r=S.q[k]||{need:0}, status=r.need?`আর ${bn(r.need)} বার ঠিক চাই`:'শিখে ফেলেছ ✓';
+    const where=k[0]==='b'?` · পৃ. ${bn(pageOf(t,numOf(k)))} · ${pad(numOf(k))}`:'';
+    const head=`<span><span class="chip">${SRC[sourceOf(k)]}</span> <b>${esc(t.name)}</b>${where}</span><span class="num">${status}</span>`;
+    if(sourceOf(k)==='book'){
+      h+=`<section class="card"><div class="row between">${head}</div>${r.need?`<div class="row"><button class="ok" data-a="re" data-k="${k}" data-m="c">✓ এবার ঠিক</button><button class="no" data-a="re" data-k="${k}" data-m="w">✕ আবার ভুল</button></div>`:''}</section>`;
+    } else {
+      h+=qCard(k,head);
+      if(ans[k]&&(itemOf(k).o||ans[k].m)&&r.need)h+=`<button data-a="again" data-k="${k}">আরেকবার চেষ্টা করো</button>`;
+    }
+  });
+  return h;
+};
+
+/* ---------- Mock test (unchanged) ---------- */
+const MOCKN=15, MOCKMIN=11;
+const clock=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return pad(s/60|0)+':'+pad(s%60)};
+const opts=(it,chosen)=>it.o.map((o,i)=>{const c=i===it.a?'ok':i===chosen?'no':'';
+  return `<button class="opt ${c}" disabled><i>${'ABCD'[i]}</i><span class="en">${esc(o)}${c==='ok'?' ✓':c==='no'?' ✕':''}</span></button>`}).join('');
+V.mock=()=>{
+  const run=S.run;
+  if(run){
+    let h=`<div class="timer"><span>বাকি সময় <span id="clock">${clock(run.end-Date.now())}</span></span><span>${bn(Object.keys(run.a).length)}/${bn(MOCKN)}</span></div>`;
+    h+=run.ids.map((id,n)=>{const it=itemOf('m:'+id);return `<section class="card"><h3 class="en">${n+1}. ${esc(it.q)}</h3>${it.o.map((o,i)=>`<button class="opt ${run.a[id]===i?'sel':''}" data-a="choose" data-id="${id}" data-i="${i}" aria-pressed="${run.a[id]===i}"><i>${'ABCD'[i]}</i><span class="en">${esc(o)}</span></button>`).join('')}</section>`}).join('');
+    const open=MOCKN-Object.keys(run.a).length;
+    h+=askSubmit?`<section class="card warn"><b>${bn(open)}টি প্রশ্ন বাকি। তবুও জমা দেবে?</b><div class="row"><button class="primary" data-a="finish">হ্যাঁ, জমা দাও</button><button data-a="back">না, আরও করব</button></div></section>`:`<button class="primary big" data-a="submit">জমা দাও</button>`;
+    return h;
+  }
+  let h=`<h1>মক টেস্ট</h1><section class="card"><p><b>${bn(MOCKN)}টি প্রশ্ন · ${bn(MOCKMIN)} মিনিট</b></p><p>ঠিক উত্তরে ১ নম্বর। ভুল উত্তরে ০.২৫ কাটা (২০২৫-২৬ সালের নিয়ম)। নিশ্চিত না হলে ছেড়ে দিতে পারো।</p><button class="primary big" data-a="start">${S.mocks.length?'আরেকটি টেস্ট দাও':'টেস্ট শুরু করো'}</button></section>`;
+  if(lastResult){
+    const r=lastResult;
+    h+=`<section class="card"><h2>স্কোর: ${bn(r.score)} / ${bn(MOCKN)}</h2><p>ঠিক ${bn(r.c)} · ভুল ${bn(r.w)} · ছেড়েছ ${bn(MOCKN-r.c-r.w)}</p>${r.weak.length?`<p><b>এগুলো আবার পড়ো:</b></p><div class="row">${r.weak.map(id=>`<button data-a="open" data-id="${id}">${esc(topic(id).name)}</button>`).join('')}</div>`:''}</section>`;
+    h+=r.ids.map((id,n)=>{const it=itemOf('m:'+id),c=r.a[id];return `<section class="card"><h3 class="en">${n+1}. ${esc(it.q)}</h3>${c==null?'<span class="chip">উত্তর দাওনি</span>':''}${opts(it,c)}<div class="ex">${esc(it.e)}</div></section>`}).join('');
+  }
+  return h;
+};
+function finishMock(){
+  const run=S.run; if(!run)return;
+  let c=0,w=0;const weak=new Set();
+  run.ids.forEach(id=>{const x=run.a[id];if(x==null){weak.add(MOCK[id][0]);return}
+    if(x===MOCK[id][3]){c++;record('m:'+id,'c')}else{w++;record('m:'+id,'w');weak.add(MOCK[id][0])}});
+  const score=c-w*0.25;
+  lastResult={ids:run.ids,a:run.a,c,w,score,weak:[...weak]};
+  S.mocks.push({day:new Date(dhakaDate()).toISOString().slice(0,10),score});
+  S.run=null; askSubmit=false; save();
+}
+
+function render(){
+  if(S.run&&Date.now()>=S.run.end)finishMock();
+  $('app').innerHTML=V[view]();
+  const mis=mistakeKeys().length, on=view==='topic'?'topics':view;
+  $('nav').innerHTML=[['home','হোম','⌂'],['topics','টপিক','☰'],['mistakes','ভুল',bn(mis)],['mock','মক টেস্ট','◷']].map(([v,l,i])=>`<button data-a="nav" data-h="${v}" ${on===v?'aria-current="page"':''}><b aria-hidden="true">${i}</b>${l}</button>`).join('');
+}
+/* store an answer and remember the earlier record, so "guessed" can replace it */
+function answer(k,m,extra){
+  const prev=S.q[k]; ans[k]=Object.assign({prev},ans[k],extra); record(k,m);
+  if(view==='mistakes')held[k]=true;
+  if(view==='topic'&&tab==='quiz'&&quiz)quiz.res[k]=m;
+}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]'); if(!b)return;
+  const d=b.dataset, k=d.k;
+  switch(d.a){
+    case 'nav': return go(d.h);
+    case 'open': return openTopic(+d.id,d.tab);
+    case 'alltop': allTop=!allTop; break;
+    case 'name': S.name=$('nm').value.trim(); save(); break;
+    case 'tab': tab=d.v; ans={}; quiz=null; break;
+    case 'mark': if(S.q[k]&&S.q[k].m===d.m){delete S.q[k];save()}else record(k,d.m); break;
+    case 'jump': {let q=1;while(q<topic(tid).total&&S.q['b'+tid+':'+q])q++;$('r'+q).scrollIntoView({block:'center'});return}
+    case 'pick': {const i=+d.i;answer(k,i===itemOf(k).a?'c':'w',{pick:i});break}
+    case 'guess': {if(ans[k].prev)S.q[k]=ans[k].prev;else delete S.q[k];record(k,'g');ans[k].guess=true;if(quiz&&view==='topic')quiz.res[k]='g';break}
+    case 'show': ans[k]={}; break;
+    case 'self': {
+      if(quiz&&view==='topic'&&quiz.type==='book'){ /* let the student change the mark before moving on */
+        if(ans[k]){if(ans[k].prev)S.q[k]=ans[k].prev;else delete S.q[k]}
+        answer(k,d.m,{m:d.m});
+      } else answer(k,d.m,{m:d.m});
+      break}
+    case 'retry': ans={}; render(); window.scrollTo(0,0); return;
+    case 'quiz': startQuiz(d.type); break;
+    case 'next': quiz.n++; ans={}; break;
+    case 'quit': quiz=null; ans={}; break;
+    case 'src': fSrc=d.v; break;
+    case 're': held[k]=true; record(k,d.m); break;
+    case 'again': delete ans[k]; break;
+    case 'start': {const all=shuffle(MOCK.map((_,i)=>i));all.sort((a,b)=>(S.q['m:'+a]?1:0)-(S.q['m:'+b]?1:0));
+      S.run={ids:shuffle(all.slice(0,MOCKN)),a:{},end:Date.now()+MOCKMIN*60000};lastResult=null;save();render();window.scrollTo(0,0);return}
+    case 'choose': if(S.run){const id=+d.id,i=+d.i;if(S.run.a[id]===i)delete S.run.a[id];else S.run.a[id]=i;save()} break;
+    case 'submit': if(Object.keys(S.run.a).length<MOCKN){askSubmit=true;break} finishMock();render();window.scrollTo(0,0);return;
+    case 'finish': finishMock();render();window.scrollTo(0,0);return;
+    case 'back': askSubmit=askReset=false; break;
+    case 'askreset': askReset=true; break;
+    case 'reset': S=blank();askReset=false;lastResult=null;quiz=null;ans={};save(); break;
+    case 'copy': {const t=$('rep'),msg=$('copied');const fail=()=>{t.focus();t.select();msg.textContent='লেখাটি সিলেক্ট করা হয়েছে। চেপে ধরে কপি করো।'};
+      try{navigator.clipboard.writeText(t.value).then(()=>{msg.textContent='কপি হয়েছে।'},fail)}catch(x){fail()} return}
+  }
+  render();
+});
+document.addEventListener('change',e=>{
+  if(e.target.id==='ftop'){fTop=+e.target.value;render();return}
+  const k=e.target.dataset.read;if(k){S.read[k]=e.target.checked;save()}
+});
+document.addEventListener('input',e=>{
+  if(e.target.id!=='find')return;
+  const v=e.target.value.trim().toLowerCase();
+  document.querySelectorAll('[data-name]').forEach(x=>x.hidden=!x.dataset.name.includes(v));
+  document.querySelectorAll('[data-group]').forEach(x=>x.hidden=!!v);
+});
+setInterval(()=>{if(!S.run)return;const left=S.run.end-Date.now();
+  if(left<=0){finishMock();if(view==='mock'){render();window.scrollTo(0,0)}}else{const c=$('clock');if(c)c.textContent=clock(left)}},500);
+window.addEventListener('hashchange',route);
+route();
+</script>
+
+</body></html>

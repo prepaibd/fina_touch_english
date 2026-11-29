@@ -1,0 +1,59 @@
+48|2||A very large building in which aircraft are housed is called a/an ___.||hangar
+48|8||A person who leaves his/her own country to settle permanently in another is called a/an ___.||emigrant
+48|9||'Plagiarism' (লেখাচুরি) means:||the act of using someone else's idea as one's own
+48|10||Words written on the tombstone as an inscription are called an ___.||Epitaph (সমাধিস্থ লিপি)
+48|11||Love for the whole world is called ___.||philanthropy (বিশ্বপ্রেম)
+48|12||'Geriatrics' is the branch of medicine concerned with the diseases and care of ___.||old people
+48|13||A pilgrim (তীর্থযাত্রী) is a person who undertakes a journey to:||a holy place
+48|14||The word 'omnivorous' (সর্বভূক) means:||Eating all types of food
+48|15||Time after twilight and before night:||Dusk (গোধূলী)
+48|16||An entomologist (কীটতত্ত্ববিদ) ___.||studies insects
+48|17||An Ophthalmologist (চক্ষু বিশেষজ্ঞ) is doctor of the ___.||eyes
+48|18||A 'cardiologist' (হৃদবিশেষজ্ঞ) is a doctor who treats ___.||heart patients
+48|19||A person who draws maps is called a ___.||cartographer (মানচিত্রকার)
+48|20||The word 'Anthropology' (নৃতত্ত্ব) is related to:||The study of mankind
+48|21||Government by a small group of all powerful persons is termed as:||oligarchy (অভিজাততন্ত্র)
+48|22||A person who leaves his own country to live in another is:||Emigrant (প্রবাসী)
+48|23||A person who has come to live permanently in a country:||Immigrant (অভিবাসী)
+48|24||Who is a netizen?||One who uses the internet (ইন্টারনেট নাগরিক)
+48|25||The original inhabitants of a country are called:||aborigines
+48|26||A book of words and their synonyms is called a ___.||thesaurus (সমার্থকোষ)
+48|27||A person who writes or edits a ___ is called a lexicographer.||dictionary (অভিধানবিদ)
+48|28||A person who is 100 years old or older than that is a:||Centenarian (শতবর্ষী)
+48|29||The study of ancient societies:||Archaeology (প্রত্নতত্ত্ব)
+48|30||A misogynist (নারীবিদ্বেষী) is one who:||A man who hates women
+48|31||A state where all religions are respected is in nature:||Secular (ধর্মনিরপেক্ষ)
+48|32||Study of life in outer space is known as:||Astrobiology/Exobiology (জ্যোর্তিজীববিজ্ঞান)
+48|33||Cosmology deals with:||Creation of the universe (সৃষ্টিতত্ত্ব)
+48|34||Oncologist (ক্যান্সার বিশেষজ্ঞ) means a doctor who treats:||Cancer
+48|35||Ornithology (পক্ষীবিদ্যা) is the study of:||Birds
+48|36||The science of heredity is:||Genetics (প্রজননশাস্ত্র)
+48|37||Give one word for science of the structure of animal bodies.||Anatomy (শরীরবিদ্যা)
+48|38||'Paediatric/Pediatric' is related to the treatment of:||Children (শিশুরোগ)
+48|39||The science of judging a person's character, capabilities etc. from an examination of the shape of his skull:||Phrenology (করোটির বহির্বিভাগের গঠনাদির বিচার)
+48|40||'Meteorology' (আবহাওয়াবিদ্যা) is the science of:||Weather
+48|41||Science dealing with the behaviour of bodies in motion is called:||Kinetics (গতিবিদ্যা)
+48|42||The study of origin of words is called:||Etymology (ব্যুৎপত্তি)
+48|43||Phonetics is concerned with:||Pronunciation (ধ্বনিতত্ত্ব)
+48|44||The appropriate meaning of the word 'polygamy' is:||Custom of having more than one wife or husband at the same time (বহুবিবাহ)
+48|45||A doctor who studies and treats the medical conditions of women is:||A gynaecologist (স্ত্রীরোগ বিশেষজ্ঞ)
+48|46||A doctor who studies and treats disease of the nerve is:||neurologist (স্নায়ুবিশারদ)
+48|47||Animals that can live on land and water are:||amphibians (উভচর)
+48|48||Systematic killing of a racial or cultural group:||Genocide (গণহত্যা)
+48|49||A place that provides refuge:||Asylum (আশ্রয় কেন্দ্র)
+48|50||'Corpus' means:||A collection of written texts (লেখা সংকলন)
+48|51||A place where everything is perfect:||Utopia (কল্পরাজ্য)
+48|52||Select the right word for 'A speech made without previous preparation':||Extempore/Impromptu speech (পূর্বপ্রস্তুতি ছাড়া বক্তৃতা)
+48|53||'Panacea' means:||cure-all (সর্বব্যাধির ঔষধ)
+48|54||N.B. stands for:||Nota Bene (বিশেষ দ্রষ্টব্য)
+48|55||Cul-de-sac means:||Dead end (কানাগলি)
+48|56||Hydrophobia is the fear of:||water (জলাতঙ্ক)
+48|57||i.e. in Latin means ___ in English.||that is (অর্থাৎ)
+48|58||Lingua Franca means:||common language (একটি সাধারণ বা মিশ্র ভাষা)
+48|59||The Latin expression 'i.e.' stands for:||id est (অর্থাৎ/যথা)
+48|60||What is the meaning of the word 'vice versa'?||The terms being exchanged (বিপরীত)
+48|61||Sine die means:||adjourned indefinitely (অনির্দিষ্টকালের জন্য)
+48|62||The abbreviation 'e.g.' means:||for example (উদাহরণস্বরূপ)
+48|63||Giving undue favour to one's kith and kin is called:||nepotism
+48|64||"Diaspora" refers to:||the movement of people from their original homeland
+48|65||The movement of "Environmental Justice" aims to bridge the gap between:||social inequality and exposure to environmental hazards

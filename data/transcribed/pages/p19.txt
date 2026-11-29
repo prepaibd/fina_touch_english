@@ -1,0 +1,12 @@
+22|5||Which one is the present perfect tense?|I have had the news.~I shall have the news.|I have had the news.
+22|6||Which one is the present continuous tense?|Walking is a good exercise.~They are gossiping.|They are gossiping.
+22|10||The patient had died before the doctor came. Identify the tense.||past perfect
+22|11||An accident ___ last week.|Happened~was happened|happened|last week আছে, তাই Past Indefinite। Passive ছাড়া happen এ কর্ম থাকে না।
+22|17||By next month, Shraboni ___ in the bank for five years.|has worked~will have worked|will have worked|by + ভবিষ্যৎ সময় = will have + V3।
+22|18||By this time next month, the government ___ resigned.|would have~will have|will have
+22|19||The parcel ___ tomorrow.|will be delivered~will deliver|will be delivered
+22|20||The teacher asked Zafar, "___ your exercises yesterday during the time allotted to you?"||Did you practice
+22|21||It's time we ___ measures to prevent further damage.||took|It's time + Past Indefinite।
+23|1||Safrin has lost her cellphone again. This is the second time this ___.|happened~has happened|has happened
+23|2||Alam ___ in Dhaka for ten years. Now he lives in Rangpur.|has lived~lived|lived|এখন আর ঢাকায় থাকে না, তাই Past।
+23|3||He said that he ___ the previous day.|has come~had come|had come|Principal clause Past হলে Subordinate clause ও Past।

@@ -1,0 +1,8 @@
+29|1||Fill in the blank with the appropriate option: The doctor suggested that the patient ___ weight.||lose|suggest/recommend/important এর পরে that-clause এ verb এর মূল রূপ (V1) বসে।
+29|2||It is urgent that she ___.||leave now
+29|3||It was recommended that she ___ for a short leave of absence.||apply
+29|4||It is important that the admission office ___ your registration.|confirm~confirms|confirm
+29|5||After the assassination attempt, President Reagan's doctor suggested that he ___ a short rest at Camp David.||take
+29|6||It was necessary that she ___ the meeting.||join
+29|7||It is essential that the patient ___ medicine regularly.||take
+29|8||The government requires ___ before the end of the financial year.|that these forms be submitted~that these forms should be submitted|that these forms be submitted

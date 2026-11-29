@@ -1,0 +1,200 @@
+43|1|19|Artisan মানে কারিগর, আর Craftsperson-ও কারিগর, তাই এটি synonym।
+43|2|9|Anarchy মানে অরাজকতা; Lawlessness (আইনহীনতা) এর synonym। Discipline (শৃঙ্খলা) উল্টো অর্থ।
+43|3|3|Ability মানে দক্ষতা; Talent এর synonym। Avail (কাজে লাগা) মেলে না, তাই not-synonym প্রশ্নে উত্তর Avail।
+43|4|19|Accuracy মানে যথাযথতা; Precision (সূক্ষ্ম নির্ভুলতা) এর synonym। Reality (বাস্তবতা) অন্য অর্থ।
+43|5|16|Aware মানে সচেতন; Ignorant (অজ্ঞ) তার antonym। Retain (ধরে রাখা) সম্পর্কহীন।
+43|6|6|Altitude মানে উচ্চতা; Height-ও উচ্চতা, তাই synonym। Width (প্রস্থ) ভিন্ন।
+43|7|10|Appal মানে আতঙ্কিত করা; Dismay (আতঙ্ক/হতাশ করা) এর কাছাকাছি। Solicit (অনুরোধ করা) মেলে না।
+43|8|17|Append মানে জুড়ে দেওয়া; Joined (যুক্ত) synonym। Shortened (ছোট করা) ভুল।
+43|9|4|Alluring মানে লোভনীয়; Tempting (প্রলুব্ধকর) synonym। Unexpected (অপ্রত্যাশিত) নয়।
+43|10|4|Amicable মানে শান্তিপূর্ণ/বন্ধুত্বপূর্ণ; Friendly synonym। Hostile (শত্রুভাবাপন্ন) উল্টো।
+43|11|17|Annihilate মানে ধ্বংস করা; Destroy synonym। Inhale (শ্বাস নেওয়া) শুধু শব্দসাদৃশ্য।
+43|12|13|Adversity মানে প্রতিকূলতা; Difficulty (কঠিন অবস্থা) synonym। Uncertainty (অনিশ্চয়তা) নয়।
+43|13|17|Amalgamate মানে একত্র করা; Segregate (আলাদা করা) antonym। Generate (সৃষ্টি করা) সম্পর্কহীন।
+43|14|13|Assuage মানে উপশম করা; Inflame (উত্তেজিত করা) antonym। Conciliate (শান্ত করা) তো synonym, তাই ফাঁদ।
+43|15|5|Bizarre মানে অদ্ভুত; Normal (স্বাভাবিক) antonym। Messy (এলোমেলো) নয়।
+43|16|11|Bargain মানে দরকষাকষি; Negotiate (আলোচনা করে মীমাংসা) synonym। Counter (পাল্টা বলা) পুরো মেলে না।
+43|17|7|Boisterous মানে হৈচৈপূর্ণ; Quiet (শান্ত) antonym। Cheerful (প্রফুল্ল) antonym নয়।
+43|18|11|Bounty মানে উদারতা/দান; Generosity (বদান্যতা) synonym। Familiar (পরিচিত) নয়।
+43|19|14|Belated মানে বিলম্বিত; Tardy (দেরি) synonym। Offhand (অপ্রস্তুত) নয়।
+43|20|12|Brittle মানে ভঙ্গুর; Fragile (ভঙ্গুর) synonym। Enduring (টেকসই) উল্টো।
+43|21|4|Benevolent মানে উদার/হিতৈষী; Generous (দানশীল) synonym। Timid (ভীরু) নয়।
+43|22|6|Barren মানে অনুর্বর; Fertile (উর্বর) antonym। Sterile (বন্ধ্যা) synonym, তাই ফাঁদ।
+43|23|9|Belligerent মানে যুদ্ধংদেহী; Hostile (শত্রুভাবাপন্ন) synonym। Friendly উল্টো।
+43|24|18|Biased মানে পক্ষপাতদুষ্ট; Neutral (নিরপেক্ষ) antonym। Nepotism (স্বজনপ্রীতি) বরং কাছের অর্থ।
+43|25|4|Cheerful মানে প্রফুল্ল; Buoyant (উচ্ছল) synonym। Dull (নিস্তেজ) উল্টো।
+43|26|14|Crepuscular মানে গোধূলিকালীন; Twilit (গোধূলির আলোয় আলোকিত) synonym। Nocturnal (নিশাচর) রাতের।
+43|27|6|Concise মানে সংক্ষিপ্ত; Verbose (বাক্যবহুল) antonym। Precise (সুনির্দিষ্ট) কাছের, antonym নয়।
+43|28|16|Cunning মানে ধূর্ত; Guileless (সরল) antonym। Manipulative (কৌশলী) synonym, তাই ভুল।
+43|29|4|Courteous মানে বিনয়ী; Polite (ভদ্র) synonym। Courting (প্রেম নিবেদন) শুধু বানানে মিল।
+43|30|8|Concern মানে উদ্বেগ; Worry (দুশ্চিন্তা) synonym। Indifference (উদাসীনতা) antonym।
+43|31|17|Combination মানে সংমিশ্রণ; Separation (বিচ্ছেদ) antonym। Aggregate (সমষ্টি) synonym।
+43|32|9|Concord মানে মিলন/ঐক্য; Conflict (দ্বন্দ্ব) antonym। Harmony (সম্প্রীতি) synonym।
+43|33|5|Cynical মানে সন্দেহবাদী; Gullible (সহজে বিশ্বাসী) antonym। Brutal (নিষ্ঠুর) বইয়ের বাংলা অনুযায়ী synonym, তাই ভুল।
+43|34|4|Competent মানে দক্ষ; Capable (সক্ষম) synonym। Prudent (বিচক্ষণ) ভিন্ন অর্থ।
+43|35|9|Controversy মানে বিতর্ক; Unanimity (সর্বসম্মতি) antonym। Dispute (বিবাদ) synonym।
+43|36|15|Conspicuous মানে চোখে পড়ার মতো; Noticeable (লক্ষণীয়) synonym। Complex (জটিল) নয়।
+43|37|9|Congenial মানে বন্ধুসুলভ/অনুকূল; Hostile (শত্রুভাবাপন্ন) antonym। Friendly synonym, তাই ফাঁদ।
+43|38|15|Clandestine মানে গোপন; Revealed (প্রকাশিত) antonym। Secret synonym।
+43|39|16|Comprehension মানে অনুধাবন; Understanding (বোঝাপড়া) synonym। Misperceptions (ভুল ধারণা) উল্টো।
+43|40|15|Camouflage মানে ছদ্মবেশ; Disguise synonym। Dangerous (বিপজ্জনক) নয়।
+43|41|16|Conjecture মানে অনুমান; Guess (আন্দাজ) synonym। Continuity (ধারাবাহিকতা) নয়।
+43|42|6|Colossal মানে বিশাল; Tiny (অতি ক্ষুদ্র) antonym। Gigantic (বিশাল) synonym।
+43|43|12|Consolidate মানে দৃঢ় করা; Strengthen (শক্তিশালী করা) synonym। Liberal (উদার) নয়।
+43|44|17|Deceive মানে প্রতারণা করা; বইয়ের মতে Advise (উপদেশ দেওয়া) antonym। Mislead (বিভ্রান্ত করা) synonym।
+43|45|5|Delinquent মানে অপরাধী; Offending (অপরাধমূলক) synonym। Mild (নম্র) নয়।
+43|46|5|Degrading মানে অবমাননাকর; Lowering (নিচে নামানো) synonym। Amplifying (বাড়ানো) উল্টো।
+43|47|17|Deformation মানে বিকৃতি; Wholeness (পূর্ণতা) antonym। Distortion (বিকৃতি) synonym।
+43|48|6|Dearth মানে অভাব; Abundance (প্রাচুর্য) antonym। Poverty (দারিদ্র্য) কাছের অর্থ।
+43|49|5|Detrimental মানে ক্ষতিকর; Beneficial (উপকারী) antonym। Mischievous (দুষ্টু) নয়।
+43|50|13|Deviate মানে বিচ্যুত হওয়া; Digress (প্রসঙ্গ থেকে সরে যাওয়া) synonym। Continue (চালিয়ে যাওয়া) উল্টো।
+43|51|9|Discrepancy মানে অসঙ্গতি; Disagreement (অমিল) synonym। Discreet (বিচক্ষণ) শুধু বানানে মিল।
+43|52|7|Dormant মানে সুপ্ত/নিষ্ক্রিয়; Active (সক্রিয়) antonym। Sluggish (মন্থর) কাছের অর্থ, antonym নয়।
+43|53|7|Diligent মানে পরিশ্রমী; Indolent (অলস) antonym। Garrulous (বাচাল) সম্পর্কহীন।
+43|54|14|Demise মানে মৃত্যু; Death synonym। Dismissal (বরখাস্ত) শুধু বানানে মিল।
+43|55|16|Deliberately মানে ইচ্ছাকৃতভাবে; Intentionally synonym। Careless (অসতর্ক) উল্টো।
+43|56|5|Deleterious মানে ক্ষতিকর; Harmless (নিরীহ) antonym। Toxic (বিষাক্ত) synonym।
+43|57|11|Destitute মানে নিঃস্ব; Wealthy (ধনী) antonym। Impoverished (দরিদ্র) synonym।
+43|58|8|Dejection মানে হতাশা/বিষণ্ণতা; Sadness (দুঃখ) synonym। Calmness (শান্তভাব) নয়।
+43|59|13|Deteriorate মানে অবনতি ঘটা; বইয়ের মতে Aggravate (আরও খারাপ করা) synonym। Ameliorate (উন্নত করা) উল্টো।
+43|60|16|Discreet মানে বিচক্ষণ; Indiscreet (অবিবেচক) antonym।
+43|61|7|Exuberant মানে উচ্ছ্বসিত; Apathetic (উদাসীন) antonym। Vigorous (তেজস্বী) synonym।
+43|62|13|Facilitate মানে সহজ করা; Hamper (বাধা দেওয়া) antonym। Hide (লুকানো) নয়।
+43|63|15|Equivocal মানে দ্ব্যর্থক/অস্পষ্ট; Clear (স্পষ্ট) antonym। Quaint (অদ্ভুত পুরোনো ধাঁচের) নয়।
+43|64|11|Frugal মানে মিতব্যয়ী; Spendthrift (অমিতব্যয়ী) antonym। Economical synonym।
+43|65|7|Extempore মানে পূর্বপ্রস্তুতিহীন; Impromptu (আকস্মিক) synonym। Improvise ক্রিয়া, তাই ফাঁদ।
+43|66|17|Efface মানে মুছে ফেলা; Wipe out synonym। Facial (মুখমণ্ডলের) শুধু বানানে মিল।
+43|67|15|Euphemism মানে অপ্রিয় কথার নরম প্রকাশ; Inoffensive expression (অনাপত্তিকর প্রকাশ) এটাই। Vague idea (অস্পষ্ট ধারণা) নয়।
+43|68|10|Fright মানে ভয়; Apprehension (আশঙ্কা) synonym। Equanimity (প্রশান্তি) উল্টো।
+43|69|17|Fabricate মানে তৈরি করা; Manufacture (উৎপাদন করা) synonym। Demolish (ভাঙা) উল্টো।
+43|70|17|Embellish মানে অলংকৃত করা; Adorn (সাজানো) synonym। Impoverish (দরিদ্র করা) নয়।
+43|71|19|Functional মানে কার্যকরী; Practical (ব্যবহারোপযোগী) synonym। Peculiar (অদ্ভুত) নয়।
+43|72|8|Ecstasy মানে পরমানন্দ; Bliss (পরম সুখ) synonym। Delight-ও কাছের, তাই বইয়ে Bliss নেওয়া হয়েছে।
+43|73|4|Fidelity মানে বিশ্বস্ততা; Loyalty (আনুগত্য) synonym। Repeat (পুনরাবৃত্তি) নয়।
+43|74|12|Feasible মানে সম্ভবপর; Practical (বাস্তবসম্মত) synonym। Impossible (অসম্ভব) antonym।
+43|75|12|Futile মানে নিষ্ফল; Useful (কার্যকর) antonym। Useless synonym।
+43|76|11|Hoard মানে মজুত করা; To make a stock (মজুত গড়া) এটাই। To consume (খরচ করা) উল্টো।
+43|77|14|Harbinger মানে অগ্রদূত; বইয়ের মতে Follower (অনুসারী) antonym। Educator (শিক্ষক) নয়।
+43|78|8|Grievance মানে কষ্ট/অভিযোগ; বইয়ের মতে Happiness (সুখ) antonym। Peace (শান্তি) তত নিকট নয়।
+43|79|4|Hospitality মানে আতিথেয়তা; Welcome (স্বাগত জানানো) synonym। Hospital (হাসপাতাল) শুধু বানানে মিল।
+43|80|7|Hibernation মানে শীতঘুম; Liveliness (প্রাণবন্ততা) antonym। Sluggishness (মন্থরতা) কাছের অর্থ।
+43|81|14|Genesis মানে উৎপত্তি; Beginning (শুরু) synonym। Introduction (ভূমিকা) পুরো মেলে না।
+43|82|6|Homogeneous মানে সমজাতীয়; Of the same kind (একই ধরনের) এটাই। Same race (একই জাতি) নয়।
+43|83|16|Hypothetical মানে অনুমানমূলক; Speculative (জল্পনামূলক) synonym। Proposed (প্রস্তাবিত) নয়।
+43|84|8|Humorous মানে হাস্যরসাত্মক; Serious (গম্ভীর) antonym। Amusing (মজাদার) synonym।
+43|85|16|Garrulous মানে বাচাল; Talkative (বেশি কথা বলা) এটাই। Sociable (মিশুক) নয়।
+43|86|18|Grumble মানে গজগজ করা/অভিযোগ করা; Complains (অভিযোগ করে) synonym। Scolds (বকা দেওয়া) নয়।
+43|87|16|Hallucinate মানে বিভ্রম দেখা; বইয়ে Daydream (দিবাস্বপ্ন দেখা) উত্তর। Sleepwalk (ঘুমের ঘোরে হাঁটা) নয়।
+43|88|5|Grotesque মানে বিকট/অদ্ভুত; বইয়ের মতে Congruous (সঙ্গতিপূর্ণ) antonym। Filthy (নোংরা) নয়।
+43|89|11|Honorary মানে সম্মানসূচক (বিনা বেতনের); Salaried (বেতনভোগী) antonym। Honourable (সম্মানিত) synonym-ঘেঁষা।
+43|90|13|Impediment মানে বাধা; Helpful (সহায়ক) antonym। Hindrance (প্রতিবন্ধক) synonym।
+43|91|18|Laud মানে প্রশংসা করা; বইয়ের মতে Abhor (ঘৃণা করা) antonym। Adore (শ্রদ্ধা করা) synonym।
+43|92|4|Ideal মানে আদর্শ; Perfect (নিখুঁত) synonym। Good এত নির্দিষ্ট নয়।
+43|93|16|Imprudent মানে অবিবেচক; Wise (বিজ্ঞ) antonym। Reckless (বেপরোয়া) synonym।
+43|94|10|Intrepid মানে নির্ভীক; Timid (ভীরু) antonym। Chivalrous (বীরোচিত) synonym-ঘেঁষা।
+43|95|5|Libel মানে মানহানি; Misrepresentation (বিকৃত উপস্থাপন) synonym। Annihilate (ধ্বংস করা) নয়।
+43|96|7|Initiative মানে উদ্যোগ; Enterprise (উদ্যম) synonym। Apathy (উদাসীনতা) উল্টো।
+43|97|18|Infringe মানে লঙ্ঘন করা; Transgress (সীমা লঙ্ঘন করা) synonym। Intrude (অনধিকার প্রবেশ) পুরো মেলে না।
+43|98|9|Inimical মানে শত্রুভাবাপন্ন; Friendly (বন্ধুসুলভ) antonym। Indifferent (উদাসীন) নয়।
+43|99|8|Indifferent মানে উদাসীন; Interested (আগ্রহী) antonym। Detached (নির্লিপ্ত) synonym।
+43|100|14|Inclement মানে প্রতিকূল/রুক্ষ (আবহাওয়া); Rough (রুক্ষ) synonym। Genial (সুখদায়ক) উল্টো।
+43|101|16|Introspective মানে আত্মমগ্ন; Thoughtful (চিন্তাশীল) synonym। Reserved (সংযত) নয়।
+43|102|12|Irrevocable মানে অপরিবর্তনীয়; Unalterable (অপরিবর্তনযোগ্য) synonym। Sluggish (মন্থর) নয়।
+43|103|5|Illicit মানে অবৈধ; Illegal synonym। Expert (বিশেষজ্ঞ) নয়।
+43|104|16|Juvenile মানে কিশোরসুলভ; বইয়ে Inexperienced (অনভিজ্ঞ) উত্তর। Sophisticated (পরিশীলিত) উল্টো।
+43|105|10|Jeopardy মানে বিপদ; Peril (বিপদ) synonym। Existing (বিদ্যমান) নয়।
+43|106|18|Impertinent মানে ধৃষ্ট; Respectful (সম্মানজনক) antonym। Talkative (বাচাল) নয়।
+43|107|7|Insipid মানে নিস্তেজ/বিস্বাদ; Exciting (উত্তেজনাপূর্ণ) antonym। Dull synonym।
+43|108|9|Incite মানে উসকানি দেওয়া; Instigate synonym। Deceive (ঠকানো) নয়।
+43|109|12|Indispensable মানে অপরিহার্য; Essential (অত্যাবশ্যক) synonym। Worthy (যোগ্য) নয়।
+43|110|9|Intimidate মানে ভয় দেখানো; Frighten (ভীত করা) synonym। Depress (হতাশ করা) নয়।
+43|111|15|Luminous মানে উজ্জ্বল; Shining (দীপ্তিমান) synonym। Dark (অন্ধকার) উল্টো।
+43|112|15|Limpid মানে স্বচ্ছ; Muddy (ঘোলা) antonym। Transparent (স্বচ্ছ) synonym।
+43|113|11|Mobilize মানে সংগ্রহ/সংঘবদ্ধ করা; Collected (সংগৃহীত) synonym। Spent (খরচ) উল্টো।
+43|114|16|Percipience মানে অন্তর্দৃষ্টি; Dullness (নির্বুদ্ধিতা) antonym। Shrewdness (তীক্ষ্ণবুদ্ধি) synonym।
+43|115|6|Prodigious মানে বিশাল; Trivial (তুচ্ছ) antonym। Enormous synonym।
+43|116|12|Perpetual মানে চিরস্থায়ী; Momentary (ক্ষণিক) antonym। Everlasting synonym।
+43|117|4|Polite মানে ভদ্র; Courteous (বিনয়ী) synonym। Kindness বিশেষ্য, তাই ফাঁদ।
+43|118|15|Pertinent মানে প্রাসঙ্গিক; Relevant synonym। Inappropriate (অনুপযুক্ত) উল্টো।
+43|119|19|Native মানে স্থানীয়; Alien (বিদেশি) antonym। Congenial (সহানুভূতিশীল) নয়।
+43|120|15|Panoramic মানে বিস্তৃত দৃশ্যময়; Scenic (দৃশ্যময়) synonym। Restricted (সীমিত) উল্টো।
+43|121|4|Magnanimous মানে উদার; Generous (দানশীল) synonym। Revengeful (প্রতিশোধপরায়ণ) উল্টো।
+43|122|18|Permissive মানে অনুমতিসূচক/উদার; Liberal (উদারপন্থী) synonym। Submissive (বশ্য) নয়।
+43|123|9|Menacing মানে ভীতিপ্রদ; Alarming (আশঙ্কাজনক) synonym। Promising (আশাব্যঞ্জক) উল্টো।
+43|124|12|Omnipotent মানে সর্বশক্তিমান; বইয়ে Supreme (সর্বোচ্চ) synonym। Impotent (শক্তিহীন) antonym।
+43|125|14|Precedence মানে অগ্রাধিকার; Priority synonym। To interest (আগ্রহ জাগানো) নয়।
+43|126|5|Pernicious মানে ক্ষতিকর; Beneficial (উপকারী) antonym। Onerous (কষ্টকর) নয়।
+43|127|18|Nepotism মানে স্বজনপ্রীতি; Favouritism (পক্ষপাতিত্ব) synonym। Disposition (স্বভাব) নয়।
+43|128|16|Meditative মানে চিন্তাশীল; Thoughtful synonym। Desperate (মরিয়া) নয়।
+43|129|4|Placid মানে শান্ত; Serene (প্রশান্ত) synonym। Circumspect (সতর্ক) ভিন্ন।
+43|130|6|Plethora মানে আধিক্য; Overabundance (অতিপ্রাচুর্য) synonym। Pacify (শান্ত করা) শুধু শব্দসাদৃশ্য।
+43|131|16|Meticulous মানে সূক্ষ্মদর্শী/অতিযত্নশীল; Careless (অযত্নশীল) antonym। Harsh (কর্কশ) নয়।
+43|132|14|Nocturnal মানে নিশাচর/রাতের; Night (রাত) সংশ্লিষ্ট। Harmless (নিরীহ) নয়।
+43|133|13|Mitigate মানে প্রশমিত করা; Alleviate (উপশম করা) synonym। Aggravate (আরও খারাপ করা) উল্টো।
+43|134|8|Nostalgia মানে অতীত বা গৃহের জন্য আকুলতা; Homesickness (গৃহকাতরতা) synonym। Regret (অনুশোচনা) নয়।
+43|135|6|Myriad মানে অসংখ্য; Limited (সীমিত) antonym। Endless (অন্তহীন) synonym-ঘেঁষা।
+43|136|8|Narcissism মানে আত্মমুগ্ধতা; বইয়ে Selfishness (স্বার্থপরতা) synonym। Self-effacing (বিনয়ী) উল্টো।
+43|137|15|Obscure মানে অস্পষ্ট; Lucid (স্পষ্ট) antonym। Gloomy (বিষণ্ণ) নয়।
+43|138|14|Obsolete মানে অপ্রচলিত; Modern (আধুনিক) antonym। Out of date synonym।
+43|139|15|Opaque মানে অস্বচ্ছ; Transparent (স্বচ্ছ) antonym। Feverish (জ্বরগ্রস্ত) নয়।
+43|140|14|Outset মানে শুরু; Beginning synonym। Outside (বাইরে) শুধু বানানে মিল।
+43|141|11|Parsimony মানে মিতব্যয়িতা/কৃপণতা; Miserliness (কৃপণতা) synonym। Lavish (অপব্যয়ী) উল্টো।
+43|142|18|Persuade মানে রাজি করানো; Dissuade (নিরুৎসাহিত করা) antonym। Influence (প্রভাবিত করা) synonym-ঘেঁষা।
+43|143|18|Refractory মানে অবাধ্য; Obedient (বাধ্য) antonym। Stubborn (একগুঁয়ে) synonym।
+43|144|9|Revenge মানে প্রতিশোধ; বইয়ে Grace (ক্ষমাশীলতা) antonym। Wrath (ক্রোধ) বরং কাছের।
+43|145|5|Ruthless মানে নির্দয়; Merciful (দয়ালু) antonym। Careless (অসতর্ক) নয়।
+43|146|17|Repeal মানে বাতিল করা; এর antonym Enact (আইন পাস করা)। Abolish (রদ করা) synonym।
+43|147|18|Recalcitrant মানে অবাধ্য; Compliant (অনুগত) antonym। Indifferent (উদাসীন) নয়।
+43|148|12|Rigorous মানে কঠোর; Flexible (নমনীয়) antonym। Ravenous (ক্ষুধার্ত) শুধু বানানে মিল।
+43|149|9|Repulsion মানে বিকর্ষণ; Attraction (আকর্ষণ) antonym। Aversion (বিতৃষ্ণা) synonym।
+43|150|18|Remonstrate মানে প্রতিবাদ করা; বইয়ে Censure (নিন্দা করা) উত্তর। Consent (সম্মতি) উল্টো।
+43|151|6|Scanty মানে অল্প; Ample (প্রচুর) antonym। Limited (সীমিত) synonym-ঘেঁষা।
+43|152|13|Redemption মানে মুক্তি; Salvation (পরিত্রাণ) synonym। Award (পুরস্কার) নয়।
+43|153|13|Repress মানে দমন করা; Control (নিয়ন্ত্রণ করা) synonym। Republish (পুনঃপ্রকাশ) শুধু বানানে মিল।
+43|154|6|Trivial মানে তুচ্ছ; Insignificant (গুরুত্বহীন) synonym। Uncertain (অনিশ্চিত) নয়।
+43|155|12|Unwavering মানে অটল; Steady (স্থির) synonym। Ensure (নিশ্চিত করা) নয়।
+43|156|9|Solidarity মানে সংহতি; Hostility (শত্রুতা) antonym। Empathy (সহমর্মিতা) synonym-ঘেঁষা।
+43|157|12|Strict মানে কঠোর; Lenient (নমনীয়/উদার) antonym। Strong (শক্তিশালী) নয়।
+43|158|9|Synergy মানে সম্মিলিত কাজের ফল; বইয়ে Alliance (জোট) synonym। Autonomy (স্বায়ত্তশাসন) নয়।
+43|159|14|Termination মানে সমাপ্তি; To end (শেষ করা) এটাই। To start (শুরু) উল্টো।
+43|160|18|Sanction মানে অনুমোদন; Authorization (অনুমতি) এটাই। Prohibit (নিষিদ্ধ করা) উল্টো।
+43|161|14|Sequel মানে ধারাবাহিকতা/পরবর্তী অংশ; Continuance (চলমানতা) synonym। Prelude (প্রস্তাবনা) উল্টো।
+43|162|15|Unequivocal মানে দ্ব্যর্থহীন; Clear (স্পষ্ট) synonym। Unequal (অসমান) শুধু বানানে মিল।
+43|163|15|Spectacular মানে দর্শনীয়/চমৎকার; Breathtaking (শ্বাসরুদ্ধকর সুন্দর) synonym। Spatial (স্থানিক) শুধু বানানে মিল।
+43|164|7|Slothful মানে অলস; Energetic (কর্মঠ) antonym। Sluggish (মন্থর) synonym।
+43|165|6|Terse মানে সংক্ষিপ্ত; Detailed (বিস্তারিত) antonym। Expressive (ভাবপ্রকাশক) নয়।
+43|166|6|Tenuous মানে ক্ষীণ; Thin (পাতলা/সরু) synonym। Vital (অপরিহার্য) নয়।
+43|167|14|Transitory মানে ক্ষণস্থায়ী; Permanent (স্থায়ী) antonym। Short-lived synonym।
+43|168|13|Succumb মানে নতি স্বীকার করা; Submit (আত্মসমর্পণ করা) synonym। Conquer (জয় করা) উল্টো।
+43|169|7|Sporadic মানে বিক্ষিপ্ত; Scattered (ছড়ানো) synonym। Uniform (একরকম) উল্টো।
+43|170|7|Sluggish মানে মন্থর; Animated (প্রাণবন্ত) antonym। Slow synonym।
+43|171|17|Scuttle মানে পরিত্যাগ করা বা ডুবিয়ে দেওয়া; Abandon (ত্যাগ করা) synonym। Gossip (গুজব) নয়।
+43|172|13|Stanch মানে থামানো/বন্ধ করা; Put an end to (শেষ করা) এটাই। To reinforce (জোরদার করা) নয়।
+43|173|3|Speculate মানে অনুমান করা; Wonder (ভাবা) synonym। Abstain (বিরত থাকা) মেলে না, তাই not-synonym প্রশ্নে উত্তর।
+43|174|5|Spurious মানে জাল; Genuine (খাঁটি) antonym। Fantastic (চমৎকার) নয়।
+43|175|9|Turbulence মানে অশান্তি/উত্তাল অবস্থা; Tranquility (প্রশান্তি) antonym। Rupture (বিচ্ছেদ) নয়।
+43|176|12|Tenacious মানে দৃঢ়/নাছোড়; Firm (দৃঢ়) synonym। Slippery (পিচ্ছিল) উল্টো।
+43|177|15|Tacit মানে অব্যক্ত/মৌন সম্মত; Implicit (অন্তর্নিহিত) synonym। Open (খোলা) উল্টো।
+43|178|14|Tentative মানে অস্থায়ী/অনিশ্চিত; Indefinite (অনির্দিষ্ট) synonym। Definite (নির্দিষ্ট) উল্টো।
+43|179|16|Subterfuge মানে চতুর কৌশল/ছল; Trickery (চালাকি) synonym। Cunning (ধূর্ত) বিশেষণ-ঘেঁষা, তাই বইয়ে Trickery।
+43|180|11|Squander মানে অপচয় করা; Waste synonym। Solve (সমাধান) নয়।
+43|181|8|Sanguine মানে আশাবাদী; Optimistic synonym। Pessimistic (নিরাশাবাদী) উল্টো।
+43|182|9|Truce মানে যুদ্ধবিরতি; Ceasefire synonym। Trifle (তুচ্ছ জিনিস) শুধু বানানে মিল।
+43|183|6|Salient মানে প্রধান/উল্লেখযোগ্য; Main synonym। Minor (গৌণ) উল্টো।
+43|184|12|Tangible মানে বাস্তব/স্পর্শযোগ্য; Abstract (বিমূর্ত) antonym। Concrete (মূর্ত) synonym।
+43|185|16|Sage মানে মহাজ্ঞানী; Ignorant (অজ্ঞ) antonym। Vulgar (অমার্জিত) সরাসরি উল্টো নয়।
+43|186|17|Shun মানে এড়িয়ে চলা; Avoid synonym। Valid (বৈধ) শুধু বানানে মিল।
+43|187|16|Scrupulous মানে সূক্ষ্ম নীতিনিষ্ঠ/সতর্ক; Careful (যত্নশীল) synonym। Wicked (দুষ্ট) উল্টো।
+43|188|15|Superficial মানে ভাসা-ভাসা; Profound (গভীর) antonym। Sufficient (পর্যাপ্ত) শুধু শব্দসাদৃশ্য।
+43|189|14|Transient মানে ক্ষণস্থায়ী; Short-lived synonym। Poignant (মর্মস্পর্শী) নয়।
+43|190|18|Venerate মানে শ্রদ্ধা করা; Respect synonym। Defame (মানহানি করা) উল্টো।
+43|191|10|Vulnerable মানে ঝুঁকিপ্রবণ/দুর্বল; Protected (সুরক্ষিত) antonym। Destructive (ধ্বংসাত্মক) নয়।
+43|192|12|Viable মানে কার্যকর/টেকসই; Impracticable (অসাধ্য) antonym। Possible (সম্ভব) synonym।
+43|193|7|Vigorous মানে তেজস্বী; Strong and energetic (শক্তিশালী ও কর্মঠ) এটাই। Important and necessary (গুরুত্বপূর্ণ) নয়।
+43|194|12|Waver মানে দ্বিধা করা বা টলমল করা; Determine (সংকল্প করা) antonym। Develop (বিকশিত হওয়া) নয়।
+43|195|17|Withdraw মানে প্রত্যাহার করা; বইয়ে Impose (চাপিয়ে দেওয়া) antonym। Interfere (হস্তক্ষেপ) নয়।
+43|196|16|Versatile মানে বহুমুখী; Multitalented (বহুগুণসম্পন্ন) এটাই। Inept (অযোগ্য) উল্টো।
+43|197|7|Zealous মানে উৎসাহী; Ardent (অনুরাগী) synonym। Apathetic (উদাসীন) উল্টো।
+43|198|15|Vague মানে অস্পষ্ট; Clear (স্পষ্ট) antonym। Confusing (বিভ্রান্তিকর) synonym-ঘেঁষা।
+43|199|10|Vigilant মানে সতর্ক; Watchful (সজাগ) synonym। Wicked (দুষ্ট) নয়।
+43|200|6|Zenith মানে চূড়া; Lowest point (সর্বনিম্ন বিন্দু) antonym। Top (শীর্ষ) synonym।

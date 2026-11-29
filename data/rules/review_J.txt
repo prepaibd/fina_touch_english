@@ -1,0 +1,23 @@
+# Batch J (topics 45-48): debatable or garbled book items. Explained as the book answers.
+45|2|Question stem vague/odd: 'phrase that expresses humility' with answer 'Yours respectfully'.
+45|10|'give away' = Donate is one sense; book key accepted but give away also means distribute or reveal.
+45|60|'Pivotal question' is not an idiom; fine as meaning item.
+45|71|'at one's fingertips' = readily available/at hand; book says 'Complete knowledge' (debatable).
+45|75|'Bird's eye view' normally means a view from above/overview; book says 'A rough idea'.
+45|76|'Bag and baggage' = with all belongings; book wording 'Leaving nothing behind' is loose.
+45|41|Blank 'work by ___ and starts': answer 'fits' (by fits and starts); stem garbled.
+47|15|Book's English for 'লেবু কচলালে তেতো হয়' is nonstandard; usual: Do not carry a joke too far.
+47|21|'Empty vessels sound much' matched with 'Barking dogs seldom bite' is loose equivalence.
+47|26|'দশের লাঠি একের বোঝা' = Many hands make light work is standard; book key 'Many a little makes a mickle' is debatable.
+47|27|'Nero fiddles while Rome burns' book Bangla equivalent is loose.
+47|10|Familiarity breeds contempt Bangla rendering loose.
+48|11|philanthropy = love of mankind, book says 'Love for the whole world' (বিশ্বপ্রেম).
+48|21|oligarchy = rule by few; book Bangla 'অভিজাততন্ত্র' is really aristocracy.
+48|5|philologist: book says 'learner of language' (actually student of language).
+48|65|Environmental Justice item is not a vocabulary question; off-topic.
+48|44|polygamy stem option wording 'wife or husband' loose.
+46|38|'Glass is made from/of sand': of vs from debatable; book key 'from'.
+46|6|'knocked it out of the park' stem; option 'out of' accepted.
+46|46|'hold off from bad companions' unnatural; usually keep away from.
+46|43|'tide over' = help get through a difficult time; book key 'Overcome'.
+46|27|'brings forth' vs 'brings about' both plausible; book key 'brings forth'.

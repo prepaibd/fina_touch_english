@@ -1,0 +1,167 @@
+42|0|20|look down upon = নিচু চোখে দেখা, তুচ্ছ করা। এই phrase-এ upon বসে; at, to, about বসালে অর্থ হয় না।
+42|1|16|shattered by the event = ঘটনার কারণে ভেঙে পড়া। কারণ বা কর্তা বোঝাতে by বসে; with, after, on এখানে খাটে না।
+42|2|6|allergic to = কোনো কিছুতে অ্যালার্জি আছে এমন। allergic-এর পরে সবসময় to বসে, for/about/with নয়।
+42|3|8|offended with + ব্যক্তি, offended at + আচরণ/বিষয়। তাই 'with you, at your conduct' সঠিক।
+42|4|4|complain to + ব্যক্তি, complain about + বিষয়। তাই 'complained to me about your conduct'; on/for/of বসে না।
+42|5|19|'except Friday' = শুক্রবার ছাড়া। এখানে except একটি noun-এর আগে বসে সম্পর্ক বোঝাচ্ছে, তাই এটি preposition।
+42|6|18|discuss = আলোচনা করা; এর পরে সরাসরি object বসে, about বসে না। তাই 'discuss the matter in detail' শুদ্ধ। বাকিগুলোতে like the vegetable, go for a walk, knock at the door হবে।
+42|7|4|prosper in life = জীবনে উন্নতি করা। সঠিক বাক্যে article 'An idle man' ঠিক আছে; at/of life বসে না।
+42|8|10|congratulate someone on success = সাফল্যের জন্য অভিনন্দন জানানো। congratulate-এর পরে on বসে, for বা to নয়।
+42|9|16|conducive to = অনুকূল/সহায়ক। তাই 'conducive with health' ভুল, হবে conducive to health। বাকি তিনটি (charged with, clothed with, complied with) শুদ্ধ।
+42|10|7|proud of = গর্বিত। proud-এর পরে of বসে; to, in, for বসে না।
+42|11|1|take advantage of = সুযোগ নেওয়া। এই phrase-এ সবসময় of বসে: took advantage of my absence।
+42|12|9|congenial to = অনুকূল/মানানসই। বাকিগুলো ভুল: confront you with, confess this weakness (of নয়), condole with him।
+42|13|6|accustomed to = অভ্যস্ত। এর পরে to বসে (পরে noun বা V-ing আসে); by, with, of নয়।
+42|14|9|glad at = কোনো ঘটনা/ফলাফলে খুশি। এই বাক্যে at বসে; for/to/of এখানে স্বাভাবিক নয়।
+42|15|4|hidden in each student = প্রত্যেকের ভেতরে লুকানো। 'in' এখানে সবচেয়ে স্বাভাবিক; inside/within সাধারণত এভাবে ব্যবহার হয় না।
+42|16|14|prevent someone from doing = কাউকে কিছু করা থেকে আটকানো। prevent-এর পরে from বসে।
+42|17|16|ambition for fame = খ্যাতির আকাঙ্ক্ষা। noun ambition-এর পরে for বসে; to, over, in নয়।
+42|18|6|accustomed to = অভ্যস্ত। accustomed-এর পরে to বসে।
+42|19|11|beware of = সাবধান থাকা। beware-এর পরে of বসে, for/to/with নয়।
+42|20|6|accustomed to = অভ্যস্ত। accustomed-এর পরে to বসে; by, of, with নয়।
+42|21|17|live by honest means = সৎ উপায়ে জীবিকা চালানো। 'by means' উপায় বোঝায়; on, within, for এখানে বসে না।
+42|22|13|hanker after = কিছুর জন্য লালায়িত হওয়া। hanker-এর পরে after বসে; for/to/on নয়।
+42|23|15|come of a good family = ভালো বংশের সন্তান হওয়া। come of = বংশ থেকে জন্মানো। (from-ও চলে, তবে প্রশ্নে of ধরা হয়েছে।)
+42|24|4|appear before the court = আদালতে হাজির হওয়া। before the court হাজিরা বোঝায়; in/to/at বসে না।
+42|25|17|to my taste = আমার রুচি অনুযায়ী। এটি একসাথে মুখস্থ phrase; for/in/with বসে না।
+42|26|17|to my liking = আমার পছন্দমতো। এটি একসাথে মুখস্থ phrase, to বসে।
+42|27|15|die for = আদর্শ বা দেশের জন্য প্রাণ দেওয়া। বাকিগুলোর ঠিক রূপ: die of (রোগ/বিষ), die by (দুর্ঘটনা/অস্ত্র), die from (কারণ)।
+42|28|18|discuss-এর পরে preposition বসে না: We shall discuss it later। মূল ডেটায় উত্তর চিহ্নিত নেই; সঠিক উত্তর: কোনো অপশনই ঠিক নয়, কারণ about/in/on/for সবই ভুল (preposition ছাড়া শুদ্ধ)।
+42|29|9|blind to = কিছু দেখেও না দেখা, অবহেলা করা। এই অর্থে to বসে। (দৃষ্টিহীন বোঝাতে blind শব্দটি একাই চলে।)
+42|30|16|zest for = কিছুর প্রতি প্রবল আগ্রহ। noun zest-এর পরে for বসে।
+42|31|14|prevent someone from doing = কাউকে কিছু করা থেকে আটকানো। prevent-এর পরে from বসে।
+42|32|15|persist in = কিছুতে লেগে থাকা/ছাড়ে না। persist-এর পরে in বসে; on/at/with নয়।
+42|33|15|die by accident = দুর্ঘটনায় মরা। দুর্ঘটনা বোঝাতে die-এর পরে by বসে (রোগে হলে of)।
+42|34|15|prevail over/against the enemy = শত্রুর ওপর জয়ী হওয়া; 'prevailed of' ভুল। বাকি বাক্যগুলো শুদ্ধ: in want of, zeal for, sick for।
+42|35|13|hanker after = কিছুর জন্য লালায়িত হওয়া। hanker-এর পরে after বসে।
+42|36|17|live by honest means = সৎ উপায়ে জীবিকা চালানো। 'by means' উপায় বোঝায়; on, for, within নয়।
+42|37|13|thirst after happiness = সুখের জন্য তৃষ্ণা/আকুলতা। thirst-এর পরে after বসে, তাই over-এর জায়গায় after হবে।
+42|38|17|put a slur on = কারো নামে কলঙ্ক লাগানো। এখানে in ভুল, সঠিক on।
+42|39|15|acquiesce in = নীরবে মেনে নেওয়া। বাকিগুলো ভুল: acquainted with, accede to, absorbed in।
+42|40|15|die by accident = দুর্ঘটনায় মরা। দুর্ঘটনার ক্ষেত্রে die-এর পরে by বসে।
+42|41|20|fall down = পড়ে যাওয়া। আর 'for the last two days' = গত দুই দিন ধরে (সময়ের পরিমাণে for)।
+42|42|17|live by honest means = সৎ উপায়ে জীবিকা চালানো। 'by means' উপায় বোঝায়।
+42|43|13|look for = খোঁজা। 'a good job' খোঁজার জন্য look for বসে; look into = তদন্ত, look after = দেখাশোনা।
+42|44|12|admitted into a course/college = ভর্তি হওয়া। এখানে into বসে (to-ও চলে)। in বা of ভুল।
+42|45|15|burst into tears = কান্নায় ভেঙে পড়া। এটি মুখস্থ phrase, into বসে।
+42|46|17|from the teacher's side = শিক্ষকের দিক থেকে। 'side'-এর সঙ্গে from বসে, অর্থ উৎস বা দিক।
+42|47|16|মূল ডেটায় চিহ্নিত উত্তর of। তবে সাধারণ নিয়মে excuse for বসে (excuse for conversation)। উত্তরটি প্রশ্নের মতো ধরা হয়েছে।
+42|48|20|fall down dead = মরে পড়ে যাওয়া। fall-এর সঙ্গে down বসে।
+42|49|17|by the time = ততক্ষণে/ফেরার আগেই। এটি একসাথে মুখস্থ phrase।
+42|50|11|assure/ensure someone of = কাউকে নিশ্চয়তা দেওয়া। এখানে of বসে (assure me of safety)।
+42|51|4|in the mirror = আয়নায়। mirror-এর আগে in বসে, on/upon/into নয়।
+42|52|13|look for = খোঁজা। প্রশ্নে for ধরা হয়েছে; look at = তাকানো, look for = খোঁজা, আলাদা অর্থ।
+42|53|5|angry with + ব্যক্তি = কারো ওপর রাগ। বিষয়ে রাগ হলে angry at/about।
+42|54|17|with pleasure = আনন্দের সঙ্গে/সানন্দে। এটি মুখস্থ phrase; in, for, upon বসে না।
+42|55|17|cry over spilt milk = যা চলে গেছে তার জন্য আফসোস করা। এটি মুখস্থ বাগধারা, over বসে।
+42|56|17|catch at a straw = (বিপদে) খড়কুটো আঁকড়ে ধরা। এটি মুখস্থ প্রবাদ, at বসে।
+42|57|16|control over fate = ভাগ্যের ওপর নিয়ন্ত্রণ। noun control-এর পরে over বসে; on-ও কেউ কেউ ব্যবহার করে, তাই দুটিই ধরা হয়েছে।
+42|58|17|cry over spilt milk = যা চলে গেছে তার জন্য আফসোস করা। এটি মুখস্থ বাগধারা, over বসে।
+42|59|20|call in = ডেকে আনা। 'I was called in to see him' = আমাকে তাকে দেখতে ডাকা হয়েছিল।
+42|60|14|absent from = অনুপস্থিত। absent-এর পরে from বসে।
+42|61|7|afraid of = ভীত। afraid-এর পরে of বসে।
+42|62|17|with pleasure = আনন্দের সঙ্গে/সানন্দে। এটি মুখস্থ phrase।
+42|63|16|alternative to = বিকল্প। alternative-এর পরে to বসে, for নয়।
+42|64|16|reason for + V-ing = কারণ। 'reason for being absent' = অনুপস্থিত থাকার কারণ। for-এর পরে V-ing বসে, to be নয়।
+42|65|9|blind to = দোষ দেখেও না দেখা। 'blind to his son's fault' = ছেলের দোষ দেখেও না-দেখা।
+42|66|17|on time = ঠিক সময়ে। এটি মুখস্থ phrase (in time = সময় থাকতে, ভিন্ন অর্থ)।
+42|67|7|independent of = ওপর নির্ভরশীল নয়। independent-এর পরে of বসে; from নয়।
+43|0|19|Ideal মানে আদর্শ বা নিখুঁত; Perfect-ও নিখুঁত, তাই synonym। Good ও Correct অর্থে কিছু দূরে।
+43|1|19|mobilize funds = অর্থ সংগ্রহ করা। তাই এখানে collected সঠিক; spent বা gave মানে খরচ/দান, সংগ্রহ নয়।
+43|2|4|Magnanimous মানে উদার; Kind (দয়ালু) এর synonym। Ruthless (নির্দয়) উল্টো অর্থ।
+43|3|19|Offender মানে অপরাধী; Wrongdoer (অন্যায়কারী) এর synonym। Dealer ও Bad মেলে না।
+43|4|19|Artisan মানে কারিগর; a crafts person-ও কারিগর, তাই synonym। Artist (শিল্পী) কিছুটা ভিন্ন।
+43|5|19|Hoard মানে মজুত করা; to make a stock-ও মজুত করা। Collect মানে শুধু সংগ্রহ করা, জমিয়ে রাখা নয়।
+43|6|19|Relinquish মানে ত্যাগ করা; Possess (অধিকারে রাখা) এর antonym। Renounce ও Abdicate ত্যাগ করা অর্থে synonym।
+43|7|13|Impediment মানে বাধা; Helpful (সহায়ক) এর antonym। Hindrance ও Obstacle একই অর্থ, তাই synonym।
+43|8|9|Anarchy মানে অরাজকতা; Lawlessness (আইনহীনতা) এর synonym। Discipline (শৃঙ্খলা) উল্টো অর্থ।
+43|9|6|Perpetual মানে চিরস্থায়ী; Momentary (ক্ষণস্থায়ী) এর antonym। Permanent ও Everlasting একই অর্থ, তাই synonym।
+43|10|19|Impromptu মানে পূর্বপ্রস্তুতি ছাড়া/তাৎক্ষণিক; Extempore-ও তাই। Prepared (প্রস্তুত) উল্টো অর্থ।
+43|11|2|Urbane মানে মার্জিত/ভদ্র; Uncouth (অমার্জিত) এর antonym। Suave ও Sophisticated একই অর্থ, তাই synonym।
+43|12|3|প্রশ্নটি অস্পষ্ট ও Enantiomer অপরিচিত শব্দ। মূল ডেটা অনুযায়ী compound (জোড়া) এর সাথে মেলে, তাই এটি antonym নয়; বাকিগুলো (rough, smooth, simple) antonym ধরা হয়েছে।
+43|13|19|Recalcitrant মানে অবাধ্য/একগুঁয়ে; Mutinous (বিদ্রোহী) কাছাকাছি, তাই synonym। Compliant, Docile, Amenable মানে বাধ্য, উল্টো।
+43|14|19|Harbinger মানে অগ্রদূত/আগে আসা বার্তাবাহক; Follower (অনুসারী, পরে আসে) তার উল্টো। Messenger একই কাছাকাছি অর্থ।
+43|15|6|Trivial মানে তুচ্ছ; Insignificant (নগণ্য) এর synonym। Intellectual (বুদ্ধিজীবী) মেলে না।
+43|16|19|Commission মানে নিয়োগ/অনুমোদন করা; Cancelled (বাতিল) এর antonym। Started ও Finished ঠিক উল্টো নয়।
+43|17|6|Corpulent মানে মোটা/স্থূল; প্রশ্নের হিসাবে Round (গোলগাল) এর কাছাকাছি। Slender ও Slight মানে চিকন, উল্টো।
+43|18|4|Polite মানে ভদ্র; Courteous-ও ভদ্র, তাই synonym। Kindness একটি noun, তাই এখানে মেলে না।
+43|19|16|Deceive মানে প্রতারণা করা; Advise (সৎ পরামর্শ দেওয়া) তুলনামূলক উল্টো। Trick, Cheat, Mislead synonym।
+43|20|8|Cheerful মানে প্রফুল্ল; Buoyant (প্রাণবন্ত) এর synonym। Dull ও Miserable উল্টো অর্থ।
+43|21|3|Malignant মানে ক্ষতিকর/বিদ্বেষপূর্ণ; এর synonym Virulent, Spiteful, Malevolent। Benign (নিরীহ) উল্টো, তাই NOT-synonym প্রশ্নে উত্তর Benign।
+43|22|19|Acclimatize ও Accustom দুটোই মানে অভ্যস্ত হওয়া, তাই এই জোড়া synonym। বাকি জোড়ার অর্থ মেলে না।
+43|23|18|Laud মানে প্রশংসা করা; Abhor (ঘৃণা করা) এর antonym। Adore (ভালোবাসা) প্রায় synonym।
+43|24|5|Bizarre মানে উদ্ভট/অদ্ভুত; Normal (স্বাভাবিক) এর antonym। Horrible (ভয়ানক) অন্য অর্থ।
+43|25|12|Unwavering মানে অবিচল; Steady (স্থির) এর synonym। Unreliable (অনির্ভরযোগ্য) মেলে না।
+43|26|8|Exuberant মানে উচ্ছ্বসিত; Apathetic (নিস্পৃহ) এর antonym। Cheerful, Happy, Vigorous কাছাকাছি অর্থ।
+43|27|9|Solidarity মানে সংহতি/ঐক্য; Hostility (শত্রুতা) এর antonym। Empathy, Affinity, Rapport ভালো সম্পর্ক বোঝায়, তাই synonym।
+43|28|19|Pertinent মানে প্রাসঙ্গিক; Relevant-ও প্রাসঙ্গিক, তাই synonym। Inappropriate ও Inapplicable উল্টো।
+43|29|19|Vogue মানে প্রচলন/ফ্যাশন; Trend-ও তাই। Habit (অভ্যাস) ও Way (পথ) ঠিক মেলে না।
+43|30|3|Ability (দক্ষতা) এর synonym: Talent, Competency, Skill। Avail (কাজে লাগা) মেলে না, তাই except প্রশ্নে উত্তর Avail।
+43|31|19|Refractory মানে অবাধ্য/একগুঁয়ে; Obedient (বাধ্য) এর antonym। Stubborn, Intractable, Cussed একই অর্থ।
+43|32|16|Deceive মানে প্রতারণা করা; Mislead (বিভ্রান্ত করা) এর synonym। Guide, Enlighten, Advise উল্টো দিকের।
+43|33|19|Strict মানে কড়া; Lenient (নমনীয়/উদার) এর antonym। Strong ও Weak অন্য অর্থ।
+43|34|10|Intrepid মানে নির্ভীক; Timid (ভীরু) এর antonym। Fearless ও Dauntless একই অর্থ, তাই synonym।
+43|35|7|Sluggish মানে মন্থর; Brisk (চটপটে) এর antonym। Somnolent ও Weary মন্থর/ক্লান্ত অর্থে কাছাকাছি।
+43|36|19|Quit মানে ছাড়া/ত্যাগ করা; Occupy (দখল করে থাকা) এর antonym। Leave, Abandon, Evacuate একই অর্থ, তাই synonym।
+43|37|17|Obliterate মানে মুছে ফেলা/ধ্বংস করা; Eradicate (উচ্ছেদ করা) এর synonym। Construct (গড়া) উল্টো অর্থ।
+43|38|4|Well mannered মানে ভদ্র; Sassy (উদ্ধত/বেয়াদব) এর antonym। Decorous ও Courteous ভদ্র অর্থে synonym।
+43|39|9|Revenge মানে প্রতিশোধ; Grace (করুণা/ক্ষমা) এর antonym। Reprisal ও Wrath প্রতিশোধ/রাগ, কাছাকাছি।
+43|40|19|Exhausted মানে নিঃশেষিত/ক্লান্ত; Drained (নিঃশেষ করা) এর synonym। Plenty (প্রচুর) উল্টো।
+43|41|13|Bargain মানে দরকষাকষি/চুক্তি; Negotiate (আলোচনা করে ঠিক করা) এর synonym। Disagreement (মতভেদ) মেলে না।
+43|42|19|Uncouth ও Uncivilized দুটোই মানে অসভ্য/অমার্জিত, তাই এই জোড়া synonym। বাকি জোড়ার অর্থ আলাদা।
+43|43|16|Cunning মানে ধূর্ত; Guileless (সরল) এর antonym। Artful, Wily, Manipulative সবই ধূর্ত, তাই synonym।
+43|44|19|Degrading মানে অবনমনকারী; Lowering (নিচে নামানো) এর synonym। Corrupting ও Damning ভিন্ন।
+43|45|16|Smart মানে চালাক; Stupid (বোকা) এর antonym। Boring ও Difficult সম্পর্কহীন।
+43|46|14|Modern মানে আধুনিক; Outdated (সেকেলে) এর antonym। Ancient ও Medieval অনেক পুরোনো, তবু প্রশ্নে Outdated ধরা হয়েছে।
+43|47|4|Courteous মানে ভদ্র; Polite-ও ভদ্র, তাই synonym। Kindness একটি noun, তাই মেলে না।
+43|48|18|Admire মানে প্রশংসা করা; Abhor (ঘৃণা করা) এর antonym। Esteem, Appreciate, Wonder একই অর্থ।
+43|49|8|Concern মানে উদ্বেগ; Worry-ও উদ্বেগ, তাই synonym। Indifference ও Apathy (উদাসীনতা) উল্টো।
+43|50|17|Combination মানে একত্র করা; Separation (পৃথকীকরণ) এর antonym। Mixture, Aggregate, Fusion একই অর্থ।
+43|51|19|Legendary মানে কিংবদন্তিতুল্য/বিখ্যাত; Famous এর synonym। Fictitious (কাল্পনিক) মেলে না।
+43|52|9|Synergy মানে মিলিত শক্তি/সহযোগিতা; Alliance (জোট) কাছাকাছি, তাই synonym। Conflict ও Antagonism উল্টো।
+43|53|9|Love মানে ভালোবাসা; Hate (ঘৃণা) এর antonym। Abhor-ও ঘৃণা, তবে সবচেয়ে সরাসরি বিপরীত Hate।
+43|54|15|Aware মানে সচেতন; Ignorant (অজ্ঞ) এর antonym। Retain (ধরে রাখা) সম্পর্কহীন।
+43|55|19|Accuracy মানে যথাযথতা; Precision (সূক্ষ্ম নির্ভুলতা) এর synonym। Reality (বাস্তবতা) অন্য অর্থ।
+43|56|13|Facilitate মানে সহজ করা; Hamper (বাধা দেওয়া) এর antonym। Hallow, Hide, Hold অর্থে মেলে না।
+43|57|5|Delinquent মানে অপরাধপ্রবণ; Offending (অপরাধমূলক) এর synonym। Mild (মৃদু) উল্টো।
+43|58|19|Native মানে স্থানীয়/স্বদেশি; Alien (বিদেশি/অপরিচিত) এর antonym। Inborn ও Real কাছাকাছি।
+43|59|5|Ruthless মানে নিষ্ঠুর; Merciful (দয়ালু) এর antonym। Reckless ও Careless অন্য অর্থ।
+43|60|14|Termination মানে সমাপ্তি; তাই to end সঠিক। to begin ও to start উল্টো।
+43|61|19|Cop মানে পুলিশ; Police-ই synonym। বাকিগুলো সম্পর্কহীন।
+43|62|9|Concord মানে মিল/সম্প্রীতি; Conflict (সংঘাত) এর antonym। Harmony একই অর্থ, তাই synonym।
+43|63|19|Ascent মানে ওপরে ওঠা; প্রশ্নের অপশনে Jump (লাফ দিয়ে ওঠা) সবচেয়ে কাছাকাছি, যদিও Climb আরও সঠিক হতো। Regress (পিছিয়ে যাওয়া) উল্টো।
+43|64|2|Urbane মানে মার্জিত/ভদ্র; Uncouth (অমার্জিত) এর antonym। Sophisticated একই অর্থ, তাই synonym।
+43|65|19|Fear মানে ভয়, সুন্দর নয়; তাই এই অর্থটি ভুল। বাকি তিনটি ঠিক: Tear = অশ্রু, Gear = বেগবান করা, Desire = ইচ্ছা পোষণ করা।
+43|66|8|Grievance মানে অভিযোগ/অসন্তোষ; Happiness (সুখ) এর antonym। Distress ও Discomfort কষ্ট, কাছাকাছি।
+43|67|19|Coinage মানে মুদ্রা/মুদ্রাব্যবস্থা; Currency, Denomination, Change এর কাছাকাছি। Invention (আবিষ্কার) মেলে না, তাই NOT-synonym প্রশ্নে উত্তর Invention।
+43|68|19|Libel মানে মানহানিকর মিথ্যা বিবরণ; Misrepresentation (বিকৃত উপস্থাপন) এর কাছাকাছি। বাকি শব্দগুলো মেলে না।
+43|69|5|Scurrilous মানে কুৎসাপূর্ণ/অপমানজনক; Derogatory (অবমাননাকর) এর synonym। বাকি শব্দগুলো সম্পর্কহীন।
+43|70|5|Perilous (বিপজ্জনক) ও Comfortable (আরামদায়ক) উল্টো অর্থ, তাই antonym জোড়া। Laconic ও Terse (সংক্ষিপ্ত) synonym।
+43|71|19|প্রশ্নে Powerful : Leverage ধরা হয়েছে (শক্তি/প্রভাব)। এটি দুর্বল জোড়া; বাকিগুলো আরও কম মেলে, তাই মূল ডেটা অনুযায়ী উত্তর এটিই।
+43|72|19|Frivolous মানে চপল/তুচ্ছ; Grave (গুরুগম্ভীর) এর antonym। Buoyant ও Cheerful synonym, Complacent ও Satisfied synonym।
+43|73|19|Injure ও Hurt দুটোই মানে আঘাত করা, তাই synonym। বাকি জোড়ার অর্থ মেলে না।
+43|74|19|Antipathy মানে বিদ্বেষ বা তীব্র অপছন্দ, তাই Strong Dislike সঠিক। Collide মানে সংঘর্ষ, Indifferent নয়।
+43|75|19|Playwright মানে নাট্যকার/Scriptwriter। Plutocrat মানে ধনী ব্যক্তি, Plummy ও Plush-এর অর্থ অপশনে ভুল দেওয়া।
+43|76|19|মূল ডেটা অনুযায়ী উত্তর Scoff : Admonish। তবে Scoff মানে বিদ্রূপ করা আর Admonish মানে সতর্ক/তিরস্কার করা, ঠিক এক নয়। বাকি জোড়া আরও কম মেলে।
+43|77|19|Rambling মানে এলোমেলো/বিস্তৃত; Compact (সংক্ষিপ্ত, গুছানো) এর antonym। বাকি জোড়া synonym বা সম্পর্কহীন।
+43|78|3|Intellectual (বুদ্ধিজীবী) এর synonym: wise person, academic, scholarly। Practical (ব্যবহারিক) মেলে না, তাই উত্তর practical।
+43|79|19|'Flame of protest' বোঝাতে rebellion (বিদ্রোহ) সবচেয়ে মানানসই। dispute ও gripe ছোট বিরোধ, demonstration মিছিল।
+43|80|19|Interim মানে অন্তর্বর্তীকালীন; Stopgap (সাময়িক ব্যবস্থা) এর synonym। বাকি জোড়া মেলে না।
+43|81|19|Hospitality মানে আতিথেয়তা; Welcome (স্বাগত) এর কাছাকাছি। Hospital ও Pharmacy শুধু শব্দসাদৃশ্য, অর্থ আলাদা।
+43|82|19|rendered homeless = গৃহহীন করে ফেলেছে। render মানে কোনো অবস্থায় পরিণত করা; provided/returned/contributed এখানে খাটে না।
+43|83|19|Crash (সংঘর্ষ/পতন) এর সাথে collusion (গোপন যোগসাজশ) মেলে না; সম্ভবত শব্দটি collision হওয়ার কথা ছিল। বাকি জোড়া synonym।
+43|84|19|Ascent মানে ওপরে ওঠা; অপশনে Jump সবচেয়ে কাছাকাছি, যদিও Climb আরও সঠিক হতো। Regress উল্টো অর্থ।
+43|85|19|Dull মানে নিষ্প্রভ/বিরক্তিকর; Interesting (আকর্ষণীয়) এর antonym। Monotonous একই অর্থ, Thrilling অতিরিক্ত।
+43|86|19|Opinion মানে মত; Belief (বিশ্বাস/ধারণা) এর synonym। Fact (তথ্য) উল্টো ধরনের।
+43|87|19|Quit মানে ছাড়া; Take up (শুরু করা/গ্রহণ করা) এর antonym। Stop, Relinquish, Give up একই অর্থ।
+43|88|15|Equivocal মানে দ্ব্যর্থক/অস্পষ্ট; Clear (স্পষ্ট) এর antonym। বাকি অপশন সম্পর্কহীন।
+43|89|19|Sanction মানে অনুমোদন; Authorization-ও অনুমোদন। Prohibit মানে নিষেধ করা, উল্টো।
+43|90|19|Obnoxious মানে অত্যন্ত বিরক্তিকর/অপ্রীতিকর; তাই very unpleasant। Very pleasant উল্টো।
+43|91|19|Trust মানে বিশ্বাস; Doubt (সন্দেহ) এর antonym। Believe একই অর্থ।
+43|92|19|Incredible মানে অবিশ্বাস্য; Unbelievable-ও অবিশ্বাস্য, তাই synonym।
+43|93|12|Flexible মানে নমনীয়; Rigid (অনমনীয়) এর antonym। Plastic ও Elastic একই অর্থ।
+43|94|19|Custodian মানে তত্ত্বাবধায়ক/রক্ষক; Caretaker-ও তাই। বাকি অপশন অন্য অর্থ।
+43|95|15|Clandestine মানে গোপন; a secret link-ও গোপন সংযোগ। Candid মানে খোলামেলা, উল্টো।
+43|96|2|Urbane মানে মার্জিত/ভদ্র; Uncouth (অমার্জিত) এর antonym। Sophisticated ও Suave synonym।
+43|97|15|Unequivocal মানে দ্ব্যর্থহীন/সুস্পষ্ট; Clear-ও তাই। বাকি অপশন মেলে না।
+43|98|19|Sequel মানে পরবর্তী অংশ/জের; Continuance (ধারাবাহিকতা) এর কাছাকাছি। Prologue, Preamble, Prelude মানে শুরুর অংশ, উল্টো।

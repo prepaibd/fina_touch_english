@@ -1,0 +1,17 @@
+19|53||Choose the best interrogative form of: 'Everyone hates acid-throwing.'||Does anyone like acid-throwing?
+19|54||Change the negative sentence into affirmative: There is nobody who will not die.||Everybody will die.
+19|55||We always honour our teacher. (Make it negative)||We never dishonor our teacher.
+19|56||Money is sweeter than honey. (Negative)||Honey is not so sweet as money.
+19|57||He came home yesterday. Choose the correct interrogative form of the sentence.||Didn't he come home yesterday?
+19|59||Select the negative interrogative form of "The man read a book".||Did the man not read a book?
+19|60||Choose the best interrogative form of: 'Everyone hates acid-throwing.'||Does anyone like acid-throwing?
+19|61||'Nobody wishes to be unhappy.' (Interrogative)||Who wishes to be unhappy?
+19|62||Man is indeed a wonderful creation. Make it exclamatory.||What a wonderful creation a man is!
+19|63||Cricket is a very exciting game. (Exclamatory)||What an exciting game cricket is!
+19|64||How beautiful night is! (Make it assertive)||Night is very beautiful.
+19|65||If I had died! (Make it assertive)||I wish I had died.
+19|66||I wish I were an ideal teacher. (Exclamatory)||If I were an ideal teacher!
+19|67||You should not kill your time. (Imperative)||Don't kill your time.
+19|68||Let us love our country. (Assertive)||We should love our country.
+19|69||You will live long. (Optative)||May you live long.
+19|70||"May our cricket team win the World Cup". Change into an assertive sentence.||I wish that our cricket team could win the 'World Cup'.

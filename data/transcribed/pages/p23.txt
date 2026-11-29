@@ -1,0 +1,41 @@
+26|1||I didn't follow who passed by me. It ___ Shajib.|must be~might be|might be|নিশ্চিত না, সম্ভাবনা: might be।
+26|2||We worked hard so that we ___ succeed.|should~could|could
+26|3||I think it ___ rain today.|shall~may|may
+26|4||He ___ there, because he spent the evening here with me.|couldn't have been~may have been|couldn't have been
+26|5||The streets are wet; it ___ last night.|must have rained~would have rained|must have rained|প্রমাণ আছে (রাস্তা ভেজা), তাই must have + V3।
+26|6||We ___ a cat, but one day it just disappeared.|would have~used to have|used to have|অতীতের স্থায়ী অবস্থা বোঝাতে used to।
+26|7||We ___ spend summer at the seaside when I was a child.|used to~would use to|used to
+26|8||When I was young, I used to ___ stamps.|collect~collected|collect|used to + V1।
+26|9||Very few of us ___ long distances.|are used to walking~are used to walk|are used to walking|be used to + V-ing।
+26|10||Most Bangladeshis ___ rice every day.|are used to eat~are used to eating|are used to eating
+26|11||We had better ___ trees in order to combat global warming.|planting~plant|plant|had better + V1।
+26|12||If you don't want to miss the bus, you ___ finish your tea soon.|had better~would rather|had better
+26|13||A student should tell his hall provost if ___ live with his roommate again next year.|he'd rather not~he won't rather|he'd rather not
+26|14||Rifa would ___ read ___ talk.|rather, than~rather, to|rather, than
+26|15||Mr. Kaiser would rather ___ home last night.|had stayed~have stayed|have stayed
+26|16||You ___ to me. Now I'll never believe you again.|wouldn't have lied~shouldn't have lied|shouldn't have lied
+26|17||Amzad received a warning for speeding. He ___ so fast.|shouldn't have driven~could have driven|shouldn't have driven
+26|18||I have shut the door lest a thief ___ enter my room.|could~should|should|lest + should।
+26|19||The cake tasted delicious. She ___ used a special recipe.|must have~must had|must have
+26|20||The general public ___ a large number of computers now as the prices are decreasing.|must be buying~must have bought|must be buying
+27|1||It's time ___ your mistakes. Which of the following clauses does best fit in the sentence?||you realized
+27|2||It is high time we ___ the people conscious about our national interest.||made
+27|3||They could not help ___ leave the car on the road, where it had broken down.||but
+27|4||Would you mind ___ a cup of coffee with me?||having
+27|5||She tried to be serious but she couldn't help ___.||laughing
+27|6||Choose the correct verb form: Don't go outside until it ___ raining.||stops
+27|7||I am looking forward to ___ you soon.||seeing|look forward to এর to একটি preposition, তাই V-ing।
+27|8||I don't mind ___ with the cooking but I am not going to wash the dishes.||helping
+27|9||Gradually all of us ___ accustomed to using the Internet.||are getting
+27|10||Zannat visited the library with a view to ___ a rare document.||finding
+27|11||When I was young I used to ___ stamps.||collect
+27|12||Most Bangladeshis ___ fish every day.||are used to eating
+28|2||The speaker failed to make the audience ___ to him patiently.|Listen~Listening|Listen|make + object + V1।
+28|3||Ellen got Marvin (type) her paper.||to type|get + object + to + V1।
+28|4||An irritation in his throat made him ___.|cough~to cough|cough
+28|5||I got my leg ___ in an accident.|broken~broke|broken
+28|6||The teacher let the students ___ for five minutes.|think~to think|think
+28|7||Our teacher makes us ___ very hard.|work~to work|work
+28|8||He had his hair ___.|cut~cutting|cut
+28|9||While cooking she got her hand ___.|burnt~burn|burnt
+28|10||Point out the correct one.|He got the work done.~He got the work to be done.|He got the work done.

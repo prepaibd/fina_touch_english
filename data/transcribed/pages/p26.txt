@@ -1,0 +1,31 @@
+31|3||The walls of our house have been painted ___ green.|no preposition~by|no preposition
+31|4||The people at the party were worried about Janet because no one was aware ___ she had gone.|where that~of where|of where
+31|5||I want to go ___ abroad after my studies.|no preposition~for|no preposition|abroad নিজেই "বিদেশে" বোঝায়, আগে preposition লাগে না।
+31|6||The two brothers show resemblance ___ each other.|with~to|to
+31|7||Choose the correct sentence.|Repeat it.~Repeat it again.|Repeat it.|repeat এর মধ্যেই "আবার" আছে, again বাহুল্য।
+31|8||Select the correct sentence.|This is a fact.~This is a true fact.|This is a fact.|fact মানেই সত্য, true বাহুল্য।
+32|1||According to the conditions of my scholarship, after finishing my degree, ___.|My education will be employed by the University.~I will be employed by the University.|I will be employed by the University.|finishing এর কর্তা I, তাই I দিয়েই বাক্য শুরু।
+32|2||Which sentence contains a misplaced modifier?|My aunt is coming home for the holidays, who lives in New York.~The dog catcher said he would return our dog on Saturday.|My aunt is coming home for the holidays, who lives in New York.
+32|3||Choose the correct sentence.|Flying out the window, the papers were grabbed by him.~Flying out of the window, he grabbed the papers.|Flying out the window, the papers were grabbed by him.
+32|4||While going to the class ___.|the dog bit me~I was bitten by a dog|I was bitten by a dog
+32|5||Find out the correct sentence.|Having crossed the street, a car almost struck us.~The boy received a crest with golden ribbons for his achievement.|The boy received a crest with golden ribbons for his achievement.
+32|6||Which one is correct?|Having finished the assignment, I turned on the TV.~Relieved of your responsibilities at work, your home should be a place to relax.|Having finished the assignment, I turned on the TV.
+32|7||After seeing the movie, ___.|the book made many people want to read it~many people wanted to read the book|many people wanted to read the book
+33|2||Do you know when ___?|DU was founded~founded|DU was founded|Embedded question এ প্রশ্নের ক্রম (verb আগে) বদলে statement এর ক্রম হয়।
+33|3||Nobody knows why ___ postponed until next week.|was the match~the match was|the match was
+33|4||Which of the following is correctly framed?|He asked me who was my friend.~He asked me who my friend was.|He asked me who my friend was.
+33|5||I've no idea ___.|how will she do it~how she will do it|how she will do it
+33|6||Which one is the correct sentence?|Tell me why have you done this?~Tell me why you have done this.|Tell me why you have done this.
+34|1||Which sentence is correct?|The picture was hanged on the wall.~The picture was hung on the wall.|The picture was hung on the wall.
+34|2||Choose the correct sentence.|He resembles his father.~He resembles with his father.|He resembles his father.|resemble এর পরে সরাসরি object, কোনো preposition নেই।
+34|3||I took a map with me, as I didn't want to ___ my way on the journey.|loose~lose|lose|lose = হারানো, loose = ঢিলা।
+34|4||The president said the ___ situation was very serious.|economical~economic|economic|economic = অর্থনৈতিক, economical = সাশ্রয়ী।
+34|5||You must not forget to ___ your references when you write a paper.|cite~site|cite
+34|6||The sale of ___ drugs is prohibited in our country.|illicit~elicit|illicit|illicit = অবৈধ।
+34|7||Fill in the blank: I'm ___ tired.||quite
+34|8||I ___ him my pen for a few minutes to write a letter.|sold~lent|lent
+34|9||The story has no ___.|moral~morale|moral|moral = নীতিকথা, morale = মনোবল।
+34|10||The professor was given ___ to materials in the research library.|access~excess|access
+34|11||There is a pond ___ the tree.|aside~beside|beside
+34|12||I spent ___ with the patient.|some time~sometimes|some time
+34|13||Alexander Fleming ___ penicillin.|discovered~invented|discovered|আগে থেকে থাকা কিছু খুঁজে পেলে discovered, নতুন বানালে invented।

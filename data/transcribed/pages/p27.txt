@@ -1,0 +1,14 @@
+35|4||Which one is correct?|I am to blame for the lapses.~It is me who am to blame for the lapses.|I am to blame for the lapses.
+35|5||Choose the correct sentence.|Do you know whom does the house belong to?~Do you know whom the house belongs to?|Do you know whom the house belongs to?|Embedded question এ বাক্যের ক্রম statement এর মতো।
+35|6||Choose the correct sentence.|Whom does the book belong?~To whom does the book belong?|To whom does the book belong?
+35|9||Choose the correct sentence.|Neither of the roads lead to the railway station.~Neither of the roads leads to the railway station.|Neither of the roads leads to the railway station.|Neither of + বহুবচন noun এর পরে একবচন verb।
+35|10||Which of the following sentences is correct?|One of my friend is a poet.~One of my friends is a poet.|One of my friends is a poet.
+35|11||Choose the correct sentence.|This is a unique case.~This is the most unique case.|This is a unique case.|unique এর degree বদলায় না।
+35|12||Which one is a correct sentence?|The doctor found my pulse.~The doctor examined my pulse.|The doctor examined my pulse.|Pulse দেখা যায় না, অনুভব বা examine করা যায়।
+35|13||Which of the following is a correct sentence?|He was so clever to miss the point.~He was too clever to miss the point.|He was too clever to miss the point.
+35|14||Do not worry, English grammar is not ___ to understand.|so difficult~too difficult|too difficult
+35|15||Choose the correct sentence.|Open page 10.~Open at page 10.|Open at page 10.
+35|16||Choose the wrong sentence.|Neither you nor I am in sound position.~Laziness is detrimental for success.|Laziness is detrimental for success.|detrimental এর পরে to বসে (detrimental to)।
+35|18||Choose the correct sentence.|We shall discuss about the matter.~He has resigned his post.|He has resigned his post.|discuss এর পরে about বসে না।
+35|21||Choose the correct sentence.|It is more better to be safe than sorry.~It is better to be safe than sorry.|It is better to be safe than sorry.|more better ভুল (double comparative)।
+35|22||Choose the correct sentence.|I insist that she come along.~I insist that she comes along.|I insist that she come along.|insist এর পরে that-clause এ base form।

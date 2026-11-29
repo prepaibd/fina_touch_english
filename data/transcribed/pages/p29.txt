@@ -1,0 +1,29 @@
+36|5||Find the incorrect part: According to experts, a good way [to](a) [improve](b) listening skills is [by](c) [watch](d) television, specially news and documentaries.|to~improve~by~watch|watch|by এর পরে V-ing (watching) বসে।
+36|6||Find the error: Betty's insulting remark greatly effected Kurt who is a very sensitive person.||effected|affect = প্রভাবিত করা (verb), effect = ফলাফল (noun)। এখানে affected হবে।
+36|7||Find the incorrect part: [Stars](A) in our universe vary [in](B) temperature, color, [bright](C), size and [mass](D).|Stars~in~bright~mass|bright|তালিকার সব শব্দ noun, তাই bright নয়, brightness।
+36|8||Find the incorrect part: [It is](a) imperative that a graduate student [maintains](b) a grade point average [of](c) 'B' in [his](d) major field.|It is~maintains~of~his|maintains|imperative এর পরে that-clause এ base form (maintain)।
+36|9||Find the incorrect part: Nasrin said she would [borrow me](A) her new [movie camera](B) if I [wanted](C) to use it [on my trip](D) to Europe.|borrow me~movie camera~wanted~on my trip|borrow me|borrow = ধার নেওয়া, lend = ধার দেওয়া। এখানে lend me হবে।
+36|10||Find the incorrect part: Karim [always](A) arrives [lately](B) [for](C) his physics class even though [he leaves](D) his hall in plenty of time.|always~lately~for~he leaves|lately|late (দেরিতে) নিজেই adverb, lately মানে "সম্প্রতি"।
+37|1||Rahat will be going to the US, ___ he?||won't
+37|2||The team is disqualified, ___?||isn't it
+37|3||Oh, no! I'm in the wrong classroom again, ___?||aren't I|I am এর tag হয় aren't I।
+37|4||For the boys the task was easy, ___?||wasn't it
+37|5||He can go to the university by bus, ___?||can't he
+37|6||The spectator was a lady, ___?||wasn't she
+37|7||You need some water, ___?||don't you
+37|8||I need some books, ___?||don't I
+37|9||Pass the salt, ___? / Love the poor, ___?||will you|Command/request এর tag: will you।
+37|10||Don't forget, ___?||will you
+37|11||Let's do the work, ___?||shall we|Let's এর tag: shall we।
+37|12||Lily hardly helps her mother with the housework nowadays, ___?||does she|hardly নেতিবাচক অর্থ, তাই tag ইতিবাচক।
+37|13||'Nobody phoned you, ___?'||did they|Nobody এর tag এ they, tag ইতিবাচক।
+37|14||"He never goes out without his dog, ___?"||does he
+37|15||Everybody likes flowers, ___?||don't they
+37|16||Nobody has eaten yet, ___?||have they
+37|17||He along with his parents came here, ___?||didn't he
+38|4||"He reached the ___ of his literary career."|abation~acme|acme
+38|5||Hospitals ___ the sick.|admit~treat|admit
+38|6||After food has been dried or canned, ___ for after consumption.|should be stored~it should be stored|it should be stored
+38|7||If we want concrete proof, we are looking for ___.|clear evidence~building material|clear evidence
+38|8||Meditation ___ anxiety and ___ a state of calmness.|releases, brings~relaxes, releases|releases, brings
+38|9||Many people are increasingly interested in sustainable living which has sparked a ___ in eco-friendly products.|decline~surge|surge

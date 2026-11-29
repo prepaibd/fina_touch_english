@@ -1,0 +1,56 @@
+[
+[
+"একই শব্দ, বাক্যে কাজ দেখে POS ঠিক করো",
+"একই শব্দ বাক্যের জায়গা অনুযায়ী noun, verb, adjective, adverb হতে পারে। শব্দ দেখে নয়, বাক্যে সে কী কাজ করছে সেটা দেখো। ধাপ: ১) শব্দের আগে-পরে কী আছে দেখো। ২) কাকে modify করছে (noun না verb) দেখো। ৩) অর্থ মিলিয়ে নাও।",
+"round: He took the round (noun). / a round table (adj). / He came round (adv). / They round the corner (verb).",
+"a/an/the/his/no/some-এর ঠিক পরে (বা of/for-এর পরে) বসা শব্দ সাধারণত noun। Adjective-এর আগে the বসলে সেটি noun হয়ে যায়।"
+],
+[
+"Noun চেনার সংকেত",
+"Noun সাধারণত এই জায়গায় বসে: ক) a/an/the/my/his/no/some-এর পরে। খ) Preposition-এর পরে (for a while, of the butter)। গ) Subject বা object হিসেবে। ঘ) Adjective-এর পরে (a good look)। নাম, গুণ, কাজ বা সময়ও noun হতে পারে।",
+"He has done no wrong. (wrong = noun) / I walked for a while. (while = noun)",
+"look, wrong, while, round, concern, warning, last, process, material এসব verb/adjective-এর মতো দেখালেও আগে determiner বা preposition থাকলে noun।"
+],
+[
+"Adjective বনাম Adverb",
+"Adjective noun/pronoun-কে modify করে (a fast car) এবং be verb-এর পরে বসে (He is late)। Adverb verb, adjective বা অন্য adverb-কে modify করে (He runs fast)। একই রূপের শব্দ: fast, hard, early, late, well, better, best, right, near, home, down, enough, still, little, all, twice।",
+"Don't drive so fast! (adv) / a fast train (adj) / Are you an early riser? (adj) / She works hard. (adv)",
+"Noun + ly মানে সাধারণত adjective: cowardly, friendly, homely, motherly, lovely। Verb + ly নয়, adverb হলো adjective + ly।"
+],
+[
+"Preposition, Conjunction ও Adverb",
+"Preposition-এর পরে noun/pronoun/-ing থাকে (except Friday, past the village, regarding your work, following the wedding)। Conjunction দুটি clause জোড়ে, অর্থাৎ পরে subject + verb থাকে (before I came, after we had left, although the economy is recovering)। কিছুই না থাকলে adverb (He came before)। but = conjunction; but = except হলে preposition (None but the brave)।",
+"He left before I came. (conj) / before noon (prep) / He came before. (adv) / like a cat (prep: noun-এর আগে)",
+"Like + noun = preposition, but Like + clause = conjunction। All/but/except/past-এর পরে noun থাকলে preposition ভাবো।"
+],
+[
+"Noun-এর suffix ও word family",
+"Noun চেনার শেষাংশ: -tion/-sion (prediction, conclusion), -ment (betterment), -ness (forgetfulness), -ity/-ty (vanity, productivity), -ce/-cy (equivalence, authority), -al (refusal, proposal), -ure (departure), -ide/-cide (genocide), -or/-er/-ist (tormentor, worker), -th (width), -ship, -hood, -ism। উদাহরণ: beauty → beautify → beautification (noun)।",
+"predict → prediction / repeat → repetition / propose → proposal / refuse → refusal / depart → departure / brief → brevity / vain → vanity / benefit (noun)",
+"-ive, -ous, -ful, -al (adjective-ও হয়!) দেখলে noun ভেবো না। Divergence = noun, Divergent = adjective।"
+],
+[
+"Adjective-এর suffix ও noun → adjective",
+"Adjective চেনার শেষাংশ: -ous (infectious), -ive (imitative, authoritative), -ate (proportionate), -some (wholesome), -ful (beautiful), -less (defenceless), -able/-ible (contemptible, variable), -al/-ic (technological, economic, beneficial), -ary (literary), -ent/-ant (independent), -ing/-ed (devastating, downtrodden), -ly (homely, cowardly), -y (hardy)।",
+"technology → technological / literature → literary / benefit → beneficial / authority → authoritative / width → wide / rigidity → rigid",
+"Economic (অর্থনৈতিক) ও economical (মিতব্যয়ী) দুটোই adjective; adverb হলো economically। Beneficial (adj) ≠ benefit (noun)।"
+],
+[
+"Verb চেনার suffix/prefix",
+"Verb-এর শেষাংশ: -ize/-ise (democratize, economize, globalize), -ify (glorify, justify), -ate (originate, habituate, invigorate), -en (deepen, weaken)। Verb-এর শুরু: en-/em-/in-/im- (endanger, enable, embitter, imprison, invigorate)। Adjective বা noun-এর সামনে en- বসিয়ে verb হয়: able → enable, danger → endanger, prison → imprison, bitter → embitter, deep → deepen।",
+"Democratize, glorify, retch, foment, substantiate, interest = verb",
+"Interest, retch, foment, jab, assure শব্দ দেখতে অচেনা হলেও verb। -ment/-tion/-ity দেখলে সাধারণত noun, verb নয়।"
+],
+[
+"Adverb-এর গঠন",
+"Adjective + ly = adverb: variously (various), rotationally (rotational), economically, enticingly, fluently, vigilantly, gravely, safely। শেষ -ally হয় যখন adjective -ic বা -al-এ শেষ হয়। অন্য adverb: already, twice, not, well, so, very, too, also।",
+"various → variously / increase → increasingly / vigilant → vigilantly / rotational → rotationally",
+"Weak-এর adverb weakly, কিন্তু verb weaken। Weakly ≠ verb। Fairly, softly, joyously, levelly adverb, noun নয়।"
+],
+[
+"Word family: ভুল-ঠিক জোড়া",
+"কিছু word-form মুখস্থ রাখো: verb → noun: resume → resumption, forget → forgetfulness, conclude → conclusion, confront → confrontation, retard → retardation। noun → adjective: home → homely, width → wide, benefit → beneficial। adjective → verb: able → enable, false → falsify, sure → ensure, weak → weaken, deep → deepen। Origin → originate, vigor → invigorate, habit → habituate, globalization → globalize, justification → justify।",
+"brevity → brief / variance → variable / hear-say (noun) / know-how (verb + adverb) / best-seller (adjective + noun)",
+"enter → entrance (enterance ভুল), fittable → fit নয়। Weak – weakly জোড়া verb ভাবে ভুল।"
+]
+]

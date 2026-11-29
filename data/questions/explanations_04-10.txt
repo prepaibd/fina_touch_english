@@ -1,0 +1,133 @@
+4|1|3|Bee (মৌমাছি)-র পুরুষ রূপ Drone। মৌমাছি-ড্রোন জোড়াটি মুখস্থ রাখো।
+4|2|4|Monarch (রাজা/রানি) পুরুষ-নারী দুজনই হতে পারে, তাই Common gender। King বা Queen বললে লিঙ্গ নির্দিষ্ট হতো।
+4|3|2|Lad মানে ছেলে, তাই Masculine। Mare হলো ঘোড়ী, অর্থাৎ Feminine।
+4|4|3|Sow মানে স্ত্রী শূকর। তার পুরুষ রূপ Boar।
+4|5|2|Bride (কনে)-র পুরুষ রূপ Bridegroom (বর)।
+4|6|2|Monk (সন্ন্যাসী)-র স্ত্রীলিঙ্গ nun। জোড়াটি মুখস্থ।
+4|7|2|Abbot-এর স্ত্রীলিঙ্গ abbess। পুরুষ শব্দের শেষে -ess বসেছে।
+4|8|7|Prosecutor-এর স্ত্রীলিঙ্গ Prosecutrix। -or শব্দ কখনো -trix নেয়, যেমন executor – executrix।
+4|9|2|Signor (ইতালীয় ভদ্রলোক)-এর স্ত্রীলিঙ্গ signora। শেষে -a বসেছে।
+4|10|3|Gander হলো পুরুষ হাঁস-জাতীয় পাখি goose। Goose-এর পুরুষ = gander।
+4|11|3|Horse (ঘোড়া)-র স্ত্রীলিঙ্গ Mare (ঘোড়ী)।
+4|12|2|Spinster (অবিবাহিতা নারী)-র পুরুষ রূপ Bachelor।
+4|13|2|বইয়ের মতে Swain (গ্রাম্য যুবক)-এর স্ত্রীলিঙ্গ Nymph। এটি জোড়া হিসেবে মুখস্থ রাখো।
+4|14|2|Nephew (ভাইপো/ভাগ্নে)-র স্ত্রীলিঙ্গ Niece (ভাইঝি/ভাগ্নি)।
+4|15|3|Fox (শেয়াল)-এর উল্টো লিঙ্গ Vixen। প্রাণীর জোড়া মুখস্থ।
+4|16|6|কবিতায় Death-কে পুরুষ ধরা হয় (Personification)। Spring কে সাধারণত স্ত্রীলিঙ্গ ধরা হয়, তাই Death উত্তর।
+4|17|6|Time-কে পুরুষ ধরা হয় (Father Time)। Peace ধরা হয় স্ত্রীলিঙ্গ, তাই উত্তর Time।
+4|18|6|Moon-কে সুন্দর ও কোমল বলে স্ত্রীলিঙ্গ ধরা হয় (Personification)। তাই moon উত্তর।
+4|19|4|বইয়ের মতে judge Masculine, কিন্তু আসলে judge সাধারণত Common gender। Virgin মেয়ে বোঝায়, তাই Feminine।
+4|20|8|Bride-এর পুরুষ রূপ Bridegroom আছে। Virgin-এর কোনো পুরুষ রূপ নেই।
+4|21|4|Sibling (ভাই বা বোন) পুরুষ-নারী দুজনই হতে পারে, তাই Common gender।
+4|22|4|Neighbour পুরুষ-নারী দুজনই হতে পারে, তাই Common।
+4|23|4|Orphan (এতিম) ছেলে বা মেয়ে দুজনই হতে পারে, তাই Common।
+4|24|4|Sovereign (শাসক) ছেলে বা মেয়ে দুজনই হতে পারে, তাই Common। Emperor পুরুষ, তাই Masculine।
+4|25|4|Teacher পুরুষ বা নারী দুজনই হতে পারে, তাই Common। Book প্রাণহীন, তাই Neuter।
+4|26|5|যে noun ছেলে বা মেয়ে নয়, প্রাণহীন বস্তু, তাকে Neuter gender বলে।
+4|27|5|Table প্রাণহীন বস্তু, তাই Neuter। Vixen স্ত্রী শেয়াল, তাই Feminine।
+5|1|2|Yours একা বসে noun-এর কাজ করে (Possessive pronoun)। Who প্রশ্নবোধক বা relative pronoun।
+5|2|3|This is my coat-এ This একা বসেছে, পরে noun নেই, তাই Demonstrative pronoun। দ্বিতীয় বাক্যে this পরে dress আছে, তাই সেটি adjective।
+5|3|3|Those দূরের একাধিক জিনিস দেখায় (Demonstrative)। Any Indefinite pronoun।
+5|4|3|Students-এর সঙ্গে students-এর তুলনা, তাই বহুবচন Demonstrative those (those of the USA)। That একবচন।
+5|5|4|Who, what, which দিয়ে প্রশ্ন করা হয়। তাই এরা Interrogative pronoun।
+5|6|4|Whoever মানে যে-ই, সে Compound Relative pronoun (who + ever)। Relative pronoun-এর দলে পড়ে।
+5|7|3|Who's that?-এ that একা বসে কাউকে দেখাচ্ছে, পরে noun নেই। তাই pronoun। Adjective হতে হলে পরে noun লাগত।
+5|8|4|Which book-এ which প্রশ্ন করছে ও noun-এর আগে বসেছে, relative নয়। প্রথম বাক্যে which আগের program-কে ধরে, তাই relative।
+5|9|9|Company আগে আছে এবং that তাকে ধরে clause বানিয়েছে (that makes furniture)। তাই Relative pronoun।
+5|10|5|Either (দুইয়ের একটি) Distributive pronoun। Such ও That এ ভিন্ন কাজ।
+5|11|5|Neither of the two = দুইয়ের কেউ না। বাক্যে না-বোধক ভাব আছে, তাই Neither। Either বসলে অর্থ উল্টে যায়।
+5|12|6|Nobody but himself-এ কর্তা আর কাজের পাত্র একই ব্যক্তি, তাই -self রূপ। Treasure কোথায় লুকানো, তাই where।
+5|13|6|Snake নিজেকেই তুলনা করছে, তাই itself। Its-এর পরে noun লাগত।
+5|14|6|কর্তা Pinocchio নিজের জন্য রান্না করছে, তাই Reflexive himself। Him হলে অন্য কারও কথা বোঝাত।
+5|15|6|I myself দিয়ে জোর দেওয়া হয়েছে। জোর দিলে Emphatic pronoun।
+5|16|5|Any অনির্দিষ্ট, তাই Indefinite pronoun। Either দুইয়ের একটি বাছে, তাই Distributive।
+5|17|5|Anybody অনির্দিষ্ট ব্যক্তি, তাই Indefinite pronoun।
+5|18|5|Better than anybody in his family = পরিবারের যে কারও চেয়ে ভালো। তুলনায় anybody বসে।
+5|19|5|Farid আর I = দুজন, তাই each other। দুইয়ের বেশি হলে one another।
+5|20|5|পরস্পরের বিরুদ্ধে লড়াই বোঝালে one another Reciprocal pronoun। এখানে তারা অনেকজন।
+5|21|2|Is it yours? = এটা কি তোমার? পরে noun নেই, তাই yours (your নয়)।
+5|22|2|Mita-র মালিকানা বোঝাতে Mita's (apostrophe + s)। Mitas ভুল।
+5|23|7|Is he a student? ঠিক। Is-এর সঙ্গে they বসে না, they-এর সঙ্গে are।
+5|24|8|One-এর possessive রূপ one's। Ones বহুবচন।
+5|25|4|Who is knocking at the door? ঠিক প্রশ্ন। Who you are talking to? ভুল, কারণ প্রশ্নে verb আগে আসে।
+5|26|7|Except-এর পরে object form বসে, তাই except me। I হলো subject form।
+5|27|3|Song একবচন, তাই That amazing song। These বহুবচন, song-এর সঙ্গে চলে না।
+5|28|7|Phone-এ নাম বলার পরিচিত রূপ: This is he speaking। Subject-এর পরিচয়ে subject form he।
+5|29|7|Person ক্রম হলো 2nd, 3rd, 1st। অর্থাৎ You, she and I। I সবসময় শেষে বসে, তাই I, she and you ভুল।
+5|30|7|Person ক্রম: 2nd, 3rd, 1st। অর্থাৎ You, he and I। I প্রথমে বসানো ভুল।
+5|31|7|To-এর পরে object form বসে, তাই them। They হলো subject form।
+5|32|7|বইয়ের প্রশ্নটি অসম্পূর্ণ। It was we who... (subject form) ঠিক। উত্তর আসলে we।
+5|33|8|Leaving একটি gerund (verb-এর ing রূপ, noun-এর মতো)। Gerund-এর আগে possessive his বসে।
+5|34|8|বইয়ের মতে child-এর জন্য its। Child মেয়ে হলে her সঠিক। তাই এটি বইয়ের উত্তর হিসেবে নাও।
+5|35|8|One-এর পরে একই person ধরে রাখতে one's বসে। His বসানো ভুল।
+5|36|8|One ... one's মিলিয়ে রাখো। One-এর সঙ্গে his বসালে person মেলে না।
+5|37|8|Each of + বহুবচন noun-এর পর একবচন verb ও pronoun আসে, তাই his। Their বহুবচন।
+5|38|9|Who এখানে subject (সে পাশ করেছে), তাই who। Whom হয় object-এ।
+5|39|4|Who among you = তোমাদের মধ্যে কারা। Whose-এর পরে noun লাগে (whose book)। Who ঠিক।
+5|40|9|Nazrul is our national poet-এর subject Nazrul, তাই who। Whom object-এ বসে।
+5|41|9|Stories জিনিস, তাই whom নয়, that বসে। Whom শুধু মানুষের জন্য।
+5|42|9|Comma-এর পর অতিরিক্ত তথ্যে which বসে। Leap years জিনিস, তাই when নয়।
+6|1|2|Five একটি সংখ্যা, তাই Cardinal numeral adjective। Single মানে একক, এটি সংখ্যাবাচক নয়।
+6|2|2|Third ক্রম বোঝায়, তাই Ordinal numeral adjective। Single সংখ্যার ক্রম নয়।
+6|3|3|Each student-এ each আলাদা আলাদা করে ধরে, তাই Distributive adjective।
+6|4|3|Neither পরে noun report আছে, তাই adjective। Neither একা বসলে pronoun হতো।
+6|5|4|His পরে noun pen নিচ্ছে এবং মালিকানা বোঝাচ্ছে। এটিকে Pronominal adjective (Possessive adjective) বলে।
+6|6|3|Which পরে noun colour আছে এবং প্রশ্ন করছে, তাই Interrogative adjective। Noun না থাকলে pronoun হতো।
+6|7|4|This is his car-এ his পরে noun নিচ্ছে, তাই Possessive adjective। দ্বিতীয় বাক্যে them pronoun।
+6|8|2|Few = অল্প সংখ্যা, অনির্দিষ্ট, তাই Indefinite numeral adjective। Demonstrative হলে this/that হতো।
+6|9|5|Japanese দেশ Japan থেকে তৈরি, তাই Proper adjective।
+6|10|6|সংখ্যা + noun যৌথ adjective হলে noun-এ s হয় না, hyphen বসে। তাই eight-century-old।
+6|11|6|Five-minute call-এ minute একবচন ও hyphen আছে। Five minutes call ভুল।
+6|12|7|School boy-তে school কোন boy তা বলছে, তাই বইয়ের মতে adjective (আসলে noun adjective-এর কাজ করছে)।
+6|13|7|Laptop computer-এ laptop কোন computer তা বলছে। তাই adjective। Adverb কাজকে বর্ণনা করে।
+6|14|7|Mathematics subject-এর নাম, তার শেষে s আছে। তাই mathematics teachers ঠিক। Mathematic ভুল।
+7|1|2|Superlative (the best) থেকে Comparative: better than any other + singular noun। Subject John বদলায়নি।
+7|2|2|Superlative → Positive: No other + singular noun + is as + adjective + as + subject। তাই No other food is as nutritious as milk।
+7|3|3|One of the biggest → Very few + plural noun + are as big as। তাই Very few rivers are as big as the Padma।
+7|4|3|Very few ... as ... as → Comparative: more ... than most other + plural noun। তাই Zaman is more industrious than most other boys।
+7|5|3|One of the oldest → Comparative: older than most other + plural noun। 'any other' বসে না।
+7|6|3|One of the greatest → Very few + plural noun + are as great as। তাই Very few achievements are as great as Metro rail।
+7|7|4|As strong as → not stronger than, subject উল্টে যায়। Salam is not stronger than Kalam।
+7|8|4|He as ferocious as a tiger → A tiger is not more ferocious than he। তুলনার পাত্র subject হয় ও not ব্যবহার হয়।
+7|9|4|A string of pearls was not so bright as her teeth → Her teeth were brighter than a string of pearls। Teeth বহুবচন, তাই were।
+7|10|5|The ... of the country মানে দেশের সবার মধ্যে সর্বোচ্চ, তাই Superlative the most populous। More populous শুধু দুইটির তুলনায় চলে।
+7|11|5|Funny-তে y → i হয়ে funnier। More funny ভুল। Comparative-এর পরে than আছে।
+7|12|5|Costly-তে y → i, তাই costliest। Superlative-এ the বসে (the costliest)।
+7|13|5|Late-এর Superlative latest (সময়ে সবচেয়ে নতুন) বা last (ক্রমে শেষ)। Late-এর আগে e আছে, তাই শুধু st বসেছে।
+7|14|5|Less willing... than = কম ইচ্ছুক। Than আছে, তাই comparative less। Least-এর সঙ্গে than বসে না।
+7|15|8|দুইয়ের মধ্যে একটি বাছা: the + comparative + of the two। তাই the lesser of। The less of ভুল।
+7|16|7|Roads-এর সঙ্গে roads তুলনা, তাই বহুবচন those of Jamalpur। Than Jamalpur রাস্তার সঙ্গে শহরের তুলনা।
+7|17|7|Curriculum একবচন, তাই that of any private school। Those বহুবচন noun-এর জন্য।
+7|18|6|The greater the demand, the higher the price। দুই অংশেই The + comparative বসে। Highest superlative।
+7|19|6|The more electricity you use-এর পরে the + comparative আসে। তাই the higher your bill will be।
+7|20|6|The more ..., the more ... ছকে দুই অংশে একই দিকে বাড়ে। বইয়ের উত্তর the more we liked it (যত দেখলাম তত ভালো লাগল)। Less-ও ব্যাকরণে ঠিক, তাই এটি বইয়ের মতো নাও।
+8|1|6|Down went the royal George-এ down verb went-কে বর্ণনা করছে (কোথায় গেল), তাই adverb। The down train-এ noun train-কে বর্ণনা করে, তাই adjective।
+8|2|2|Happily কীভাবে বাঁচল বলছে, তাই Adverb of manner। Slow-paced music-এ slow-paced noun music-কে বর্ণনা করছে, adjective।
+8|3|3|Fastly বলে কোনো শব্দ নেই। Rapid-এর adverb রূপ rapidly (very rapidly), আর fast একাই adverb।
+8|4|2|Rarely কতবার ঘটে তা বলছে, তাই Adverb of frequency। Quickly কীভাবে সেটি বলে, তাই Manner।
+8|5|2|Treated badly = কীভাবে আচরণ করা হলো, তাই Adverb of manner। Intensifier হলে very/too ধরনের শব্দ হতো।
+8|6|6|He stood first-এ first ক্রম বোঝাচ্ছে (প্রথম জায়গায়), তাই Adverb of order। Manner নয়।
+8|7|6|Use this room most-এ most verb use-কে বর্ণনা করে (কতটা)। তাই adverb।
+8|8|2|Always কতবার চালায় বলছে, তাই Adverb (of frequency)। Quite আলাদা, fast-কে বর্ণনা করে।
+8|9|6|Hurt bad-এ bad verb hurt-কে বর্ণনা করছে, তাই বইয়ের মতে adverb। প্রমিত রূপ badly।
+8|10|3|Motherly (মায়ের মতো) ly থাকলেও adjective। Hardly (প্রায় না) adverb।
+8|11|3|Friendly adjective, তাই smiled-কে বর্ণনা করতে পারে না। তাই in a friendly way (adverb phrase)।
+8|12|5|The reason why-তে why আগের noun reason-কে যুক্ত করেছে। তাই Relative adverb।
+8|13|7|Know-how = know (verb) + how (adverb)। Make-up-ও verb + adverb, তাই বইয়ের উত্তর Know-how।
+8|14|4|Enough adverb well-এর পরে বসে, তাই well enough। Enough well ভুল।
+8|15|4|Enough adjective wealthy-এর পরে বসে, তাই wealthy enough। Enough wealthy ভুল।
+9|1|2|Only after দিয়ে শুরু হলে পরে did Kamal realize-এ inversion হয়। After he had entered ... দিয়ে শুরু করলে inversion আসত না।
+9|2|1|Never দিয়ে শুরু হলে verb আগে বসে: Never before have so many people been out of work। Never have-এর পর subject।
+9|3|2|Not until দিয়ে শুরু হলে পরের অংশে does it begin (do/does + subject + V1)। It begins ভুল।
+9|4|3|So quickly শুরুতে এলে did he run (did + subject + V1)। Would অতীত ঘটনার সঙ্গে মেলে না।
+9|5|1|Rarely শুরুতে, তাই verb আগে: Rarely are frogs spotted (passive)। Frogs spotted have ভুল ক্রম।
+9|6|1|Never শুরুতে, তাই Never have so many women received। Never so many women have ভুল।
+10|1|1|He is hardworking (হ্যাঁ-বোধক) → so + am + I। Be verb is → am, কারণ subject I।
+10|2|3|Relies (present simple) → so does Florida। Does একবচন subject Florida-র সঙ্গে।
+10|3|1|Glass is mineral (হ্যাঁ-বোধক) → so is water। So-এর পরে verb আগে, subject পরে।
+10|4|3|Times have changed (present perfect) → so have I। প্রথম অংশের have-ই আবার বসে।
+10|5|2|Do not like (না-বোধক) → neither do I। I do neither ভুল ক্রম।
+10|6|2|Peter can't go (না-বোধক) → I can't either। Either শেষে বসে। Neither + not দুই না হয়।
+10|7|2|She can't drive (না-বোধক) → neither can her husband। Neither আগে, can তারপর subject।
+10|8|2|Didn't see (না-বোধক) → neither did Tanu। Either did Tanu ভুল, কারণ either বাক্যের শেষে বসে।
+10|9|2|Does not like (না-বোধক) → neither do I। 'I do either' ভুল ক্রম।

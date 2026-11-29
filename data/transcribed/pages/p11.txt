@@ -1,0 +1,63 @@
+17|39||'Genocide' is ___.||a noun
+17|40||The word 'Gravity' is ___.||a noun
+17|43||'It was a cowardly attack on a defenceless man.' Here 'cowardly' is a/an ___.||adjective
+17|44||What part of speech is 'rare'?||Adjective
+17|45||What part of speech is 'massive' in the phrase 'massive diasporas'?||Adjective
+17|46||Which part of speech is the word 'imitative'?||Adjective
+17|47||The word 'Infectious' is ___.||an adjective
+17|48||The word 'Proportionate' is ___.||an adjective
+17|49||The word 'Tariff' is a/an ___.||Noun
+17|50||'Devastating' is an example of ___.||Adjective
+17|51||The economic crisis affected millions of families worldwide. The underlined word is a/an ___.||Adjective
+17|52||'Bitter' শব্দটির Verb হচ্ছে ___.||Embitter
+17|53||The verb form of the word 'deep' is ___.||deepen
+17|54||The verb form of 'danger' is ___.||endanger
+17|55||Which one of the words is a verb?||Democratize|-ize দিয়ে শেষ হওয়া শব্দ সাধারণত verb।
+17|56||The verb form of 'economy' is ___.||economize
+17|59||The word-category of 'Foment' is ___.||verb
+17|60||The word 'Substantiate' is a/an ___.||verb
+17|61||Which of the following words is a verb?|Intellect~Interest|Interest
+17|62||She works hard. What part of speech is the underlined word?||Adverb
+17|63||How fast the boy runs! The underlined word is an ___.||Adverb
+17|64||He is not enjoying this activity. Here 'not' is ___.||an adverb
+17|65||The underlined word 'after' in the sentence 'The guests arrived after we had left for the market' is ___.||a conjunction
+17|66||He is a better worker than I. The underlined word 'better' is ___.||Adjective
+17|67||Look before you leap. The word 'before' used in the sentence is ___.||a conjunction
+17|68||'By the end of the day we were tired but happy.' The underlined word 'but' is ___.||a conjunction
+17|69||Down with the tyrant! Here 'down' is ___.||verb
+17|70||The boy writes well. Here 'well' is a/an ___.||adverb
+17|71||Still waters run deep. এখানে 'Still' শব্দটি ___.||Adjective
+17|72||People like him little. / I have done the work well. / He reached home safely. The underlined words are ___.||Adverb
+17|73||The more you read, the more you learn. Here 'more' is an ___.||adverb
+17|74||He sat behind me, but in front of you. Here 'but' is used as ___.||A conjunction
+17|75||'She was found unhurt.' The underlined word is a/an ___.||adjective
+17|76||He was all alone when I saw him. The underlined word 'all' is ___.||Adverb
+17|77||The noun of 'Predict' is ___.||Prediction
+17|78||Which of the following uses the noun form of 'confront' properly?|The confronting parties are in deep trouble.~The logic of events will lead them to a confrontation with the enemy.|The logic of events will lead them to a confrontation with the enemy.
+17|79||The noun form of the word 'repeat' is ___.||repetition
+17|80||Which is the noun of the word?|Beautify~Beautification|Beautification
+17|81||Verb of the word 'justification' is ___.||justify
+17|82||Noun of 'resume' is ___.||resumption
+17|83||'Refuse' শব্দটির Noun হচ্ছে ___.||Refusal
+17|84||What is the noun form of 'propose'?||Proposal
+17|85||The adverb of 'various' is ___.||Variously
+17|86||The adjective of the word 'independence' is ___.||Independent
+17|87||Which one is the correct noun form of 'equivalent'?||Equivalence
+17|95||The adjective of the word 'authority' is ___.||authoritative
+17|96||What is the adjective form of 'Literature'?||Literary
+17|97||The adjective of 'rigidity' is ___.||rigid
+17|98||What is the adjective of the word 'variance'?||variable
+17|99||Verb of 'vigor' is ___.||invigorate
+17|100||What is the noun form of the word 'retard'?||retardation
+17|101||The verb form of the word 'prison' is ___.||imprison
+17|102||The verb form of the noun 'Origin' is ___.||Originate
+17|103||The adjective of the word 'heart' is ___.||Heartening
+17|104||Noun of the word 'vain' is ___.||Vanity
+17|105||The adverb of 'Increase' is ___.||Increasingly
+17|106||The verb form of the word 'able' is ___.||enable
+17|107||Adjective of 'width' is ___.||wide
+17|108||What is the noun of the verb 'Depart'?||Departure
+17|109||The noun of the word 'Brief' is ___.||Brevity
+17|110||Change the word 'brevity' into adjective.||brief
+17|111||The adjective form of 'technology' is ___.||Technological
+17|112||What is the verb form of the word 'globalization'?||Globalize

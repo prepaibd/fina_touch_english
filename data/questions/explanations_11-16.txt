@@ -1,0 +1,124 @@
+11|1|7|It is no good-এর পরে V-ing বসে। তাই falling এখানে gerund (verb + ing, কাজ noun-এর), এবং এটি 'no good'-এর পরে বসেছে।
+11|2|1|break দুই রকমই হয়: He broke the glass (Transitive, glass = object) এবং The glass broke (Intransitive)। 
+11|3|1|You should dress for cold weather: dress এখানে verb (পোশাক পরা)। dress-এর আগে modal should থাকায় এটি verb।
+11|4|2|is-এর পরের playwright subject Shakespeare-এর পরিচয় দেয়। তাই এটি complement (পূর্ণতাদায়ক শব্দ), object নয়।
+11|5|2|is-এর পরে difficult subject-এর অবস্থা বলছে। তাই এটি complement।
+11|6|1|We make baskets: make-এর পরে object baskets আছে। তাই Transitive।
+11|7|1|Fire burns: burns-এর পরে object নেই, অর্থ নিজে থেকেই পূর্ণ। তাই Intransitive।
+11|8|1|sleeps-এর পরে object নেই; for four hours শুধু সময় বোঝায়। তাই Intransitive।
+11|9|1|sneezed-এর পরে object নেই; loudly ও at the back of the hall adverb/স্থান। তাই Intransitive।
+11|10|1|arrived-এর পরে object নেই; at the classroom door স্থান বোঝায়। তাই Intransitive।
+11|11|1|The door opened: opened-এর পরে object নেই, দরজা নিজেই খুলেছে। তাই Intransitive; automatically adverb।
+11|12|3|বইয়ের উত্তর: 13টি (be, have, do সহ modal মিলিয়ে)। শুধু Primary auxiliary 3টি (be, have, do), বাকিগুলো modal; বই মিলিয়ে ১৩ গোনে।
+11|13|3|Need ও Dare দুটিই Modal এবং Main verb হতে পারে। যেমন need not go (modal), need to go (main verb)।
+11|14|3|need not think: need-এর পরে to নেই এবং negative not সরাসরি বসেছে। তাই need এখানে Modal।
+11|15|2|went mad মানে 'পাগল হয়ে গেল', অর্থাৎ অবস্থা বদলানো। তাই went এখানে Linking verb; mad হলো complement।
+11|16|2|became a politician: became subject-কে পরিচয়ের সাথে যুক্ত করে, কাজ বোঝায় না। তাই Linking verb।
+11|17|4|elected him captain: object him-কে captain পদে বানানো হয়েছে। এটি Factitive verb (object-এর পদ/অবস্থা তৈরি করে)।
+11|18|4|slept a sound sleep: verb sleep এবং object sleep একই গোত্রের। বইয়ের উত্তর Cognate, কারণ দুটি শব্দ একই মূলের।
+11|19|4|help = কাউকে কাজে সাহায্য করে ঘটানো (Causative)। Happen নিজে ঘটে, তাই Causative নয়।
+11|20|4|dreamt a dream: verb ও object দুটিই dream মূল থেকে। তাই dream হলো Cognate object (সমগোত্রীয় কর্ম)।
+11|21|4|raise = rise করানো (cause to rise), অর্থাৎ কিছুকে উঠতে বাধ্য করা। তাই বইয়ের উত্তর Causative verb।
+11|22|4|It is growing dark মানে ধীরে ধীরে অন্ধকার হচ্ছে (পরিবর্তন শুরু)। এটি Inchoative। He is weak শুধু একটি অবস্থা বোঝায়।
+11|23|5|Feel অবস্থা/অনুভূতি, তাই Stative। Laugh একটি কাজ, তাই Dynamic, Stative নয়।
+11|24|2|বইয়ের উত্তর Linking, কারণ called-এর পরে genius subject-এর পরিচয় দিচ্ছে। 
+11|25|6|to have + V3 (to have acted) হলো Perfect infinitive। এটি আগে ঘটে যাওয়া কাজ বোঝায়।
+11|26|6|বাক্যের শুরুতে subject হিসেবে To help বসে; to-এর পরে V1। To helping ভুল।
+11|27|6|take-এর আগের to হলো Infinitive marker (to + V1), preposition নয়। এর পরে take (V1) আছে।
+11|28|6|let-এর পরে to ছাড়া verb বসে। তাই go হলো bare infinitive (to-ছাড়া infinitive); verbal noun নয়।
+11|29|7|advise + object + to V1 হয়। তাই advised me to give up smoking; smoking give up-এর object।
+11|30|6|উদ্দেশ্য বোঝাতে to + V1 বসে: phoned to invite me to the party। বইয়ের বাক্যটি অসম্পূর্ণ ছাপা হয়েছে।
+12|1|1|about-এর পরে going বসেছে। preposition-এর পরের V-ing হলো gerund (noun-এর কাজ করে)।
+12|2|2|carrying শব্দটি Medha-কে বর্ণনা করছে (ফুল হাতে Medha)। এর কাজ adjective-এর মতো, তাই participle।
+12|3|1|started-এর পরে teaching Hamlet হলো object-এর কাজ করছে। এখানে teaching gerund।
+12|4|5|likes-এর পরে V-ing (reading) বসে। to reading ভুল, কারণ to-এর পরে V1 হয়।
+12|5|6|মানুষের অনুভূতি বোঝাতে -ed adjective: satisfied (সন্তুষ্ট)। satisfactory মানে যথেষ্ট ভালো, আর with-এর সাথে satisfied বসে।
+12|6|3|walking stick = হাঁটার জন্য লাঠি। এখানে stick কী কাজে লাগে সেটি বোঝাচ্ছে, তাই gerund (বইয়ের নিয়মে)।
+12|7|3|a sleeping child-এ sleeping শিশুকে বর্ণনা করে, তাই participle। অন্য বাক্যে stop writing-এ writing হলো gerund।
+12|8|2|barking dog: barking কুকুরকে বর্ণনা করছে (adjective-এর কাজ) এবং verb-এর রূপ। তাই participle (verb ও adjective)।
+12|9|2|swimming snake: swimming সাপকে বর্ণনা করছে, সাপটি নিজে সাঁতার কাটছে। তাই participle।
+12|10|2|Riding a horse, he went: riding 'he'-কে বর্ণনা করে (কীভাবে গেল)। তাই participle।
+12|11|6|pressing need = জরুরি প্রয়োজন। pressing এখানে need-কে বর্ণনা করে, তাই verbal adjective (verb থেকে তৈরি adjective)।
+12|12|2|Hearing the noise, the boy woke up: hearing the boy-কে বর্ণনা করে। এটি participle।
+12|13|1|Walking বাক্যের subject-এর কাজ করছে (হাঁটা একটি ব্যায়াম)। তাই gerund।
+12|14|1|fond of-এর পরে playing বসেছে; preposition-এর পরে V-ing = gerund।
+12|15|1|contemplated-এর object হলো marrying his cousin। তাই marrying = gerund।
+12|16|3|falling star: falling star-কে বর্ণনা করে (পড়ন্ত তারা)। তাই এখানে adjective-এর কাজ।
+12|17|2|lost opportunity: lost হলো V3, opportunity-কে বর্ণনা করছে। তাই past participle।
+12|18|6|বইয়ের উত্তর participle: enlightening এখানে Education কেমন তা বলছে। এটি -ing adjective-এর মতো কাজ করে।
+12|19|5|watched the boat floating: কাজ চলমান দেখা বোঝাতে V-ing। floated হলে ঘটনার সমাপ্তি বোঝায়, এখানে মানায় না।
+12|20|2|rolling stone: rolling stone-কে বর্ণনা করে (গড়ানো পাথর)। তাই participle।
+12|21|1|in-এর পরে earning বসেছে। preposition-এর পরে V-ing হলো gerund।
+12|22|4|the launching of the ship: আগে the এবং পরে of আছে। এই গঠন হলে verbal noun।
+12|23|4|the + writing + of = Verbal noun। দ্বিতীয় বাক্যে Writing a good letter-এ the বা of নেই, সেটি gerund।
+13|1|3|swim-swam-swum: Past participle = swum। swam হলো Past form।
+13|2|3|choose-chose-chosen। Past participle হলো chosen।
+13|3|5|yesterday = অতীত, আর বাক্যে object নেই (সে শুয়ে ছিল)। lie-এর Past form lay; laid হলে object লাগত।
+13|4|2|telecast-এর তিন রূপই এক (telecast-telecast-telecast)। তাই will be telecast, telecasted নয়।
+13|5|6|lauded-এর present form হলো laud (প্রশংসা করা)। -ed বাদ দিলে base form পাওয়া যায়।
+13|6|4|lead-led-led। Past participle = led।
+13|7|3|beat-beat-beaten। Past participle = beaten।
+13|8|6|Fed হলো feed-এর past form (feed-fed-fed)। প্রশ্নে base form চাওয়া হয়েছে, তাই feed।
+13|9|5|overflow regular verb, তাই overflowed। overflown ভুল।
+13|10|5|ছবি টাঙানো অর্থে hang-hung-hung। hanged শুধু ফাঁসি দেওয়া অর্থে।
+13|11|4|baby-কে শোয়ানো অর্থে lay (object baby আছে)। usually-র কারণে Present, তাই lays। lies-এর পরে object বসে না।
+13|12|4|slide-slid-slid। Past participle = slid।
+13|13|6|sworn হলো swear-এর V3 (swear-swore-sworn)। তাই present form swear।
+13|14|4|seek-sought-sought। Past participle = sought।
+13|15|4|wring-wrung-wrung। Past form হলো wrung।
+13|16|4|withhold-withheld-withheld। Past form হলো withheld।
+13|17|4|prices নিজে বাড়ছে, কোনো object নেই। তাই rise-এর V3 risen; raised-এর পরে object লাগে।
+13|18|6|sound asleep লোককে জাগানোর অর্থে rouse (wake up) বসে। বইয়ের উত্তর rouse।
+14|1|3|গন্তব্যের দিকে যাওয়া বোঝাতে get to। get to the center = কেন্দ্রে পৌঁছানো।
+14|2|6|দূরত্ব বোঝাতে from: a mile from the river। beyond মানে ওপারে, দূরত্ব মাপতে মানায় না।
+14|3|2|room-এর ভেতরে থাকা বোঝাতে in। spent all day in his room।
+14|4|3|ছাতা মাথার উপরে ধরা হয়েছে, স্পর্শ ছাড়া। তাই over।
+14|5|4|beside = পাশে (beside the door)। besides মানে ছাড়াও, তাই এখানে চলে না।
+14|6|3|across the country = সারা দেশজুড়ে। to the country বললে দেশের দিকে যাওয়া বোঝায়, তাই ভুল।
+14|7|2|মানচিত্রের উপরে খোঁজা বোঝাতে on the map।
+14|8|3|রাস্তা বরাবর দৌড়ানো = along the road। দিক বোঝাতে along বসে।
+14|9|2|নদীর তীর বোঝাতে on the bank। Dhaka is on the bank of Buriganga।
+14|10|6|বই কারো কাছে রেখে যাওয়া = with him। by him হলে তার পাশে রাখা বোঝায়।
+14|11|3|টেবিলের নিচে লুকানো = under the table।
+14|12|7|the-এর পরে up বসেছে, তাই up এখানে noun (on the up = বাড়তির দিকে)। অন্য বাক্যে up adverb বা preposition।
+14|13|7|including-এর পরে skills-এর নাম এসেছে, subject নেই। তাই এটি preposition (সহ)।
+14|14|3|ড্রোন পার্কের উপর দিয়ে উড়েছে, ছুঁয়ে নয়। তাই over।
+14|15|5|fixed expression: not to my taste = আমার পছন্দ নয়। এখানে to বসে।
+14|16|5|দামের আগে at: at such a price। into his bedroom ভুল, বসা বোঝাতে in।
+14|17|5|গতি বোঝাতে at (at forty miles an hour)।
+14|18|2|নির্দিষ্ট স্থান (স্টেশন) বোঝাতে at। in বসালে ভেতরে বোঝাত, তাই এখানে চলে না।
+14|19|1|in an hour = এক ঘণ্টা পরে। with কোনো সময় বোঝায় না।
+14|20|3|ভেঙে টুকরো হয়ে যাওয়া বোঝাতে into pieces। at পরিবর্তন বোঝায় না।
+14|21|1|yesterday একটি শুরুর বিন্দু, তাই since। for-এর পরে সময়ের পরিমাণ বসে (for two days)।
+14|22|5|দামের আগে at (at 50 TK a kg)।
+14|23|4|দুজন (Arif ও Babu)-এর মধ্যে ভাগ, তাই between। among তিন বা বেশির জন্য।
+14|24|2|টাকা সাথে আছে কিনা বোঝাতে on you (পকেটে/সাথে)। in you এ অর্থ দেয় না।
+15|1|1|Coordinating conjunction = FANBOYS (for, and, nor, but, or, yet, so)। তাই so। since হলো subordinating।
+15|2|1|দুটি বিকল্প জোড়ার জন্য or। বইয়ে উত্তর অসম্পূর্ণ ছাপা, or হলো সঠিক শব্দ।
+15|3|4|In contrast to + noun = তুলনায়। In contrast of ভুল, কারণ preposition হলো to।
+15|4|2|I am minor-এ subject-verb আছে, তাই clause শুরু করতে conjunction Since (কারণ) বসে। Being-এর পরে subject বসানো যায় না।
+15|5|4|his presence একটি noun-phrase, clause নয়। তাই কারণ বোঝাতে Because of।
+15|6|4|instead of + V-ing (getting) = সূর্যস্নানের বদলে। in case of মানে ঘটলে, এখানে অর্থ মেলে না।
+15|7|6|even if you feel better = ভালো লাগলেও (কোর্স শেষ করো)। otherwise = নইলে অসুখ ফিরে আসবে।
+15|8|3|দুটি বিপরীত তথ্যের তুলনা (ভয় পায়, কিন্তু হাসে) বোঝাতে whereas। whenever এখানে অর্থ দেয় না।
+15|9|4|all his attempt noun-phrase, clause নয়; তাই Despite (সত্ত্বেও)। Before সময় বোঝায়।
+15|10|7|Bravo! প্রশংসা প্রকাশ করে এমন আবেগসূচক শব্দ। তাই Interjection।
+15|11|7|হঠাৎ বা মৃদু আবেগ প্রকাশ করে Interjection।
+15|12|7|Alas, Heaven, Hurrah আবেগ প্রকাশ করছে, তাই Interjection।
+15|13|7|Approval বা প্রশংসা বোঝায় Bravo!। Alas দুঃখ প্রকাশ করে।
+15|14|3|প্রথম অংশে জনপ্রিয়তা বলে, পরে সাবধানতা। বিপরীত ভাব বোঝাতে Although।
+15|15|2|পানি লবণাক্ত হওয়া পান না করার কারণ। তাই কারণ বোঝাতে Since; Although বিপরীত বোঝায়।
+15|16|5|have not only ... but also জোড়া হিসেবে বসে। দুই অংশে একই ধরনের শব্দ আসে (the features / the efficiency)।
+15|17|6|আগের বাক্যের সাথে নতুন তথ্য যোগ করতে besides, furthermore, also বা in addition বসে। বইয়ে একাধিক উত্তর একসাথে ছাপা হয়েছে।
+16|1|1|immoral = im + moral, তাই prefix আছে। immediate-এর im + mediate কোনো শব্দ নয়, তাই prefix নেই।
+16|2|1|irritable-এর ir + ritable কোনো শব্দ নয়, তাই prefix নেই। irrational = ir + rational।
+16|3|2|non + partisan = nonpartisan। regular-এর opposite হয় irregular, nonregular নয়।
+16|4|4|-ism noun বানায়: hero → heroism। এটি verb বানায় না।
+16|5|5|wisdom + ful শব্দটি নেই; adjective হলো wise। beauty → beautiful ঠিক।
+16|6|5|impress → impressive হয়। commerce-এর adjective commercial, commercive নয়।
+16|7|6|-wards adverb বানায়: homewards, upwards। -ish adjective বানায় (childish)।
+16|8|3|poly- মানে অনেক। polygamy = বহু বিবাহ।
+16|9|3|omni- মানে সব। omnipotent = সর্বশক্তিমান।
+16|10|7|booklet = ছোট বই। -let মানে ছোট (small)।
+16|11|3|fore- মানে আগে। foretell = আগে থেকে বলা, বাক্যের অর্থে মেলে।
+16|12|2|accurate-এর opposite বানাতে in-: inaccurate। un-accurate চলে না।

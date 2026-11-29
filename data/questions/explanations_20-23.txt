@@ -1,0 +1,141 @@
+20|1|8|that-clause দিয়ে বিশ্বাস বোঝালে passive হয়: Subject + was believed to be। ‘was believed to be an honest leader’ সঠিক।
+20|2|2|Passive-এ has been lost আছে। Active-এ Perfect থাকে: has + V3। by me-র me হলো subject I, তাই I have lost my book।
+20|3|7|Passive-এ by-phrase নেই। তাই Active-এ general subject People বসাও: People speak English। is spoken → speak।
+20|4|2|was being helped (Past Continuous) → were helping। by-এর পরের some boys হলো Active-এর subject।
+20|5|1|Object (idle people) এখন subject। don't like → are not liked। do/does ফেলে দাও, be verb + not + V3 বসাও। by us ঠিক।
+20|6|2|is singing (Present Continuous) → is being sung। Object (a song) subject হলো। being ভুলো না।
+20|7|1|Past Indefinite → was/were + V3। The gate singular, তাই was opened by the peon।
+20|8|8|People thought that ... → দুভাবে passive হয়: The despot was thought to be corrupt, অথবা It was thought that the despot was corrupt।
+20|9|7|Nobody হলো negative subject। Passive-এ not যোগ হয়: is not trusted by anybody। by nobody বলা যাবে না।
+20|10|7|has not been lived in = Present Perfect passive। Active-এ negative subject Nobody বসে: Nobody has lived in that house। group verb live in-এর in থাকে।
+20|11|7|People একটি general subject, তাই passive-এ বাদ গেছে। always আগে থাকে: The patriots are always remembered।
+20|12|7|was criticized (Passive) → Active-এ subject দরকার। subject না থাকলে Everybody/People বসে: Everybody criticized her।
+20|13|2|will clean → will be cleaned। Somebody general subject, তাই by-phrase বাদ।
+20|14|7|was burnt to ashes (Passive) → Active-এর subject সাধারণ বুদ্ধিতে Fire। Fire burnt the hut to ashes।
+20|15|1|give up একটি group verb, up থাকে। did not give up → was not given up। by him ঠিক।
+20|16|8|believe that ... → It is believed that ...। এখানে that-clause-এর tense বদলায় না।
+20|17|3|modal (can) থাকলে can + be + V3: can be recited। Object (the poem) subject হলো।
+20|18|7|Passive-এ by-phrase নেই। Active-এ subject One বসাও: One should keep one's promises। one's মনে রেখো।
+20|19|3|must (modal) → must be + V3। must be shut ঠিক। by you বাদ গেছে কারণ you general।
+20|20|3|may be helped (modal passive) → Active: may help। by-এর পরের Even a little mouse subject হলো।
+20|21|2|is going to open → is going to be opened। be বসাতে ভুলো না।
+20|22|3|have to admit → has to be admitted। Object this হলো singular subject, তাই has।
+20|23|8|decided to sell (infinitive) → It was decided by him to sell the house। Object হিসেবে it আগে বসে।
+20|24|8|‘It is impossible to do this’ → ‘This is impossible to be done’ (বইয়ের উত্তর)। Object this subject হয়ে গেছে।
+20|25|1|Object (the beauty of the girl) subject হলো, subject (he) object (him) হলো। বইয়ের উত্তর The beauty of the girl marvelled him।
+20|26|5|pleased-এর পরে preposition with বসে, by নয়। We were pleased with him।
+20|27|8|play on একটি group verb। Passive-এ on থেকে যায়: The flute was played on by her।
+20|28|5|know-এর passive: is known to। by নয়, to বসে।
+20|29|7|Passive: is known to me ... was done by him → Active: I know how he did it। by-এর পরের he subject।
+20|30|6|Yes/No প্রশ্ন Do you know them? → Are they known to you? auxiliary Are আগে। known-এর পরে to।
+20|31|6|না-বোধক প্রশ্ন: Didn't she know anything? → nothing দিয়ে Was nothing ... known to her? anything এর জায়গায় nothing।
+20|32|6|Who subject হলে passive-এ By whom। প্রশ্নের order: By whom + auxiliary + object (you) + V3।
+20|33|5|Who opened → By whom was the door opened? who ছিল subject, তাই by whom।
+20|34|5|Who did the work → By whom was the work done? done = do-এর V3।
+20|35|6|Whom do you want? Whom = object, তাই passive-এ subject Who। Who is wanted by you?
+20|36|6|By whom ... killed (Passive) → Active-এ Who subject: Who killed this bird?
+20|37|6|Wh-প্রশ্ন: Where + will + object (holidays) + be + V3 + by you। will be spent।
+20|38|6|are doing (Present Continuous) → is being done। Why আগে থাকে।
+20|39|6|can (modal) → can be done। How আগে থাকে।
+20|40|5|Who has broken → By whom has this jug been broken? Present Perfect: has been + V3।
+20|41|5|Who will do → By whom will the work be done? will + be + V3।
+20|42|4|Let him do it → Let it be done by him। Let + object + be + V3।
+20|43|4|Let her sing a song → Let a song be sung by her। sing-এর V3 হলো sung।
+20|44|4|Take care of → Let + object + be + V3। group verb take care of থেকে যায়: Let your health be taken care of।
+20|45|4|Please grant me ... → Let me be granted two days leave। Please বাদ, Let ব্যবহার।
+20|46|4|You are requested not to smoke = অনুরোধ। Active imperative: Please do not smoke।
+20|47|4|Do not close → না-বোধক imperative: Let not the door be closed।
+21|1|2|Reporting verb said (Past)। took → had taken। I → she, me → her। that বসেছে।
+21|2|2|Past Indefinite (taught) → Past Perfect (had taught)। I → she।
+21|3|5|Yes/No প্রশ্ন (Do you know me?) → inquired whether। know → knew। me → him।
+21|4|5|Yes/No প্রশ্ন → asked + whether। know → knew। said to Robin → asked Robin।
+21|5|7|Oh! How ...! = বিস্ময়। exclaimed with wonder + that। is → was।
+21|6|5|প্রথম অংশ: Are you ill? → asked me if I was ill। No → replied that I was not।
+21|7|5|Wh-প্রশ্ন, তাই how long থাকে। will → would। you → I।
+21|8|5|Yes/No প্রশ্ন → asked me if। Are you → I was।
+21|9|2|has been working → had been working। I → he। since 9 am একই থাকে।
+21|10|2|must → had to (Reporting verb Past)। I → she।
+21|11|3|Indirect → Direct। would → will, the following day → tomorrow, he → I।
+21|12|4|said to me → told me। you → I (reporting-এর subject)। are → was।
+21|13|2|don't → didn't। you → him (object)। said that বসেছে।
+21|14|7|Thanks বলা = thanked। Direct-এর শব্দ নয়, ক্রিয়া বদলে যায়: thanked his friends।
+21|15|7|Good morning = শুভেচ্ছা। wished + good morning + to + noun।
+21|16|6|had better = উপদেশ, তাই advised ... to + V1। (বইয়ে him আছে; আসলে যাকে বলা হয়েছে সে me/him হতে পারে।)
+21|17|5|Wh-প্রশ্ন: why থাকে। have beaten → had beaten। my → his। demanded of me = কৈফিয়ত চাওয়া।
+21|18|7|Goodbye বলা = bade + noun + goodbye।
+21|19|7|Farewell → bade farewell to + noun।
+21|20|8|Conditional: could একই থাকে। tried → had tried। I → he।
+21|21|5|Yes/No প্রশ্ন → asked whether। mind → minded। opening-এর আগে possessive (her)।
+21|22|5|Wh-প্রশ্ন, তাই why থাকে। are working → was working। you (যাকে বলা হয়েছে) → he।
+21|23|6|Do not neglect (না-বোধক আদেশ) → advised ... not to neglect। your → their।
+21|24|5|Yes/No প্রশ্ন → asked me if। speak → spoke। you → I।
+21|25|7|You are a fool = গালি বা নামকরণ। called me a fool।
+21|26|2|said to me → told me। know → knew। killed → had killed। I → he।
+21|27|2|died → had died। Reporting verb Past।
+21|28|2|Past Indefinite got → চলতে পারে। lost (Past Perfect) থাকে: had lost। Laila said that ... বসে।
+22|1|6|has been using = has been + V-ing। এটি Present Perfect Continuous। for the last five years মেয়াদ বোঝায়।
+22|2|6|has gone = has + V3। Present Perfect।
+22|3|6|am trying = am + V-ing। এখন চলছে, তাই Present Continuous।
+22|4|6|has been raining = has been + V-ing। Present Perfect Continuous।
+22|5|6|have + V3 (had) = Present Perfect। shall have = Future Perfect।
+22|6|6|They are gossiping = are + V-ing, Present Continuous। Walking হলো gerund (noun)।
+22|7|6|had been studying = had been + V-ing। Past Perfect Continuous।
+22|8|6|was raining = was + V-ing। Past Continuous।
+22|9|6|were working = were + V-ing। Past Continuous।
+22|10|3|had died = had + V3, Past Perfect। doctor আসার আগে মৃত্যু হয়েছে, তাই আগের কাজ।
+22|11|1|last week = অতীত সময়। তাই Past Indefinite: happened। happen-এর কর্ম নেই, তাই was happened ভুল।
+22|12|6|will be starting = will be + V-ing। Future Continuous।
+22|13|6|will have studied = will have + V3। Future Perfect।
+22|14|6|will be leaving = will be + V-ing। Future Continuous।
+22|15|8|tomorrow = ভবিষ্যৎ, তাই will। would অতীতের ভাব দেয়। (শিক্ষকের সাথে I and he-এর shall/will মিলিয়ে নাও।)
+22|16|6|will have known = will have + V3। Future Perfect।
+22|17|5|By next month = ভবিষ্যৎ। will have + V3। has worked Present Perfect, ভুল।
+22|18|5|By this time next month = ভবিষ্যৎ। will have + V3: will have resigned। would have অতীতের জন্য।
+22|19|8|Parcel নিজে deliver করে না, তাই passive: will be delivered।
+22|20|1|yesterday = অতীত। প্রশ্নে Did you practice।
+22|21|8|It's time + Subject + Past Indefinite। তাই took।
+23|1|4|This is the second time + Present Perfect। has happened।
+23|2|4|এখন আর ঢাকায় থাকে না (Now he lives in Rangpur)। শেষ হওয়া কাজ Past Indefinite: lived।
+23|3|1|He said (Past) → had come। previous day বলছে আগের দিনের কথা, তাই Past Perfect।
+23|4|1|said (Past) → would। will Present/Future-এর জন্য।
+23|5|1|looking for (Present) → who can। Present-এ can ঠিক।
+23|6|1|A reward has been announced (Present Perfect) → who have worked। employees বহুবচন, তাই have।
+23|7|3|Search past, পালানো আরও আগে → had escaped।
+23|8|4|It was the first time (Past) → had read। Past Perfect।
+23|9|9|not only ... but also দুটি verb একই tense: broke, dislocated। breaks/dislocate মিলছে না।
+23|10|9|অতীতে (1960s) থাকত, এখন থাকে না: used to live। অতীতের অভ্যাস বা অবস্থা বোঝাতে used to।
+23|11|4|in 1994 = নির্দিষ্ট অতীত: came। since then = এখনো চলছে: have been living।
+23|12|9|do-support বসাতে হয়: does not have to। has not to ভুল। দ্বিতীয় অংশে does = সবসময় করে।
+23|13|5|শিক্ষক ঢোকার সময় সে পড়ছিল: was studying। Past Continuous।
+23|14|5|dinner চলার মাঝে ফোন করলো। short action: phoned। while-এর পর were having।
+23|15|5|while-এর পরে এখন চলছে এমন কাজ: is sleeping। asleep একা বসলে verb থাকে না।
+23|16|3|Lecture আগে শুরু হয়েছে, Rupak পরে ঢুকেছে: had already begun।
+23|17|5|চলমান কাজ was working। হঠাৎ ঘটলো: bit। bite-এর Past = bit।
+23|18|6|when-এর পরে ভবিষ্যৎ বোঝালেও Present: comes। will explain মূল অংশে।
+23|19|1|came (Past) → stood up। দুটি কাজ একই tense।
+23|20|5|একই subject (he), তাই while cleaning। while he is cleaning ভুল (is Present)।
+23|21|3|as soon as I heard = দুটি কাজ একসাথে, Past Indefinite। opened ও heard দুটোই Past।
+23|22|3|As soon as I came in, she entered = Past Indefinite। দুই কাজ প্রায় একসাথে।
+23|23|7|No sooner + had + subject + V3 ... than।
+23|24|7|No sooner ... than। then ভুল।
+23|25|7|Hardly had ... when। than বসে No sooner-এর সাথে।
+23|26|6|before he comes (Present) → মূল অংশে shall have finished (Future Perfect)।
+23|27|3|had written আগের কাজ। before-এর পরে Past Indefinite: retired।
+23|28|3|after-এর পরে আগের কাজ: had left। told পরের কাজ।
+23|29|3|Before you entered (Past) → উচিত ছিল কিন্তু করোনি: should have sought।
+23|30|3|বাবা-মা আসার আগেই শেষ: had finished (Past Perfect)।
+23|31|3|after-এর পরে Past Perfect: had finished। তারপর started।
+23|32|6|before the sun sets (ভবিষ্যৎ) → Present Indefinite: sets।
+23|33|6|before we reach (Present) → মূল অংশে will have left (Future Perfect)।
+23|34|8|lest-এর পরে should + V1। should fall down ঠিক।
+23|35|8|as if-এর পরে কাল্পনিক ভাব, তাই were। is বসে না।
+23|36|4|ever since read (Past) → Present Perfect: have hoped।
+23|37|4|It was long since ... (বইয়ের উত্তর) → had not received। বাক্যটি সহজ বাংলা নয়, কিন্তু Past Perfect ধরো।
+23|38|8|lest = পাছে। unless = যদি না, অর্থ মেলে না। lest he should be caught।
+23|39|1|said (Past) → would। will বসে না।
+23|40|4|already থাকায় Present Perfect: has finished। informs Present, তাই finished (Past) বসে না।
+23|41|1|ashamed of what he had done। আগের কাজ Past Perfect।
+23|42|8|as though-এর পরে অতীত কাল্পনিক ভাব: had known।
+23|43|3|stole ও walked out দুটোই Past Indefinite। as if they hadn’t done anything = যেন কিছুই করেনি।
+23|44|8|so that = যাতে। because = কারণ, এখানে লক্ষ্য বোঝাচ্ছে।
+23|45|8|so that we can win = যাতে আমরা জিততে পারি। that একা বসে না।

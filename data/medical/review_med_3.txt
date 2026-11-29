@@ -1,0 +1,19 @@
+# topic|idx|reason
+40|1|beyond my ability বনাম beyond my power: দুটোই চলতে পারে
+40|8|very much grateful অস্বাভাবিক; much obliged বা very grateful বেশি standard
+40|9|চিহ্নিত 'have to require to work' ইংরেজি হিসেবে অস্বাভাবিক; ভালো উত্তর হতো 'have to work hard... to become'
+40|25|উত্তর -1; সঠিক রূপ 'All is well that ends well' options-এ নেই; A সবচেয়ে কাছের
+40|35|মূল ডেটায় দুটি উত্তর (0 ও 1)
+40|47|চিহ্নিত D 'in the map'; B 'on the map' বেশি শুদ্ধ
+40|53|চিহ্নিত 'had fallen' ভুল; 'have fallen' (B) শুদ্ধ
+40|61|No man / No one / Nobody সবই সম্ভব; No man চিহ্নিত
+40|64|A ও C হুবহু একই option
+40|69|মূল ডেটায় দুটি উত্তর (2 ও 3)
+40|76|very much grateful debatable (40|8 এর মতো)
+40|77|'I wish I had the wings of a bird!' (A) ও Had I... দুটোই গ্রহণযোগ্য
+45|11|B ও D দুটোই কাছাকাছি অর্থ
+45|20|'cold feet' হওয়ার কথা; options-এ 'Cold feel' ছাপার ভুল
+45|23|'twinkling of an eye = eventually' ভুল; আসলে চোখের পলকে
+45|28|'By the short hairs' অর্থ সাধারণত পুরো নিয়ন্ত্রণে; চিহ্নিত অর্থ সন্দেহজনক
+45|19|প্রশ্নে 'Food' ছাপার ভুল (Foot)
+48|5|philologist = ভাষাতত্ত্ববিদ; 'learner of language' ঠিক সংজ্ঞা নয়

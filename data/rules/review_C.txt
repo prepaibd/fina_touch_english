@@ -1,0 +1,15 @@
+# Batch C (topics 17-19): debatable book answers
+17|69|Down with the tyrant! - down is normally an adverb (exclamatory), book says verb
+17|82|Resume noun: resumption is for the act of resuming; resume (CV) is also a noun
+17|98|Variance -> variable is loose; variant/variational also possible
+17|103|Heart -> Heartening is debatable; hearty/heartfelt/hearted are more usual
+17|61|Interest and Intellect: Interest is both noun and verb, option wording ambiguous
+17|88|rotationally is rare but matches past paper answer
+19|4|So let freedom ring - optative/imperative mix; book says Imperative
+19|21|Complex form changes meaning slightly (although vs after)
+19|38|Move and die -> By moving, you will die is a loose transformation
+19|39|Move or die -> In case of failure to move, you will die: loose
+19|46|Duplicate of 19|31 (same question)
+19|60|Duplicate of 19|53 (same question)
+17|26|Duplicate of 17|25 (same question)
+19|70|May...win -> I wish that could win: could/would/might all possible

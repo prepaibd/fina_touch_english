@@ -1,0 +1,25 @@
+47|7||"A stitch in time saves nine" means:||timely action
+47|8||"No news is good news" means:||It is likely that nothing bad has happened
+47|9||"The early bird catches the worm" means:||Prompt persons often secure advantages over tardy ones
+47|10||'Familiarity breeds contempt.' এর বাংলা কী?||অতি মাখামাখি করলে মান থাকে না।
+47|11||প্রয়োজন কোন আইন মানে না। (Translate into English)||Necessity knows no law.
+47|12||'To count the chickens before they are hatched' এর বাংলা প্রবাদ কী?||গাছে কাঁঠাল গোঁফে তেল।
+47|13||'Better an empty house than a bad tenant' এর বাংলা প্রবাদ কী?||দুষ্ট গরুর চেয়ে শূন্য গোয়াল ভাল।
+47|14||'A bolt from the blue' এর বাংলা প্রবাদ কী?||বিনা মেঘে বজ্রপাত।
+47|15||'লেবু কচলালে তেতো হয়' (Translate into English)||A jest is driven hard, loses its point.
+47|16||চুন খেয়ে গাল পোড়ে, দই দেখলে ভয় করে। (Translate into English)||A scalded dog fears cold water.
+47|17||"A beggar must not be a chooser" এর বাংলা কী?||ভিক্ষার চাল কাঁড়া আর আকাঁড়া।
+47|18||As you sow, so will you reap. এর বাংলা কী?||যেমন কর্ম, তেমন ফল।
+47|19||অসময়ের বন্ধুই প্রকৃত বন্ধু। (Translate into English)||A friend in need is a friend indeed.
+47|20||"উলুবনে মুক্তা ছড়িও না" (Translate into English)||Do not cast pearls before swine.
+47|21||"Empty vessels sound much" এর সাথে মিলে যাওয়া প্রবাদ কোনটি?||Barking dogs seldom bite.
+47|22||"লোভে পাপ, পাপে মৃত্যু" এর ইংরেজি অনুবাদ কোনটি?||Greed leads to sin and to death.
+47|23||'Hit while the iron is hot.' এর বাংলা কী?||কোপ বুঝে কোপ মারো।
+47|24||'Killing two birds with one stone' এর বাংলা কী?||রথ দেখা ও কলা বেচা।
+47|25||কিছু করার আগে ভালো করে ভেবে নাও। (Translate into English)||Look before you leap.
+47|26||'দশের লাঠি একের বোঝা' ইংরেজিতে কী হবে?||Many a little makes a mickle.
+47|27||'Nero fiddles while Rome burns' এর বাংলা কী?||কারও পৌষ মাস, কারও সর্বনাশ।
+47|28||Prevention is better than ___.||cure
+47|29||'তিলকে তাল করা' (Translate into English)||To make a mountain out of a mole hill.
+47|30||The saying 'Every cloud has its silver lining' means:||every difficult situation has a more hopeful aspect though not apparent at the beginning
+47|31||The correct translation of the sentence: অহংকার পতনের মূল।||Pride goes before a fall.

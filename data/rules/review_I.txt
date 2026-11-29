@@ -1,0 +1,20 @@
+# Topic 43 review flags (book answer used in explanation)
+43|33|Bangla meaning 'নিষ্ঠুর' for Cynical is wrong (cynical = distrustful); answer Gullible is fine
+43|37|Congenial given as 'সহজাত' (wrong; means friendly/agreeable); antonym Hostile ok
+43|44|Deceive antonym 'Advise' is weak; true opposite would be 'be honest'
+43|59|Deteriorate synonym 'Aggravate' debatable (Ameliorate is the antonym)
+43|72|Ecstasy: Delight and Bliss both valid synonyms
+43|77|Harbinger antonym 'Follower' debatable
+43|78|Grievance antonym 'Happiness' loose; Peace also plausible
+43|87|Hallucinate synonym 'Daydream' loose (hallucinate = see things not there)
+43|88|Grotesque antonym 'Congruous' debatable (Beautiful/Normal better)
+43|91|Laud antonym 'Abhor' loose; Condemn/Criticise better (Adore is synonym-like)
+43|104|Juvenile = Inexperienced loose (youthful/immature)
+43|124|Omnipotent synonym 'Supreme' loose (all-powerful)
+43|136|Narcissism = Selfishness loose (self-admiration)
+43|144|Revenge antonym 'Grace' debatable (forgiveness)
+43|150|Remonstrate = protest; 'Censure' loose
+43|158|Synergy = Alliance loose
+43|179|Subterfuge: Cunning and Trickery both near
+43|195|Withdraw antonym 'Impose' debatable (Deposit/Advance better)
+43|65|Impromptu vs Improvise both near Extempore (adj vs verb)

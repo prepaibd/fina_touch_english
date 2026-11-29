@@ -1,0 +1,128 @@
+30|1|2|love-এর পরে reading আছে, তাই and-এর পরের অংশও V-ing হবে: playing football। play ভুল, কারণ reading-এর সাথে গঠন মেলে না।
+30|2|4|riding a bicycle (V-ing) এর সাথে তুলনায় Driving a car (V-ing) মেলে। \"when one drives a car\" একটি clause, তাই গঠন মেলে না।
+30|3|2|fond of-এর পরে V-ing, তাই reading, playing ও listening সব সমান। listen to music ভুল, কারণ এটি V-ing নয়।
+30|4|4|To answer (to-verb) এর সাথে than-এর পরে to finish (to-verb) বসে। finishing দিলে দুই পাশ আলাদা গঠনের হয়ে যায়।
+30|5|3|go shopping এবং do something দুটোই সাধারণ verb-রূপ, তাই or-এর দুই পাশ মেলে। \"doing\" দিলে গঠন ভেঙে যায়।
+30|6|2|missed-এর পরে V-ing বসে: seeing ও having দুটোই V-ing। \"to see\" ভুল, কারণ miss-এর পরে to-verb হয় না।
+30|7|5|alive (adjective) এর সাথে and দিয়ে আরেকটি adjective বসবে: appealing। দুই পাশ একই ধরনের শব্দ হতে হবে।
+30|8|3|will wash-এর পরের সব verb একই রূপে (V1) থাকে: iron, prepare, dust। dusting দিলে সমান গঠন ভেঙে যায়।
+30|9|1|\"is not\" এর সাথে মেলাতে দ্বিতীয় অংশে running দরকার: is not running and does not intend to run। প্রথম বাক্যে running না থাকায় অসম্পূর্ণ।
+30|10|2|enjoys-এর পরে V-ing: hunting, socializing, reading। to hunt ও to read মেলানো ভুল, কারণ লিস্ট সমান গঠনে থাকে না।
+31|1|1|await-এর মধ্যেই \"অপেক্ষা করা\" আছে, তাই সরাসরি object (your decision) বসে। \"I wait your decision\" ভুল, কারণ wait-এর পরে for লাগে।
+31|2|1|resemble সরাসরি object নেয়, তাই preposition বসে না: resembles his father। \"resembles to\" ভুল।
+31|3|4|paint-এর পরে রঙ (green) সরাসরি বসে, preposition লাগে না। by বসে কর্তার আগে, রঙের আগে নয়।
+31|4|3|be aware of + noun/clause, তাই aware of where। \"aware that where\" ভুল, কারণ দুটি যোগসূত্র একসাথে বসে না।
+31|5|2|abroad নিজেই \"বিদেশে\" বোঝায়, তাই go abroad। আগে for বা to বসে না।
+31|6|3|resemblance-এর পরে to বসে (resemblance to)। with ভুল, কারণ noun-এর নিজস্ব preposition মুখস্থ করতে হয়।
+31|7|5|repeat মানেই \"আবার করা\", তাই again বাহুল্য (একই অর্থ দুইবার)। Repeat it ঠিক।
+31|8|5|fact মানেই সত্য, তাই true বলা বাহুল্য। This is a fact ঠিক।
+32|1|1|finishing my degree-র কর্তা আমি (I), তাই কমার পরে I থাকতে হবে। \"My education will be employed\" ভুল, কারণ education ডিগ্রি শেষ করে না।
+32|2|5|who lives in New York আন্টির পরিচয় দেয়, কিন্তু holidays-এর ঠিক পাশে বসেছে। modifier তার noun-এর পাশে না থাকায় এটি Misplaced Modifier। অন্য বাক্যটি ঠিক।
+32|3|3|বই-এর চিহ্নিত উত্তর প্রথমটি। তবে নিয়ম অনুযায়ী Flying-এর কর্তা he, তাই \"he grabbed the papers\" ঠিক গঠন। এই প্রশ্নটি পর্যালোচনার জন্য আলাদা করা হয়েছে।
+32|4|4|While going-এর কর্তা I, তাই পরে I was bitten বসে। \"the dog bit me\" ভুল, কারণ dog going করছে না।
+32|5|6|golden ribbons crest-এর সাথে আছে, তাই crest-এর ঠিক পরে with golden ribbons বসেছে। প্রথম বাক্যে Having crossed-এর কর্তা a car হতে পারে না, তাই সেটি dangling।
+32|6|2|Having finished-এর কর্তা I, তাই কমার পরে I। \"Relieved of your responsibilities, your home...\" ভুল, কারণ home relieved হয় না।
+32|7|1|After seeing-এর কর্তা people (লোকজন), তাই কমার পরে many people। \"the book\" সিনেমা দেখে না, তাই ভুল।
+33|1|1|Do you know-এর পরে wh-word + subject + verb: when the results will be published। \"will the results publish\" ভুল, কারণ প্রশ্নের ক্রম আছে।
+33|2|1|Do you know-এর পরে embedded গঠন: when DU was founded। শুধু \"founded\" দিলে subject নেই।
+33|3|2|Nobody knows-এর পরে statement-এর ক্রম: why the match was postponed। \"was the match\" ভুল, কারণ verb আগে আসেনি।
+33|4|2|asked me-এর পরে who my friend was (subject my friend আগে, verb was পরে)। \"who was my friend\" সরাসরি প্রশ্নের ক্রম, তাই ভুল।
+33|5|2|I've no idea-এর পরে how she will do it। \"how will she do it\" ভুল, কারণ প্রশ্নের ক্রম থেকে গেছে।
+33|6|3|Tell me why you have done this। এখানে auxiliary have, subject you-এর পরে বসে। \"why have you\" ভুল, কারণ Tell me-এর পরে embedded গঠন।
+34|1|1|ছবি ঝোলানো হলে hung (hang-hung-hung)। hanged শুধু ফাঁসি দেওয়া বোঝায়।
+34|2|7|resemble সরাসরি object নেয়: resembles his father। \"resembles with\" ভুল, কারণ preposition লাগে না।
+34|3|1|lose = হারানো (verb)। loose = ঢিলা (adjective), তাই এখানে বসে না।
+34|4|3|economic situation = অর্থনৈতিক অবস্থা। economical মানে সাশ্রয়ী, তাই এখানে বসে না।
+34|5|2|references উদ্ধৃত করা = cite। site মানে স্থান, তাই ভুল।
+34|6|3|illicit = অবৈধ, তাই illicit drugs = অবৈধ মাদক। elicit মানে বের করে আনা।
+34|7|6|বই-এ option নেই। quite tired = বেশ ক্লান্ত। quiet মানে শান্ত, তাই tired-এর আগে অর্থ মেলে না।
+34|8|1|পেন ধার দিলে lend (lent)। sold মানে বিক্রি করা, যা অর্থে মেলে না।
+34|9|2|story-র নীতিকথা = moral। morale মানে মনোবল, তাই এখানে ভুল।
+34|10|2|research library-তে প্রবেশাধিকার = access। excess মানে বাড়াবাড়ি।
+34|11|5|গাছের পাশে = beside the tree। aside মানে একদিকে সরিয়ে, তাই এখানে চলে না।
+34|12|6|কিছুটা সময় কাটানো বোঝাতে দুটি আলাদা শব্দ: some time। sometimes মানে মাঝে মাঝে।
+34|13|4|penicillin আগে থেকেই ছিল, ফ্লেমিং খুঁজে পেয়েছেন, তাই discovered। invented বসে নতুন বানালে।
+35|1|1|furniture uncountable noun, তাই -s বা some furnitures ভুল। I do not need furniture ঠিক।
+35|2|1|advice uncountable, তাই advices হয় না। \"very better\" ভুল, কারণ better-এর আগে very বসে না।
+35|3|1|work uncountable, তাই works বা many works ভুল। a lot of work ঠিক।
+35|4|9|I am to blame ঠিক। \"It is me who am\" ভুল, কারণ আনুষ্ঠানিক গঠনে It is I who am বসে।
+35|5|3|Do you know-এর পরে statement-এর ক্রম: whom the house belongs to। \"whom does the house\" ভুল।
+35|6|3|সরাসরি প্রশ্নে preposition আগে এলে To whom does the book belong? সঠিক। \"Whom does the book belong?\" ভুল, কারণ to বাদ পড়েছে।
+35|7|9|দুজনের মধ্যে পারস্পরিক সম্পর্কে each other। one another তিন বা তার বেশি জনের জন্য।
+35|8|4|avail oneself of ঠিক গঠন (I shall avail myself of)। \"pride of\" ভুল, কারণ pride oneself on বা proud of হয়।
+35|9|2|Neither of + বহুবচন noun-এর পরে singular verb: leads। roads দেখে lead ভুল।
+35|10|2|One of + বহুবচন noun + singular verb: One of my friends is। \"my friend\" ভুল।
+35|11|6|unique-এর degree নেই, তাই most unique ভুল। a unique case ঠিক।
+35|12|10|pulse examine করা যায়। found my pulse-এর মানে হয় না। (বই অনুযায়ী উত্তর: examined।)
+35|13|6|too ... to = এত ... যে পারে না। too clever to miss the point ঠিক। so clever to ভুল।
+35|14|6|too difficult to understand বই অনুযায়ী। (এখানে \"not so difficult to understand\"-ও চলে; পর্যালোচনায় তোলা হয়েছে।)
+35|15|5|পৃষ্ঠা খুলতে Open at page 10 (বই অনুযায়ী)। \"Open page 10\" নয়।
+35|16|5|detrimental to ঠিক, for নয়। তাই এটি ভুল বাক্য। প্রথমটি ঠিক: Neither you nor I am (পরের subject-এর সাথে verb)।
+35|17|5|in detail একটি নির্দিষ্ট জোড়া (বিস্তারিতভাবে)। \"the vegetable\" কোন সবজি তা অস্পষ্ট, তাই অন্য বাক্যটি ধরা হয়নি।
+35|18|4|discuss সরাসরি object নেয়, about লাগে না। He has resigned his post ঠিক।
+35|19|2|All that glitters-এ All মানে everything, তাই singular is। are ভুল।
+35|20|6|better নিজেই comparative, তাই cooperatively বাহুল্য। He is better today ঠিক।
+35|21|6|better নিজেই comparative, তাই more better ভুল (double comparative)।
+35|22|7|insist-এর পরে that + subject + base form: she come। comes ভুল।
+35|23|5|জীবনে সাফল্য = prosper in life। at life ভুল।
+35|24|8|taste linking verb, তাই পরে adjective (bad) বসে। smelled badly ভুল, কারণ smell-এর পরে adjective লাগে।
+35|25|8|adverb fluently verb-এর পরে বসে। \"walks rarely his dog\" ভুল, কারণ verb ও object-এর মাঝে adverb বসে না।
+35|26|10|for + সময়ের পরিমাণ: for a long time। \"long since\" এখানে চলে না।
+35|27|7|forbid + object + to-verb: forbade him to go। \"forbade him from\" ভুল।
+35|28|2|Man একবচন, তাই verb-এ -s: proposes ও disposes। propose, dispose ভুল।
+35|29|10|neither ... nor-এর পরে সমান অংশ: neither mangoes nor bananas। verb-এর আগে neither বসালে অসমান হয়।
+35|30|10|until নিজেই না-বোধক, তাই পরে not বসে না। Try heart and soul ঠিক (প্রাণপণে)।
+35|31|5|পরে noun phrase (her good work) আছে, তাই because of। because-এর পরে clause লাগে।
+35|32|3|জন্মানো passive, তাই Where were you born? (past)। are born ভুল।
+35|33|11|নদীর নামের আগে the: The Ganges। Bay of Bengal-এর আগেও the লাগে (the Bay of Bengal), তাই দ্বিতীয়টি ভুল।
+35|34|9|একই ব্যক্তির কথা চললে pronoun মিলিয়ে রাখো: he will go, I will stay। \"I would go\" ভুল, কারণ কর্তা বদলে গেছে।
+35|35|7|did-এর পরে V1 বসে, V3 নয়। Yesterday-এর সাথে simple past went ঠিক।
+35|36|5|result in/from হয়, for নয়। তাই resulted for ভুল। অন্যটি ঠিক: arguing with।
+35|37|3|সরাসরি প্রশ্নে auxiliary আগে: Why have you done this? \"Why you have\" ভুল।
+35|38|10|রোগী হিসেবে in hospital (a ছাড়া)। সময়ের জন্য for six weeks। \"during six weeks\" ভুল।
+35|39|5|হাঁটতে যাওয়া = go for a walk। to a walk ভুল।
+35|40|8|almost whole fish-এর ঠিক আগে বসলে অর্থ ঠিক: প্রায় পুরো মাছ। \"almost ate\" মানে প্রায় খেয়েছিল (খায়নি), তাই অর্থ বদলে যায়।
+35|41|9|which নিজেই relative pronoun, তাই that which একসাথে ভুল। The shirt which he bought ঠিক।
+35|42|2|police সবসময় বহুবচন, তাই were। was ভুল।
+35|43|9|Let-এর পরে object form আসে: Let you and him। \"Let he\" ভুল।
+35|44|3|Yes/No প্রশ্ন embedded হলে if বসে: asked if he had passed। \"asked Javed had he\" ভুল।
+35|45|9|বহুবচন parents-এর possessive: parents' home। parent's মানে একজন অভিভাবক।
+35|46|5|committed to + V-ing। committed in ভুল।
+35|47|10|error of judgment একটি চালু প্রয়োগ। \"mistake of judgment\" চলে না।
+35|48|10|নতুন নীতি গ্রহণ = adopted। adapt মানে খাপ খাওয়ানো। এছাড়া a new, an new ভুল।
+35|49|10|cast-এর তিন রূপ একই (cast, cast, cast)। casted ভুল।
+35|50|7|চলমান কাজে How long ... have you been wearing। \"are you wearing\" ভুল, কারণ কতদিন ধরে বোঝাতে present perfect continuous লাগে।
+35|51|10|দাম বাড়ছে = rising (নিজে বাড়ে)। raising-এর পরে object লাগে, তাই ভুল।
+35|52|7|know stative verb, তাই continuous হয় না। I have known him ঠিক।
+35|53|5|তিন বা তার বেশির মধ্যে among। between দুজনের মধ্যে।
+35|54|2|as well as-এর আগের subject Fame, তাই singular was। fortune দেখে were ভুল।
+35|55|5|senior to। \"senior from\" ভুল, কারণ senior/junior-এর পরে to বসে।
+35|56|2|roads বহুবচন, তাই are। তুলনায় those of Khulna (roads of Khulna) দরকার। \"Dhaka is wider than Khulna\" ভুল।
+35|57|7|stop + V-ing = কাজ বন্ধ করা: stopped blowing। \"to blows\" ভুল।
+36|1|1|subject Overeating একবচন। in addition to-এর পরের অংশ subject নয়, তাই are নয়, is হবে।
+36|2|2|তালিকায় to eliminate, to develop, to abolish হতে হবে। developing এই তালিকায় আলাদা গঠন, তাই ভুল।
+36|3|3|Magnesium একবচন জিনিস, তাই pronoun its হবে। their ভুল।
+36|4|3|Every man or woman-এর সাথে একবচন pronoun (his/her)। their ভুল।
+36|5|4|by-এর পরে V-ing বসে: by watching। watch ভুল।
+36|6|6|affect = প্রভাবিত করা (verb)। effect = ফলাফল (noun), তাই effected ভুল।
+36|7|4|তালিকার সব শব্দ noun। bright adjective, তাই brightness হবে।
+36|8|6|imperative-এর পরে that-clause-এ base form: maintain। maintains ভুল।
+36|9|6|Nasrin ধার দেবে, তাই lend me। borrow = ধার নেওয়া, তাই borrow me ভুল।
+36|10|5|late নিজেই adverb (দেরিতে)। lately মানে সম্প্রতি, তাই ভুল।
+37|1|3|will be going-এর প্রথম auxiliary will, বাক্য positive। তাই tag negative: won't he।
+37|2|1|বাক্য positive ও subject team (it), তাই isn't it। auxiliary is আবার বসে।
+37|3|4|I am-এর tag aren't I (amn't I হয় না)।
+37|4|1|was easy positive, subject the task (it)। তাই wasn't it।
+37|5|3|can-এর tag can't he। বাক্য positive, তাই tag negative।
+37|6|2|was positive, subject a lady, তাই wasn't she। spectator-ও এখানে মহিলা।
+37|7|2|need এখানে main verb, auxiliary নেই। You-এর জন্য don't you।
+37|8|2|need main verb, subject I। I-এর জন্য don't I (do/don't)।
+37|9|4|Command বা request-এর tag: will you। অন্য সম্ভাব্য tag won't you-ও চলে।
+37|10|4|Don't forget (negative imperative)-এর tag will you। বই অনুযায়ী উত্তর।
+37|11|4|Let's-এর tag shall we। will we ভুল।
+37|12|5|hardly না-বোধক অর্থ, তাই বাক্য negative ধরা হয় ও tag positive: does she। doesn't she ভুল।
+37|13|6|Nobody না-বোধক, তাই tag positive। pronoun they: did they।
+37|14|5|never না-বোধক, তাই tag positive: does he। doesn't he ভুল।
+37|15|6|Everybody-এর tag-এ they। বাক্য positive, তাই negative: don't they।
+37|16|6|Nobody না-বোধক, তাই tag positive। Nobody-এর tag-এ they বসে: have they। auxiliary have-ই আবার আসে।
+37|17|7|main subject He (along with-এর পরে parents নয়), তাই didn't he। they ভুল।

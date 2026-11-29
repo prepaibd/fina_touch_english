@@ -1,0 +1,74 @@
+[
+[
+"p",
+"Which sentence has no dangling modifier?",
+[
+"Walking down the road, a snake bit him.",
+"Walking down the road, he was bitten by a snake.",
+"Walking down the road, the snake bit him.",
+"Walking down the road, a bite came."
+],
+1,
+"Walking-এর কর্তা he, তাই he বসাতে হবে। 📘 নিয়ম ৩"
+],
+[
+"b",
+"Choose the correct sentence.",
+[
+"Having finished the work, the bell rang.",
+"Having finished the work, I heard the bell.",
+"Having finished the work, the bell was heard.",
+"Finished the work, the bell rang."
+],
+1,
+"finished-এর কর্তা I, তাই I বসে। 📘 নিয়ম ২"
+],
+[
+"r",
+"Which sentence is correct?",
+[
+"After eating dinner, the dishes were washed.",
+"After eating dinner, I washed the dishes.",
+"After eating, dishes washing.",
+"Eating dinner, washed the dishes."
+],
+1,
+"eating-এর কর্তা I। 📘 নিয়ম ৪"
+],
+[
+"p",
+"'Tired, the bed looked inviting.' The error is -------.",
+[
+"bed is not tired",
+"wrong verb",
+"wrong tense",
+"no error"
+],
+0,
+"Tired-এর কর্তা bed হতে পারে না, এটি dangling modifier। 📘 নিয়ম ২"
+],
+[
+"b",
+"Which sentence is clear and correct?",
+[
+"Sitting on the roof, the whole city was visible to Rafiq.",
+"Sitting on the roof, Rafiq could see the whole city.",
+"Sitting on the roof, the city.",
+"Rafiq sitting the roof see city."
+],
+1,
+"Sitting-এর কর্তা Rafiq, তাই Rafiq বসাতে হবে। 📘 নিয়ম ২"
+],
+[
+"r",
+"Which sentence is correct? (Subject ঠিক রাখো)",
+[
+"Reading the notice, the door was found open.",
+"Reading the notice, I found the door open.",
+"Read the notice, the door open.",
+"The door reading the notice."
+],
+1,
+"Reading-এর কর্তা I। 📘 নিয়ম ২"
+]
+]

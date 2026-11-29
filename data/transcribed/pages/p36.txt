@@ -1,0 +1,39 @@
+43|47||What is the antonym for the word 'deformation' (বিকৃতি)?|Distortion~Wholeness|Wholeness
+43|48||Which word means the opposite of 'dearth' (অভাব)?|Abundance~Poverty|Abundance
+43|49||The antonym of 'detrimental' (ক্ষতিকর) is:|Mischievous~Beneficial|Beneficial
+43|50||The synonym of 'deviate' (বিচ্যুত) is:|Continue~Digress|Digress
+43|51||The correct synonym of 'Discrepancy' (অসঙ্গতি) is:|Discreet~Disagreement|Disagreement
+43|52||The antonym of 'Dormant' (সুপ্ত) is:|Sluggish~Active|Active
+43|53||'Diligent' (পরিশ্রমী) is opposite of:|Indolent~Garrulous|Indolent
+43|54||The correct synonym of 'Demise' (মৃত্যু) is:|Dismissal~Death|Death
+43|55||A synonym of the word 'Deliberately' (ইচ্ছাকৃতভাবে) is:|Careless~Intentionally|Intentionally
+43|56||What is the antonym of the word 'Deleterious' (ক্ষতিকর)?|Harmless~Toxic|Harmless
+43|57||'DESTITUTE' (নিঃস্ব): Antonym?|Wealthy~Impoverished|Wealthy
+43|58||Synonym of the word 'dejection' (হতাশা) is:|Sadness~Calmness|Sadness
+43|59||Synonym of the word 'deteriorate' (অবনতি) is:|Ameliorate~Aggravate|Aggravate
+43|60||The antonym of the word 'discreet' (বিচক্ষণ) is:|Indiscreet~Discreetless|Indiscreet
+43|64||Which one is the correct antonym of 'Frugal' (মিতব্যয়ী)?|Spendthrift~Economical|Spendthrift
+43|65||Choose the correct synonym for 'Extempore' (পূর্বচিন্তা বা পূর্বপ্রস্তুতিহীন):|Improvise~Impromptu|Impromptu
+43|66||The synonym for 'efface' (মুছে ফেলা) is:|Wipe out~Facial|Wipe out
+43|67||What is the meaning of the word 'Euphemism' (প্রতিকূল পদের পরিবর্তে কোমলতর পদের প্রয়োগ)?|Inoffensive expression~Vague idea|Inoffensive expression
+43|68||Choose the synonym for 'fright':|apprehension~equanimity|apprehension
+43|69||The word 'Fabricate' (উৎপাদন) is nearest in meaning to:|Manufacture~Demolish|Manufacture
+43|70||Synonym of 'Embellish' (অলংকৃত করা) is:|Adorn~Impoverish|Adorn
+43|71||A synonym of 'Functional' (কার্যকরী) is:|Practical~Peculiar|Practical
+43|72||A word similar to 'ecstasy' (পরমানন্দ) is:|delight~bliss|bliss
+43|73||What is the synonym of 'FIDELITY' (বিশ্বস্ততা)?|Repeat~Loyalty|Loyalty
+43|74||কোনটি 'feasible' (সম্ভবপর) এর সমার্থক শব্দ?|Practical~Impossible|Practical
+43|75||Antonym of the word 'futile' (নিষ্ফল) is:|Useful~Useless|Useful
+43|80||What would be the best antonym of 'Hibernation' (শীতঘুম)?|Liveliness~Sluggishness|Liveliness
+43|81||The synonym of 'Genesis' (উৎপত্তি) is:|Introduction~Beginning|Beginning
+43|82||The word 'Homogeneous' (সমজাতীয়) means:|Of the same kind~Of the same race|Of the same kind
+43|83||The synonym of 'Hypothetical' (অনুমানমূলক) is:|Speculative~Proposed|Speculative
+43|84||HUMOROUS (হাস্যকর) is opposite to:|Amusing~Serious|Serious
+43|85||The word 'Garrulous' (বাচাল) means:|Talkative~Sociable|Talkative
+43|86||The student is discourteous; he grumbles no matter how one tries to please him. Here 'Grumble' means:|Scolds~Complains|Complains
+43|87||What is the right synonym for 'Hallucinate' (বিভ্রম)?|Daydream~Sleepwalk|Daydream
+43|88||The antonym of 'grotesque' (অদ্ভুত) is:|Filthy~Congruous|Congruous
+43|89||The antonym of 'Honorary' (সম্মানজনক) is:|Honourable~Salaried|Salaried
+43|93||The antonym of 'imprudent' is:|wise~reckless|wise
+43|96||Synonym of 'Initiative' (উদ্যোগ) is:|Apathy~Enterprise|Enterprise
+43|97||Synonym of INFRINGE (লঙ্ঘন করা) is:|Transgress~Intrude|Transgress

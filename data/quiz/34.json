@@ -1,0 +1,98 @@
+[
+[
+"p",
+"The doctor gave him good ------.",
+[
+"advise",
+"advice",
+"advices",
+"adviser"
+],
+1,
+"advice = উপদেশ (noun); advise = উপদেশ দেওয়া (verb)। advices ভুল। 📘 নিয়ম ১"
+],
+[
+"b",
+"The medicine had no ------ on the patient.",
+[
+"affect",
+"effect",
+"affects",
+"effected"
+],
+1,
+"effect = প্রভাব (noun), affect = প্রভাবিত করা (verb)। 📘 নিয়ম ৪"
+],
+[
+"r",
+"Please ------ my apology.",
+[
+"accept",
+"except",
+"expect",
+"aspect"
+],
+0,
+"accept = গ্রহণ করা, except = ছাড়া। 📘 নিয়ম ৪"
+],
+[
+"p",
+"Do not ------ your temper in public.",
+[
+"lose",
+"loose",
+"loss",
+"lost"
+],
+0,
+"lose = হারানো (verb); loose = ঢিলা (adjective)। 📘 নিয়ম ১"
+],
+[
+"b",
+"His clothes are too ------ for him.",
+[
+"lose",
+"loose",
+"loss",
+"lost"
+],
+1,
+"ঢিলা বোঝাতে adjective loose। 📘 নিয়ম ১"
+],
+[
+"r",
+"The medicine has a good ------ on health.",
+[
+"affect",
+"effect",
+"affection",
+"effort"
+],
+1,
+"এখানে noun দরকার, তাই effect (প্রভাব)। affect verb। 📘 নিয়ম ৪"
+],
+[
+"p",
+"I will see you ------ tomorrow. (কোনো একসময়)",
+[
+"some time",
+"sometimes",
+"some times",
+"sometime"
+],
+3,
+"sometime = কোনো এক সময় (অনির্দিষ্ট)। sometimes = মাঝে মাঝে। 📘 নিয়ম ৬"
+],
+[
+"b",
+"The principal ------ the students for their success.",
+[
+"complimented",
+"complemented",
+"complained",
+"complied"
+],
+0,
+"compliment = প্রশংসা করা; complement = পরিপূরক। 📘 নিয়ম ২"
+]
+]

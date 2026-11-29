@@ -1,0 +1,10 @@
+30|1||I love reading books and ___ football.|playing~play|playing|Parallelism: একই ধরনের গঠন (V-ing, V-ing)।
+30|2||In many ways, riding a bicycle is similar to ___.|Driving a car~when one drives a car|Driving a car
+30|3||He is fond of reading fictions, playing games and ___.|listen to music~listening to music|listening to music
+30|4||To answer accurately is more important than ___.|finishing quickly~to finish quickly|to finish quickly
+30|5||At the weekend I usually go ___ or ___ something in order to derive pleasure.|shopping, doing~shopping, do|shopping, do
+30|6||I missed ___ my friends and ___ fun with them, but strangely I missed the lessons and the teachers as well.|to see, having~seeing, having|seeing, having
+30|7||The poem 'Bidrohi' written by Kazi Nazrul Islam is as alive and ___ today as it was a hundred years ago.||appealing
+30|8||Halim will wash the clothes, ___, ___.|iron the shirts, prepare the meal, and dust the furniture~iron the shirts, prepare the meal, and dusting the furniture|iron the shirts, prepare the meal, and dust the furniture
+30|9||Which one is correct?|She is not and does not intend to run for political office.~She is not running and does not intend to run for political office.|She is not running and does not intend to run for political office.
+30|10||Identify the correct sentence.|Robin enjoys to hunt rabbits, socializing with friends, and to read comics.~Robin enjoys hunting rabbits, socializing with friends, and reading comics.|Robin enjoys hunting rabbits, socializing with friends, and reading comics.

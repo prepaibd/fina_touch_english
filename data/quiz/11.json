@@ -1,0 +1,14 @@
+[
+["b","'She gave me a book.' Here 'gave' is a/an ------ verb.",["intransitive","transitive","linking","auxiliary"],1,"gave-এর কর্ম আছে (a book), তাই Transitive। 📘 নিয়ম ১"],
+["p","'The baby sleeps.' Here 'sleeps' is a/an ------ verb.",["transitive","intransitive","causative","auxiliary"],1,"কর্ম ছাড়া অর্থ সম্পূর্ণ, তাই Intransitive। 📘 নিয়ম ১"],
+["r","'The soup tastes good.' Here 'tastes' is a ------ verb.",["transitive","linking","modal","auxiliary"],1,"tastes এখানে soup ও good-কে যুক্ত করছে, তাই Linking verb। 📘 নিয়ম ২"],
+["p","Which one is a modal verb?",["do","have","must","be"],2,"must, can, may, shall, will, should, would modal। do, have, be primary auxiliary। 📘 নিয়ম ৩"],
+["b","She enjoys ------ songs.",["to sing","singing","sing","sang"],1,"enjoy-এর পরে verb-ing (gerund) বসে। 📘 নিয়ম ৭"],
+["r","He decided ------ abroad.",["going","to go","go","gone"],1,"decide-এর পরে to + V1। 📘 নিয়ম ৭"],
+["p","I am looking forward ------ you soon.",["to see","to seeing","seeing","see"],1,"look forward to-এর to এখানে preposition, তাই পরে V-ing: to seeing। 📘 নিয়ম ৭"],
+["b","He suggested ------ to the doctor.",["to go","going","go","to going"],1,"suggest-এর পরে V-ing বসে। 📘 নিয়ম ৭"],
+["r","Which verb is a stative verb?",["run","know","jump","write"],1,"know অবস্থা বা মানসিক অবস্থা বোঝায়, সাধারণত continuous হয় না। 📘 নিয়ম ৫"],
+["p","Choose the correct sentence.",["I am knowing him.","I know him.","I am know him.","I knowing him."],1,"know stative verb, তাই continuous (am knowing) ভুল। 📘 নিয়ম ৫"],
+["b","He made me ------.",["to laugh","laugh","laughing","laughed"],1,"make + object + V1 (to ছাড়া)। 📘 নিয়ম ৪"],
+["r","The doctor advised him ------ smoking.",["to stop","stop","stopping to","to stopping"],0,"advise + object + to + V1: to stop। 📘 নিয়ম ৬"]
+]

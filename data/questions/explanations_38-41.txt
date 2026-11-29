@@ -1,0 +1,137 @@
+38|1|1|speech-এর সাথে make বা give দুটোই চলে। book-এর উত্তর made a good speech; তবে past প্রশ্নে gave-ও পাওয়া যায়। uttered a speech অস্বাভাবিক।
+38|2|1|'অস্বীকার করা' মানে deny that। defy মানে অমান্য করা (defy the law), তাই এখানে অর্থ মেলে না।
+38|3|1|Though/But-এর পরে বিপরীত ভাব আসে: নদী আছে, তবু পানির অভাব। faces scarcity ঠিক কারণ subject it (singular) তাই faces; facein বলে কোনো শব্দ নেই।
+38|4|2|literary career-এর সর্বোচ্চ চূড়া মানে acme। abation মানে কমে যাওয়া, তাই অর্থ মেলে না।
+38|5|7|admit the sick = রোগীদের ভর্তি করে নেওয়া। treat-ও অর্থে চলে, তবে book admit-কে ঠিক ধরেছে; admit মনে রাখো হাসপাতালে ভর্তির জন্য।
+38|6|5|After-এর clause-এর পরে main clause-এ subject লাগে। 'it should be stored' পুরো clause; শুধু should be stored-এ subject নেই, তাই ভুল।
+38|7|2|'concrete proof' মানে স্পষ্ট প্রমাণ। concrete-এর আরেক অর্থ building material, কিন্তু বাক্যে proof চাওয়া হচ্ছে, তাই clear evidence।
+38|8|4|দুটি verb parallel হবে: releases anxiety, brings calmness। relaxes anxiety অর্থহীন।
+38|9|2|increasingly interested মানে আগ্রহ বাড়ছে, তাই বৃদ্ধি বোঝায় surge। decline মানে পতন, বিপরীত অর্থ।
+38|10|2|আমরা পৃথিবীকে কীভাবে দেখি বোঝাতে perceive (উপলব্ধি করা) বসে। anticipate মানে আগাম আশা করা, মানায় না।
+38|11|6|did not-এর সাথে negative শব্দ বসালে double negative হয়। তাই nobody ভুল, anybody ঠিক।
+38|12|2|একা রাতে ভ্রমণ কার্যকর বা চলার মতো (viable) নয়। versatile মানে বহুমুখী, এখানে মানায় না।
+38|13|3|বদলে নতুন একটি কিনতে বলা হয়েছে, তাই instead। despite-এর পরে noun লাগে এবং অর্থ বিপরীত হয়ে যায়।
+38|14|7|stare at = তাকিয়ে থাকা (অভদ্রভাবে), যা অচেনাদের দিকে করা উচিত নয়। glance হলো এক ঝলক দেখা, তা নিষেধ করার মতো নয়।
+38|15|3|রটনার মধ্যে সে হঠাৎ পদত্যাগ করল, তাই amidst। between দুইয়ের মাঝে বোঝায় এবং এখানে মানায় না।
+38|16|7|penicillin আবিষ্কার চাঞ্চল্যকর ঘটনা: sensational। sensible মানে বিবেচক, ঘটনাকে sensible বলা যায় না।
+38|17|7|noise-এর কারণে যা পড়ছি তা বুঝতে পারছি না: comprehend। consider মানে ভেবে দেখা, এখানে মানায় না।
+38|18|2|bad weather থাকলে যাত্রা পিছিয়ে দিতে বলা হয়েছে, অর্থাৎ weather চলতে থাকলে: persists। facilitates মানে সহজ করা, মেলে না।
+38|19|6|partly finished মানে কিছু বাকি, তাই something। everything বললে সব বাকি বোঝায়, partly-এর সাথে বিরোধ হয়।
+38|20|7|recipe-র উপাদান হলো ingredients। components যন্ত্রের অংশ বোঝায়।
+38|21|7|device চালুর আগে instructions পড়তে হয়। packaging মানে মোড়ক, তা carefully পড়ার জিনিস নয়।
+38|22|2|বিদেশ ভ্রমণ বেশি, তাই ভোটাররা দেশের (domestic) বিষয়ে অমনোযোগের অভিযোগ করেছে। professional affairs মানায় না।
+38|23|5|cannot be-এর পরে V3 লাগে (passive): easily avoided। easily avoid ভুল।
+38|24|1|book-এর উত্তর country, immigrants। অর্থ কিছুটা অস্পষ্ট; own country আর অন্য দেশের মানুষ (immigrants) বিপরীত ধরনের জোড়া হিসেবে ধরা হয়েছে। প্রশ্ন সন্দেহজনক।
+38|25|5|and-এর পরে subject হিসেবে I বসে: Habib and I। me শুধু object-এ বসে।
+38|26|1|learn manners from parents = বাবা-মা থেকে শেখা। from preposition ছাড়া বাক্য গঠন মেলে না। book blank-এ 'manners from' দিয়েছে।
+38|27|3|শর্ত বোঝাতে as long as (এক ঘণ্টার বেশি না লাগলে)। even if মানে যদি এমনও হয়, অর্থ মেলে না।
+38|28|1|'অগ্রিম' বোঝাতে in advance। to advance ভুল collocation।
+38|29|2|limited experience সত্ত্বেও দক্ষতা (aptitude) দেখিয়েছে। reluctance মানে অনিচ্ছা, বিপরীত অর্থ।
+38|30|5|Ancient Mariner কবিতায় albatross-টি গলায় ঝোলানো হয়েছিল। Past-এ hung ঠিক; hanging সঠিক finite verb নয়।
+38|31|7|mere (সামান্য) শব্দের সাথে amateur (শৌখিন) মানায়। master হলে 'mere' অর্থহীন হয়।
+39|1|2|Acclimatize (অভ্যস্ত করা) ও Accustom সমার্থক। Apartheid (বর্ণবাদ) ও Apprehend (ধরা) আলাদা অর্থ।
+39|2|3|Frivolous (চপল) আর Grave (গম্ভীর) বিপরীত। Buoyant (প্রফুল্ল) ও Cheerful সমার্থক।
+39|3|2|Injure ও Hurt সমার্থক। Influence মানে প্রভাব, Lead মানে নেতৃত্ব, এক নয়।
+39|4|1|book-এর উত্তর Injure : Incapacitate (আহত করা : অক্ষম করা), যেখানে ধাপে ধাপে বেশি ক্ষতি। প্রশ্নটি অস্পষ্ট; Sweet : Sour বিপরীত, তাই তা ভুল।
+39|5|7|ভাঙা জিনিস মেরামত হয়, ক্ষত heal হয়। cause-effect (সমস্যা ও সমাধান) সম্পর্ক। Hurt উল্টো কাজ।
+39|6|2|Vacillate (দোদুল্যমান) ও Hesitate সমার্থক। তেমনি Irresolute ও Indecisive সমার্থক। Obstinate : Accommodating বিপরীত।
+39|7|1|book-এর উত্তর Pond : Fish (আধারে যা থাকে)। এই মিল জোর করে; কলম-কালির সম্পর্ক ব্যবহার-ভিত্তিক, তাই প্রশ্ন সন্দেহজনক।
+39|8|7|Ornithology পাখির বিজ্ঞান। Geology পৃথিবীর বিজ্ঞান, তাই Earth : Geology একই সম্পর্ক। Geography-ও বিষয় হিসেবে যায়, তবে book Geology নিয়েছে।
+39|9|6|শিশু বড় হয়ে প্রাপ্তবয়স্ক, তেমনি চারা (sapling) বড় হয়ে tree। বিকাশের ধাপ।
+39|10|4|বইয়ের অংশ chapter, ভবনের অংশ storey (তলা)। Construction নির্মাণ কাজ, অংশ নয়।
+39|11|5|শব্দ বানান লেখক, আইন বানান (বা প্রয়োগ করে) আইনরক্ষক ধরা হয়েছে। book-এর উত্তর laws : policeman; তবে legislator হলে ভালো মিলত, তাই সন্দেহজনক।
+39|12|1|প্রশ্নটি গোলমেলে; Affluent : Improvement-এর কোনো স্পষ্ট সম্পর্ক নেই। book-এর উত্তর Sick : Sad। সূত্র অস্পষ্ট, তাই এটি review-এর জন্য।
+39|13|5|statue স্মরণ করার জন্য (memorialize) বানানো হয়, ঠিক যেমন network সংযোগ করে। respect-এর মধ্যে 'ব্যবহার' সম্পর্ক নেই।
+39|14|5|Vaccine রোগ প্রতিরোধ করে (prevent), Antidote বিষ প্রতিহত করে (counteract)। Antiseptic জীবাণু নাশ করে, infect করে না।
+39|15|3|Barren (অনুর্বর) : Fecund (উর্বর) বিপরীত। Hackneyed (ব্যবহারে জীর্ণ) : Original (মৌলিক) বিপরীত। Dry : Parched প্রায় সমার্থক।
+39|16|2|Obstinate ও Stubborn সমার্থক, তেমনি Brilliant ও Talented সমার্থক। Expensive ও Affordable বিপরীত।
+39|17|5|petrol গাড়িকে চালায়, ঘোড়া cart-কে টানে (শক্তির উৎস)। book-এর উত্তর Horse : Cart; Tools : Carpenter উল্টো ক্রমের, তাই ভুল।
+39|18|3|Coward ও Brave বিপরীত। Placate (শান্ত করা) ও Irritate (রাগানো) বিপরীত। Proscribe ও Prohibit সমার্থক।
+39|19|7|Degree তাপমাত্রার একক, Ounce ওজনের একক। unit-measure সম্পর্ক। Light : Heat এই ধরনের নয়।
+40|1|5|বাধ্যবাধকতায় must, যার মানে অবশ্যই। You must perform your duty। should কেবল পরামর্শ, will ভবিষ্যৎ।
+40|2|2|বাংলার অর্থ নতুন শিক্ষার্থীকে ডাক্তার হতে পাঁচ বছর পরিশ্রম করতে হয়। book-এর বাক্য 'will have to require to work' ব্যাকরণে ভুল ও অস্বাভাবিক; সন্দেহজনক।
+40|3|3|'বিশেষ কৃতজ্ঞ' বোঝাতে grateful to you। book very grateful নিয়েছে; পুরানো প্রশ্নে very much grateful-ও এসেছে, দুটি রূপ দেখা যায়।
+40|4|2|দেশে শিক্ষার ভাষা: The medium of education... is English। বাক্য Present Indefinite, তাই is।
+40|5|6|তিরস্কার করা = take to task (idiom)। took him to book নয়। অতীত ঘটনা, তাই took।
+40|6|1|রবিবার থেকে (since) বৃষ্টি চলছিল, অতীতে দীর্ঘ সময়। Past Perfect Continuous: had been raining since Sunday।
+40|7|2|Present Indefinite negative: do not like। পছন্দ করি না কাজের কর্তা আমরা, তাই passive নয়।
+40|8|5|অবাস্তব ইচ্ছায় wish-এর পরে were। I wish I were a king; was নয়।
+40|9|6|পেশা জানতে What is he? অথবা What does he do? দুটিই চলে। What is his position পেশা নয়, অবস্থান।
+40|10|5|'করিয়ে নেওয়া' মানে causative: have + object + V3। I must have the work done।
+40|11|1|'আসবে' ভবিষ্যৎ প্রশ্ন, তাই Will you come। tonight একটি শব্দ, today night নয়।
+40|12|6|ডাকা বোঝাতে phrasal verb: call in a doctor। call doctor বললে অর্থ স্পষ্ট হয় না।
+40|13|7|কদাচিৎ = seldom। seldom নিজেই negative, তাই not লাগে না। hardly প্রায় না বোঝায়।
+40|14|3|part with = হাতছাড়া করা বা ছেড়ে দেওয়া। part by বা separate from ভুল preposition।
+40|15|7|I cannot but go = না গিয়ে পারি না (cannot help going)। 'আমি যাবই' ঠিক নয়, কারণ ক্ষমতার অভাব নয় বাধ্যবাধকতা।
+40|16|3|সাধ্যাতীত = beyond one's reach বা ability। book beyond my reach নিয়েছে; পুরানো প্রশ্নে beyond my ability-ও এসেছে, তাই দুটিই চলে।
+40|17|3|injurious-এর পরে to বসে: injurious to health। for, on ভুল।
+40|18|3|angry-এর পরে ব্যক্তির জন্য with। Do not be angry with me। on বা upon ভুল।
+40|19|7|hardly any = প্রায় নেই। আমার কোনো টাকা নেই বললেই চলে। hardly-এর সাথে not বসে না।
+40|20|3|খেয়ে বাঁচা বোঝাতে live on। The cow lives on grass। eats grass শুধু খাওয়া বোঝায়।
+40|21|6|বুদ্ধি মোটা = blockhead (idiom)। কোনো noun-এর আগে a লাগে: He is a blockhead।
+40|22|1|বমি বমি লাগা = feel nausea। I feel nausea; about to vomit নয়।
+40|23|2|'পছন্দ করি না' Present Indefinite negative: do not like। did not Past, ভুল।
+40|24|1|সূর্য ডোবার আগের কাজ আগে ঘটেছে, তাই Past Perfect: had worked। before-এর পরে Past Indefinite (set)।
+40|25|1|'কী খুঁজছ' Present Continuous প্রশ্ন: What are you looking for? look for = খোঁজা।
+40|26|1|whom আগের noun (brother)-এর object। Not seen for two years, তাই Present Perfect: have not seen। 'পড়িতেছেন' Present Continuous: is studying।
+40|27|1|early riser-এর পুরো কাজ Present Perfect: has done, আর others-এর বিছানা ছাড়া আগেই। বাংলায় 'আমাদের' আছে, ইংরেজিতে other men; উৎস কিছুটা গরমিল।
+40|28|1|time clause-এ future বোঝাতে Present Perfect: when the leaves have fallen। main clause will look। will fall বসে না।
+40|29|1|'মনে রাখতে হবে' = should bear in mind। do not eat just to satisfy hunger নিয়মিত সত্য, তাই Present Indefinite negative।
+40|30|2|'কোন মানুষ' = No man। এর সাথে negative verb আবার লাগে না: No man can live alone।
+40|31|7|ছাড়া/ছাড়াও বোঝাতে Besides (অতিরিক্ত)। Beside মানে পাশে, ভুল।
+40|32|3|'পূর্বে' মানে পাশের পূর্ব দিকে, বাইরে: to the east of। on/in the east of ব্যবহার সঠিক নয়।
+40|33|5|পরামর্শে should: You should give up smoking। give up = ছেড়ে দেওয়া, without delay = দেরি না করে।
+40|34|7|No sooner had + subject + V3 + than। as soon as-এর সাথে than বসে না। aim at = তাক করা।
+40|35|1|'আমি যতটা দিয়েছিলাম, ততটা তারা দিয়েছিল' = They gave him as much as I (did)। Past Indefinite। book-এর উত্তরে বাংলাটি কিছু গোলমেলে।
+40|36|4|The + adjective = শ্রেণি, plural verb: The rich are not always happy। The rich is ভুল।
+40|37|1|Present participle দিয়ে সংক্ষিপ্ত রূপ: Walking towards the east, I found the house। দুটি কাজ একই কর্তার।
+40|38|8|English থেকে বাংলা: Everyone wants... and likes... মানে সবাই শান্তি চায় ও অহিংস নীতি পছন্দ করে। দুটি verb Present Indefinite (wants, likes)।
+40|39|4|Versatile = বিচিত্রধর্মী (নানা বিষয়ে পারদর্শী)। was কারণ লেখক এখন নেই, Past। writer single, তাই a।
+40|40|1|how to do the sum = অংকটি কীভাবে করতে হয়। showed Past। 'কি করে... করতে হয়' = how to + verb।
+40|41|1|'এখনও ধরে নাই' Present Perfect negative: has not yet borne fruit। bear-এর V3 = borne।
+40|42|8|fight shy of = এড়িয়ে চলা। বাংলায় 'কেন তুমি আমাকে এড়িয়ে চলছ'। অর্থ আক্ষরিক নয়, idiom।
+40|43|6|ধরাছোঁয়ার বাইরে = at large (ধরা পড়েনি)। The anti-socials are still at large।
+40|44|8|cry down = ছোট করে দেখা, খাটো করা। Don't cry down your foe মানে শত্রুকে খাটো করে দেখো না।
+40|45|6|কিংকর্তব্যবিমূঢ় = at one's wits' end (কী করবে ভেবে পায় না)। idiom মুখস্থ রাখো।
+40|46|6|শুনা কথা = hearsay। Do not believe in hearsay। নিষেধে Do not + base verb।
+40|47|6|গোল্লায় যাওয়া = go to the dogs। 'গেছে' Present Perfect: has gone।
+40|48|8|hard nut to crack = কঠিন সমস্যা বা কঠিন লোক। idiom, আক্ষরিক অর্থ 'শক্ত বাদাম' ভুল।
+40|49|1|'অবান্ধব, অপরিচিত, কপর্দকহীন' তিনটি adjective parallel: unloved, unknown, penniless। died Past।
+40|50|8|take after = দেখতে বা স্বভাবে মিল থাকা। The boy takes after his father মানে ছেলেটি বাবার মতো।
+40|51|6|বাতি নিভিয়ে দাও = Put out the lamp (phrasal verb)। আদেশে subject লাগে না।
+40|52|6|শব্দ কেটে দাও = strike out বা cross out the word। book Pen through নিয়েছে, যা অস্বাভাবিক; এই উত্তর সন্দেহজনক।
+40|53|6|দাম হু হু করে বাড়ছে = rising by leaps and bounds। Present Continuous, তাই is rising।
+40|54|1|টগবগ করে ফোটা = simmer। বর্তমানে চলছে, Present Continuous: is simmering।
+40|55|8|To err is human = মানুষ মাত্রই ভুল করে। প্রবাদ হিসেবে চিরন্তন সত্য, অনুবাদেও 'করে'।
+40|56|6|বিপদে আপদে = through thick and thin (idiom)। helps Present Indefinite (তিনি সাহায্য করেন)।
+40|57|6|Shakespeare-এর As You Like It-এর লাইন। Sweet are the uses of adversity। adversity = দুঃখ বা বিপদ।
+40|58|1|শুরু হয়েছে Present Perfect: have set in। The rains plural, তাই have। set in = শুরু হওয়া।
+40|59|8|leave no stone unturned = সব চেষ্টা করা। বাংলায় 'চেষ্টার ত্রুটি করিনি'। Past।
+40|60|1|আজকাল ও 'করছে' = Present Continuous: are playing। Nowadays-এর সাথে এটি যায়। বাক্যে important role-এর আগে an/a-র অভাব book-এ আছে।
+40|61|6|ঝমঝম করে বৃষ্টি = rain came down in torrents (idiom)। came Past, 'এল' অতীত।
+40|62|8|Blessed be your tongue একটি শুভকামনা (blessing)। বাংলায় 'তোমার মুখে ফুল চন্দন পড়ুক'। আক্ষরিক অনুবাদ করো না।
+40|63|1|খবরের ভাষা: has announced (সাম্প্রতিক ঘটনা, Present Perfect)। tariff on Chinese goods। 100 percent সংখ্যার পরে percent আসে।
+40|64|1|তারিখ ও দিবস: 5th August, July Mass Uprising Day is an important day। 'একটি গুরুত্বপূর্ণ দিন' = an important day। 'in the history of Bangladesh' preposition দেখো।
+40|65|1|এতদিন কোথায় ছিলেন = Where have you been all these days? চলমান সময়ের সাথে Present Perfect। were you হলে অতীতের নির্দিষ্ট সময় বোঝায়।
+41|1|4|Elegy = শোকের কবিতা (poem of lamentation)। Satire ব্যঙ্গ, Hymn ধর্মীয় স্তুতিগান। মনে রাখো: Elegy = মৃত্যুশোক।
+41|2|1|Hamlet লিখেছেন William Shakespeare। এটি তাঁর বিখ্যাত tragedy; Macbeth, Othello, King Lear-ও tragedy।
+41|3|1|Paradise Lost লিখেছেন John Milton (1667)। এটি blank verse-এ লেখা epic। Paradise Regained-ও Milton-এর।
+41|4|2|Charles Dickens ইংরেজ novelist। Oliver Twist, David Copperfield, Great Expectations-এর লেখক।
+41|5|5|heart of gold = হৃদয়টি সোনার, মানে মহৎ। like/as নেই, তাই metaphor। literal সোনা নয়।
+41|6|6|terrible (ভয়ংকর) ও beauty (সৌন্দর্য) বিপরীত ভাব একসাথে, তাই oxymoron। লাইনটি W. B. Yeats-এর Easter 1916 থেকে।
+41|7|6|wise (জ্ঞানী) আর fool (বোকা) পরস্পরবিরোধী শব্দ একসাথে, তাই oxymoron।
+41|8|5|fur was a blanket = সরাসরি একটিকে আরেকটি বলা, like/as নেই। এটি metaphor (implicit comparison)।
+41|9|7|Rhythm = শব্দ বা সুরের নিয়মিত ছন্দ। এটি কবিতার প্রাণ। Rhyme (মিল) আলাদা।
+41|10|4|Novella = ছোট উপন্যাস (short novel), বড় গল্পের মতো। যেমন Orwell-এর Animal Farm প্রায়ই novella ধরা হয়।
+41|11|6|পাতারা নাচছে = প্রাণহীনকে মানুষের কাজ দেওয়া, তাই personification।
+41|12|4|মৃত ব্যক্তির স্মৃতিতে কবিতা = elegy। উদাহরণ: Gray-র Elegy Written in a Country Churchyard, Milton-এর Lycidas।
+41|13|4|Sonnet-এ ১৪ লাইন থাকে। Shakespeare-এর ১৫৪টি sonnet আছে। ১৪ মনে রাখো।
+41|14|5|'Life is a broken-winged bird' = জীবনকে সরাসরি পাখি বলা, like/as নেই, তাই metaphor। উৎস Langston Hughes-এর Dreams।
+41|15|4|Sonnet = ১৪ লাইনের lyrical (গীতিধর্মী) কবিতা। Italian (Petrarchan) ও English (Shakespearean) দুই ধরন।
+41|16|4|Epic = বীরের কাহিনি নিয়ে দীর্ঘ কবিতা (long narrative poem)। উদাহরণ: Paradise Lost, Iliad। book-এর সংক্ষিপ্ত উত্তর A long poem।
+41|17|4|দুঃখজনক পরিণতির নাটক = tragedy। Hamlet, Macbeth উদাহরণ। হাসির বা সুখের শেষ হলে comedy।
+41|18|5|as দিয়ে তুলনা (as morning shows the day), তাই simile। 'শিশু মানুষকে দেখায়' এই লাইন Wordsworth-এর কবিতার ভাবের সাথে মেলে।
+41|19|5|like a patient etherized দিয়ে তুলনা, তাই এটি simile। book personification বলেছে, যা সন্দেহজনক; লাইনটি T. S. Eliot-এর The Love Song of J. Alfred Prufrock থেকে।
+41|20|6|প্রাণহীনকে মানুষের মতো দেখানো = personification। উদাহরণ: The wind whispered।
+41|21|6|জোর দিতে অতিরঞ্জন = hyperbole। উদাহরণ: I am dying of hunger। অর্থ আক্ষরিক নয়।
+41|22|5|Life is a puzzle = জীবনকে সরাসরি puzzle বলা, like/as নেই, তাই metaphor।

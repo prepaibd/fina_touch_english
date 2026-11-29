@@ -1,0 +1,7 @@
+[
+["Embedded question কী?", "একটি প্রশ্ন বড় বাক্যের ভেতরে এলে সেটি আর প্রশ্ন নয়, statement-এর মতো সাজে। গঠন: wh-word + Subject + Verb।", "Do you know when the results will be published?", "\"when will the results be published\" বসালে প্রশ্নের ক্রম থেকে যায়, তাই ভুল।"],
+["Inversion বাদ: subject আগে, verb পরে", "সরাসরি প্রশ্নে verb আগে আসে (Why is he late?)। Embedded হলে subject আগে আসে (I know why he is late)।", "Nobody knows why the match was postponed.", "\"why was the match postponed\" এখানে ভুল, কারণ Nobody knows-এর পরে statement-এর ক্রম লাগে।"],
+["do / does / did বাদ", "Embedded অংশে do/does/did থাকে না। tense verb-এ নিজেই বোঝা যায়।", "Tell me why you have done this. / I don't know where he lives.", "\"where does he live\" নয়, বরং \"where he lives\"।"],
+["Yes/No প্রশ্নে if বা whether", "উত্তর yes/no হলে wh-word নেই, তাই if বা whether বসাতে হয়। তারপর subject + verb।", "I asked Javed if he had passed.", "\"I asked Javed had he passed\" ভুল, কারণ if নেই।"],
+["কোন শব্দের পরে সতর্ক হবে", "Do you know, Tell me, I have no idea, I wonder, Nobody knows, Could you tell me, I don't remember-এর পরে embedded গঠন আসে। প্রধান বাক্য প্রশ্ন হলে শেষে ? থাকে। অংশ প্রশ্ন হলেও আলাদা ? বসে না।", "I've no idea how she will do it.", "\"how will she do it\" ভুল। কিন্তু Why have you done this? (সরাসরি প্রশ্ন) ঠিক। প্রশ্নের শুরুতেই wh থাকলে inversion হবে।"]
+]

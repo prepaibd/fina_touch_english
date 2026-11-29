@@ -1,0 +1,38 @@
+40|48||He is a hard nut to crack. (Translate into Bangla)||সে বড় শক্ত লোক।
+40|49||সে অবান্ধব, অপরিচিত এবং কপর্দকহীন অবস্থায় মারা গেল। (Translate into English)||He died unloved, unknown and penniless.
+40|50||'The boy takes after his father.' (Translate into Bangla)||ছেলেটি দেখতে তার বাবার মতো।
+40|51||বাতিটি নিভিয়ে দাও। (Translate into English)||Put out the lamp.
+40|52||শব্দটি কেটে দাও। (Translate into English)||Pen through the word.
+40|53||জিনিসের দাম হু হু করে বাড়ছে। (Translate into English)||The price of essential goods is rising by leaps and bounds.
+40|54||"কেটলিতে পানি টগবগ করছে" (Translate into English)||The water is simmering in the kettle.
+40|55||To err is human. (Translate into Bangla)||মানুষ মাত্রই ভুল করে।
+40|56||'তিনি আমাকে বিপদে আপদে সাহায্য করেন' (Translate into English)||He helps me through thick and thin.
+40|57||'দুঃখের প্রয়োজনীয়তা মধুর' (Translate into English)||Sweet are the uses of adversity.
+40|58||বর্ষা শুরু হয়েছে। (Translate into English)||The rains have set in.
+40|59||I left no stone unturned. (Translate into Bangla)||আমি চেষ্টার কোনো ত্রুটি করিনি।
+40|60||আজকাল নারীরা জীবনের সর্বক্ষেত্রে গুরুত্বপূর্ণ ভূমিকা পালন করছে। (Translate into English)||Nowadays women are playing important role in all spheres of life.
+40|61||ঝমঝম করে বৃষ্টি এল। (Translate into English)||The rain came down in torrents.
+40|62||Blessed be your tongue. (Translate into Bangla)||তোমার মুখে ফুল চন্দন পড়ুক।
+40|63||মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প চীনা পণ্যের উপর ১০০ শতাংশ শুল্ক আরোপের ঘোষণা দিয়েছেন। (Translate into English)||U.S President Donald Trump has announced a 100 percent tariff on Chinese goods.
+40|64||৫ই আগস্ট, জুলাই গণঅভ্যুত্থান দিবস বাংলাদেশের ইতিহাসে একটি গুরুত্বপূর্ণ দিন। (Translate into English)||5th August, July Mass Uprising Day, is an important day in the history of Bangladesh.
+40|65||The correct translation of the sentence: এতদিন কোথায় ছিলেন?||Where have you been all these days?
+41|3||Who composed 'Paradise Lost'?||John Milton
+41|4||Charles Dickens was an English ___.||novelist
+41|5||Identify the figure of speech in 'She has a heart of gold'.||Metaphor
+41|6||Identify the figure of speech in 'A terrible beauty is born'.||Oxymoron|Oxymoron = পরস্পরবিরোধী শব্দ একসাথে (terrible + beauty)।
+41|7||"The wise fool is burning my taco" employs what kind of literary device?||Oxymoron
+41|8||The cat's fur was a blanket of warmth is an example of ___.||Metaphor: implicit comparison
+41|9||Rhythm is a ___.||Regular pattern of sound or music
+41|10||A "novella" is ___.||A short novel
+41|11||Identify the figure of speech in the following sentence: "The leaves danced in the wind".||Personification
+41|12||The poem that deals with the memory of a dead person is known as ___.||Elegy
+41|13||Lines are in a sonnet.||14 lines
+41|14||"Life is a broken-winged bird / That cannot fly." These lines show the use of a/an ___.||metaphor
+41|15||"Sonnet" means ___.||lyrical poem of fourteen lines
+41|16||What is an epic?||A long poem
+41|17||A serious play with a sad ending is called a ___.||tragedy
+41|18||'The child shows the man, as morning shows the day'. Here the sentence contains ___.||Simile
+41|19||'When the evening is spread out against the sky like a patient etherized upon a table' is an example of ___.||Personification
+41|20||The technique of treating non-living things as humans is called ___.||Personification
+41|21||The figure of speech in which the author makes an obvious exaggeration for emphasis or to create some other specific effect is ___.||Hyperbole
+41|22||Which figure of speech has been used in this sentence, 'Life is a puzzle with pieces that don't always fit'?||Metaphor

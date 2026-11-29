@@ -1,0 +1,10 @@
+# Questions where the book answer is debatable. Explained as the book says; teacher please confirm.
+1|22|charity: Abstract or Common?   (existing note kept)
+1|24|Fire as countable
+3|14|data (None), 3|36 dice, 3|37 cannon
+20|24|It is impossible to do this -> This is impossible to be done
+20|25|He was marvelled at the beauty of the girl (odd source sentence)
+21|16|had better ... advised him (should be me/him by context)
+21|20|could solve ... if I tried -> if he had tried
+22|15|I and he ___ come tomorrow: will vs shall
+23|37|It was quite long since we had not received any letter

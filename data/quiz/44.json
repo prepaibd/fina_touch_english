@@ -1,0 +1,146 @@
+[
+[
+"p",
+"Which spelling is correct?",
+[
+"recieve",
+"receive",
+"receeve",
+"recive"
+],
+1,
+"c-এর পরে ei: receive। 📘 নিয়ম ১"
+],
+[
+"b",
+"Which spelling is correct?",
+[
+"believe",
+"beleive",
+"belive",
+"beleeve"
+],
+0,
+"c ছাড়া ie: believe। 📘 নিয়ম ১"
+],
+[
+"r",
+"Which spelling is correct?",
+[
+"accomodation",
+"accommodation",
+"acommodation",
+"acomodation"
+],
+1,
+"double c ও double m: accommodation। 📘 নিয়ম ২"
+],
+[
+"p",
+"Which spelling is correct?",
+[
+"occurence",
+"occurrence",
+"ocurrence",
+"occurance"
+],
+1,
+"double c, double r, -ence: occurrence। 📘 নিয়ম ২"
+],
+[
+"b",
+"Which spelling is correct?",
+[
+"independant",
+"independent",
+"indipendent",
+"independint"
+],
+1,
+"independent (-ent), noun independence। 📘 নিয়ম ৩"
+],
+[
+"r",
+"Which spelling is correct?",
+[
+"necessary",
+"neccessary",
+"necesary",
+"nesessary"
+],
+0,
+"one c, double s: necessary। 📘 নিয়ম ২"
+],
+[
+"p",
+"Which spelling is correct?",
+[
+"proceed",
+"procede",
+"prosede",
+"proceede"
+],
+0,
+"proceed (-ceed)। 📘 নিয়ম ৬"
+],
+[
+"b",
+"Which spelling is correct?",
+[
+"supercede",
+"supersede",
+"superceed",
+"supersead"
+],
+1,
+"supersede একমাত্র -sede। 📘 নিয়ম ৬"
+],
+[
+"r",
+"Which spelling is correct?",
+[
+"conscience",
+"consciense",
+"consience",
+"conscians"
+],
+0,
+"conscience। 📘 নিয়ম ৪"
+],
+[
+"p",
+"Which spelling is correct?",
+[
+"pronounciation",
+"pronunciation",
+"pronunsiation",
+"pronouncation"
+],
+1,
+"pronunciation (pronounce থেকে o বাদ)। 📘 নিয়ম ১০"
+],
+[
+"b",
+"Which spelling is correct?",
+[
+"dilemma",
+"dilema",
+"dillemma",
+"dilemna"
+],
+0,
+"dilemma, double m। 📘 নিয়ম ২"
+],
+[
+"r",
+"Which spelling is correct?",
+[
+"separate",
+"seperate",
+"separete",
+"seprate"
+],
+0,
+"se-pa-rate: separate। 📘 নিয়ম ১০"
+]
+]

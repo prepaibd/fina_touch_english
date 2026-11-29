@@ -1,0 +1,8 @@
+[
+["p","Do you know where ------?",["does he live","he lives","he does live","lives he"],1,"Embedded question-এ subject আগে, verb পরে। 📘 নিয়ম ২"],
+["b","I don't know what ------.",["is his name","his name is","does his name is","is his name?"],1,"inversion বাদ: his name is। 📘 নিয়ম ২"],
+["r","Can you tell me ------ he came?",["why did","why","why does","did why"],1,"do/did বাদ: why he came। 📘 নিয়ম ৩"],
+["p","I asked her ------ she liked tea.",["do","if","did","that"],1,"Yes/No প্রশ্নে if বা whether। 📘 নিয়ম ৪"],
+["b","Could you tell me where ------?",["the bank is","is the bank","does the bank","the bank does"],0,"Embedded: the bank is। 📘 নিয়ম ২"],
+["r","He wondered ------ she would come.",["whether","do","that","what"],0,"Yes/No ধরনের সন্দেহে whether। 📘 নিয়ম ৪"]
+]

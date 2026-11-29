@@ -1,0 +1,18 @@
+# Batch H review (topic|number|reason)
+42|65|বইয়ের উত্তর inside, কিন্তু পাস্ট পেপারে একই প্রশ্নের উত্তর in; debatable
+42|79|impressed at বইয়ের উত্তর; সাধারণত impressed by/with
+42|56|entrusted to/with দুটিই চলে; বইয়ের উত্তর to
+42|97|request over/by telephone, over বইয়ের উত্তর; by-ও চলে
+42|121|swirls down the valley, উত্তর down; অস্পষ্ট
+42|129|warned of/about দুটিই সঠিক হতে পারে
+42|94|oblivious of/to দুটিই চলে
+42|49|glad at/about; at বইয়ের উত্তর, পাস্ট পেপারে এসেছে
+42|28|came of/from দুটিই চলে; বইয়ের উত্তর of
+42|6|admitted to/into; পাস্ট পেপারে into
+44|22|বাংলা অর্থ (প্রতিশ্রুতিবদ্ধতা) ও Guarantee সামান্য অমিল
+44|27|অপরিহার্য ও Quintessential-এর অর্থ মেলে না (সারসত্তা)
+44|29|Aeronautical = বিমান-সংক্রান্ত; বাংলা অর্থ মহাকাশ বিষয়ক ঠিক নয়
+44|5|Conscientious (বিবেকবান) ও 44|20 (সচেতন) একই উত্তর, ডুপ্লিকেট
+44|50|44 নম্বর 2-এর ডুপ্লিকেট
+44|51|44 নম্বর 3-এর ডুপ্লিকেট
+44|52|44 নম্বর 4-এর ডুপ্লিকেট

@@ -1,0 +1,110 @@
+1|1|1|Cow একটি প্রাণী, যা চোখে দেখা ও ছোঁয়া যায়। তাই এটি Concrete noun (Common noun-এর অংশ)।
+1|2|1|river যেকোনো নদীকে বোঝায়, কোনো নির্দিষ্ট নদীর নাম নয়। তাই Common noun। নির্দিষ্ট নাম হলে (Padma) Proper noun হতো।
+1|3|2|the + adjective (the poor) = গরিব লোকেরা, অর্থাৎ অনেকজন। তাই এটি plural common noun।
+1|4|2|voice কোনো নির্দিষ্ট নাম নয়; যেকোনো মানুষের কণ্ঠকে voice বলা যায়। তাই বইয়ের উত্তর Common noun।
+1|5|1|Mouth যেকোনো মুখ বোঝায়, তাই Common noun। Jute হলো পদার্থ, তাই Material noun।
+1|6|4|Childhood মানে শৈশব, একটি অবস্থা যা ধরা যায় না। -hood দেখলেই Abstract noun।
+1|7|4|discipline = শৃঙ্খলা, একটি গুণ। গুণ বা অভ্যাসের নাম হলে Abstract noun।
+1|8|3|gold একটি ধাতু, ওজনে মাপা হয় কিন্তু গুনে নয়। তাই Material noun।
+1|9|3|Mutton (খাসির মাংস) ওজনে কেনা হয়, গোনা যায় না। তাই Material noun।
+1|10|5|Furniture গোনা যায় না, তাই শেষে -s বসে না। Furnitures ভুল।
+1|11|2|herd = পশুর দল। অনেকের দলকে এক নামে ডাকলে Collective noun।
+1|12|2|class = এক শ্রেণির সব ছাত্র, অর্থাৎ একটি দল। তাই Collective noun।
+1|13|2|মাছের দল = shoal of fish। Flock বসে পাখি বা ভেড়ার দলের সাথে।
+1|14|4|strength = শক্তি, একটি গুণ যা ধরা যায় না। তাই Abstract noun।
+1|15|2|Cattle = গবাদি পশুর দল। দেখতে বহুবচন মনে হলেও এটি Collective noun।
+1|16|2|cavalry = ঘোড়সওয়ার সৈন্যদের দল। তাই Collective noun।
+1|17|2|fleet = জাহাজের বহর, অর্থাৎ অনেক জাহাজের দল। তাই Collective noun।
+1|18|3|Water ওজনে বা পরিমাণে মাপা হয়, গুনে নয়। তাই Material noun।
+1|19|4|Humanity = মানবতা (গুণ), তাই Abstract noun। Humane একটি adjective (দয়ালু)।
+1|20|4|infancy = শৈশবকাল, একটি অবস্থা। তাই Abstract noun।
+1|21|4|Height = উচ্চতা, একটি পরিমাপের ভাব, তাই Abstract noun। Long হলো adjective।
+1|23|5|Headache গোনা যায় (a headache, two headaches)। News কখনো গোনা যায় না।
+1|24|5|বইয়ের উত্তর Fire। আগুন বিভিন্ন ঘটনা বোঝালে a fire, two fires বলা যায়। News কখনো গোনা যায় না।
+1|25|5|Message গোনা যায়: a message, two messages। Music গোনা যায় না, তাই সঠিক a piece of music।
+1|26|5|money অগণনীয় noun। এর আগে a বসে না, বহুবচনও হয় না।
+1|27|7|that এখানে book-এর আগে বসে কোন বই তা দেখাচ্ছে। তাই that একটি determiner। Bring হলো verb।
+1|28|7|no noun-এর আগে বসে পরিমাণ (শূন্য) বোঝাচ্ছে, তাই determiner। News হলো noun।
+1|29|6|money অগণনীয়, তাই a little। a few শুধু গণনীয় বহুবচন noun-এর সাথে বসে।
+1|30|7|spent-এর পরে noun দরকার। some time = কিছু সময় (noun)। sometimes = মাঝে মাঝে, এটি adverb।
+1|31|7|না-বোধক বাক্যে (not been given) any বসে। some বসে ইতিবাচক বাক্যে।
+1|32|6|There is little hope = আশা প্রায় নেই। 'the little' এখানে বসে না।
+1|33|6|traffic অগণনীয়, তাই too much traffic। many গণনীয় noun-এর সাথে বসে।
+1|34|5|soap অগণনীয়, তাই a বসে না। একটি বোঝাতে a piece of soap বলতে হয়।
+1|35|6|sheep গণনীয়, এর বহুবচনেও sheep থাকে। গণনীয় noun-এর সাথে how many।
+1|36|6|what he said একটি অগণনীয় বিষয়। অগণনীয়ের সাথে Much। Many বসে গণনীয়ের সাথে।
+1|37|6|enemies গণনীয়, শত্রু কয়েকজন আছে: a few। harm অগণনীয়, 'ক্ষতি করতে পারে না' = little harm।
+1|38|6|পিপাসা মেটাতে পেরেছে, মানে কিছুটা পানি ছিল: a little। little হলে বোঝাত প্রায় নেই।
+1|39|7|my, your, his, her, our, their হলো possessive determiner। এরা মালিকানা বোঝায়।
+1|40|6|but-এর আগে-পরে বিপরীত ভাব। রুশ ভাষা প্রায় জানে না: very little Russian, কিন্তু কিছু শব্দ জানে: a few words।
+1|41|5|advice অগণনীয়, তাই advices ভুল। সঠিক: good advice।
+2|1|1|FBI-এর প্রথম উচ্চারণ 'এফ' স্বরধ্বনি দিয়ে শুরু। তাই an FBI।
+2|2|1|heir-এ h নীরব, উচ্চারণ স্বরধ্বনি দিয়ে শুরু। তাই an heir।
+2|3|1|hour-এ h নীরব, উচ্চারণ 'আওয়ার'। তাই an hour।
+2|4|1|European-এর উচ্চারণ 'ইউরোপিয়ান', শুরুতে 'ইউ' (য়) ধ্বনি। তাই a European।
+2|5|1|university-এর উচ্চারণ 'ইউনিভার্সিটি', শুরুতে 'ইউ' ধ্বনি। তাই a university।
+2|6|1|one-এর উচ্চারণ 'ওয়ান', ব্যঞ্জনধ্বনি। তাই a one-eyed man।
+2|7|6|বিখ্যাত নামের আগে a বসলে মানে হয় 'তার মতো কেউ'। a Shakespeare = শেক্সপিয়ারের মতো প্রতিভাবান।
+2|8|2|যেকোনো একজন শিল্পী, নির্দিষ্ট কেউ নয়, তাই a। famous-এর f ব্যঞ্জনধ্বনি, তাই an নয়।
+2|9|2|দুই জায়গাতেই যেকোনো একজন মানুষ বোঝানো হয়েছে (প্রথম উল্লেখ), তাই a great man এবং a little man।
+2|10|2|The airport = নির্দিষ্ট বিমানবন্দর। a busy place = অনেক জায়গার একটি। দ্বিতীয় বাক্যে article নেই, তাই ভুল।
+2|11|3|USA মানে United States, অনেক রাজ্যের যৌথ নাম। যৌথ বা বহুবচন নামের আগে the।
+2|12|3|Philippines দ্বীপপুঞ্জ, বহুবচন নাম। দ্বীপপুঞ্জের আগে the। Malaysia একক দেশ, তাই the নয়।
+2|13|3|Canada একক দেশ, তাই the নয়। the United States যৌথ নাম, তাই the।
+2|14|3|the + জাতির নাম = ওই জাতির সব মানুষ। The English are industrious।
+2|15|3|ভাষা (English) -এর আগে the বসে না। জাতি (the English) -এর আগে the।
+2|16|4|রোগী হিসেবে হাসপাতালে যাওয়া মানে চিকিৎসার উদ্দেশ্য। উদ্দেশ্য বোঝালে hospital-এর আগে article নেই।
+2|17|3|উপসাগরের নামের আগে the। the Bay of Bengal।
+2|18|3|Mahabharat মহাকাব্য, তাই the। greatest superlative, তাই the greatest। দুটিতেই the।
+2|19|4|Lake Chilka (লেক) ও Orissa (একক রাজ্য) দুটির আগে the বসে না।
+2|20|3|শরীরের অঙ্গে আঘাত বা ধরা বোঝালে the বসে: on the cheek, by the neck।
+2|21|6|take the bull by the horns একটি idiom, মানে সাহসে সমস্যার মুখোমুখি হওয়া। Idiom-এ article বদলায় না।
+2|22|4|love সাধারণ ভাব, তাই article নেই। such a beautiful thing: such + a + adjective + singular noun।
+2|23|4|salt ও pepper এখানে সাধারণ পদার্থ বোঝাচ্ছে। সাধারণ পদার্থের আগে article বসে না।
+2|24|4|Gold সাধারণ পদার্থ, তাই article নেই। metal গোনা যায়, 'একটি ধাতু', তাই a precious metal।
+2|25|2|of the man দিয়ে wisdom-কে নির্দিষ্ট করা হয়েছে, তাই The wisdom।
+2|26|2|বিভাগের head একজনই থাকে (একমাত্র পদ), তাই the head। a head বললে মনে হয় অনেক head আছে।
+3|1|1|princess = রাজকন্যা, একবচন। princes = রাজপুত্ররা, বহুবচন।
+3|2|1|virus -s-এ শেষ, তাই -es যোগ হয়: viruses।
+3|3|2|thief -f দিয়ে শেষ, f বদলে -ves: thieves।
+3|4|2|half → halves। f বদলে -ves।
+3|5|2|chief ব্যতিক্রম, f বদলায় না, শুধু -s: chiefs।
+3|6|1|attorney: vowel (e) + y, তাই শুধু -s: attorneys। attornies ভুল।
+3|7|4|tooth অনিয়মিত শব্দ: tooth → teeth।
+3|8|3|mosquito -o দিয়ে শেষ; এখানে -es: mosquitoes।
+3|9|3|echo-তে -es যোগ হয়: echoes।
+3|10|3|photo = photograph-এর ছোট রূপ, তাই শুধু -s: photos।
+3|11|7|Ethics দেখতে বহুবচনের মতো, কিন্তু বিষয় হিসেবে singular verb নেয়। Princes সাধারণ বহুবচন।
+3|12|6|gallows (ফাঁসিকাঠ) একবচন-বহুবচনে একই।
+3|13|5|-um দিয়ে শেষ শব্দ: -um → -a। ovum → ova।
+3|14|5|Data নিজেই datum-এর বহুবচন। এর আর বহুবচন নেই, তাই None।
+3|15|5|Bacterium একবচন। Errata = erratum-এর বহুবচন।
+3|16|5|-um → -a: spectrum → spectra।
+3|17|5|Radius একবচন (বহুবচন radii)। Formulae বহুবচন।
+3|18|5|-us → -i: stimulus → stimuli।
+3|19|5|Radii = radius-এর বহুবচন। Agendum একবচন।
+3|20|5|-us → -i: nucleus → nuclei।
+3|21|5|Appendices বহুবচন, একবচন appendix।
+3|22|5|index-এর বহুবচন দুইভাবে হয়: indexes ও indices।
+3|23|5|Formula একবচন (বহুবচন formulae)। Fungi = fungus-এর বহুবচন।
+3|24|5|Phenomena = phenomenon-এর বহুবচন (-on → -a)।
+3|25|5|-on → -a: criterion → criteria।
+3|26|5|-is → -es: thesis → theses।
+3|27|5|Axis একবচন। Crises = crisis-এর বহুবচন।
+3|28|5|-is → -es: oasis → oases।
+3|29|5|-is → -es: analysis → analyses।
+3|30|5|Hypothesis একবচন। Media = medium-এর বহুবচন।
+3|31|5|bureau-এর বহুবচন: bureaux (ফরাসি শব্দ, শেষে -x)।
+3|32|7|advice অগণনীয়, এর বহুবচন নেই। advices ভুল।
+3|33|7|scenery অগণনীয়, তাই sceneries ভুল। সঠিক: The scenery ... is।
+3|34|7|furniture অগণনীয় singular। data বহুবচন (datum-এর)।
+3|35|7|poetry অগণনীয়, এর কোনো plural নেই।
+3|36|6|বইয়ের উত্তর Dice। Oasis-এর বহুবচন oases, তাই এটি নয়।
+3|37|6|cannon একবচন ও বহুবচন দুই অর্থেই চলে। Axis-এর বহুবচন axes, তাই সমান নয়।
+3|38|6|deer-এর বহুবচনেও deer থাকে। Horse-এর বহুবচন horses।
+3|39|6|fish একবচন ও বহুবচন দুভাবেই চলে। Wood-এর বহুবচন আলাদা অর্থে woods।
+3|40|6|aircraft-এর একবচন-বহুবচন একই। Intention-এর বহুবচন intentions।
+3|41|6|deer ও sheep-এর বহুবচনে -s বসে না: five deer, ten sheep। deers, sheeps ভুল।
+3|42|6|swine (শূকর) একবচন-বহুবচনে একই।
+3|43|4|louse অনিয়মিত শব্দ: louse → lice।
+3|44|7|information অগণনীয়, তাই informations ভুল। বাক্যে based on information সঠিক।

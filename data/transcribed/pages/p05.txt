@@ -1,0 +1,30 @@
+7|3||The Padma is one of the biggest rivers in Bangladesh. (Change to Positive)||Very few rivers in Bangladesh are as big as the Padma.
+7|4||'Very few boys are as industrious as Zaman.' (Change to Comparative)||Zaman is more industrious than most other boys.
+7|5||Jashore is one of the oldest cities in Bangladesh. Choose the correct use of comparative degree of this sentence.||Jashore is older than most other cities in Bangladesh.
+7|6||Metro rail is one of the greatest achievements of Bangladesh. Find out the correct sentence.||Very few achievements of Bangladesh are as great as Metro rail.
+7|7||Kalam is as strong as Salam. (Change to Comparative)||Salam is not stronger than Kalam.
+7|8||'He is as ferocious as a tiger.' (Change to Comparative)||A tiger is not more ferocious than he.
+7|9||Select the correct comparative form of the sentence: "A string of pearls was not so bright as her teeth."||Her teeth were brighter than a string of pearls.
+7|10||It is the ___ city of the country.|most populous~more populous|most populous
+7|11||A comedy is ___ than an action movie.|more funny~funnier|funnier
+7|12||What is the superlative degree of 'costly'?||costliest
+7|13||The superlative form of the word 'late' is ___.||Latest/last
+7|14||Mr. Bashir is ___ willing to cooperate than his attitude suggests.|least~less|less
+7|15||You will have to choose ___ the two evils.|the lesser of~the less of|the lesser of|দুটির মধ্যে তুলনায় the + comparative + of।
+7|16||The roads of Dhaka are wider ___.|than Jamalpur~than those of Jamalpur|than those of Jamalpur|রাস্তার সাথে রাস্তার তুলনা: বহুবচনে those of।
+7|17||The curriculum at the public school is as good ___ of any private school.|as or better than that~as or better than those|as or better than that|curriculum একবচন, তাই that।
+7|18||The greater the demand, ___ the price.|the higher~highest|the higher|The + comparative, the + comparative।
+7|19||The more electricity you use, ___.|the higher your bill will be~will be higher your bill|the higher your bill will be
+7|20||The more we looked at the piece of modern art, ___.|the less we liked it~the more we liked it|the more we liked it
+8|2||Which sentence has an adverb in it?|I love slow-paced music.~And they lived happily ever after.|And they lived happily ever after.
+8|3||When a meteorite enters the Earth's atmosphere, it travels ___.|fastly~very rapidly|very rapidly|fastly বলে কোনো শব্দ নেই।
+8|4||Which of the following sentences uses an adverb of frequency?|She quickly finished her homework.~He rarely visits his grandparents.|He rarely visits his grandparents.
+8|5||The boy has been treated badly. Here the word 'badly' is ___.|Adverb of manner~Intensifier|Adverb of manner
+8|6||He stood first. Here 'first' is ___.|Adverb of order~Adverb of manner|Adverb of order
+8|7||I use this room most. The underlined word is ___.||An adverb
+8|8||Rahim always runs quite fast. Here 'always' is a/an ___.||Adverb
+8|9||'Was he hurt bad?' The word 'bad' in this sentence is a/an ___.||Adverb
+8|10||Which one of the following is not an adverb?|Motherly~Hardly|Motherly|-ly থাকলেও motherly একটি adjective।
+8|11||Although he felt very ___, he smiled ___.|angry, friendly~angry, in a friendly way|angry, in a friendly way|friendly একটি adjective, তাই adverb এর জায়গায় in a friendly way।
+8|14||He acted ___ to win the competition.|well enough~enough well|well enough|enough adverb এর পরে বসে।
+8|15||You can easily buy an apartment from the REHAB fair, if you are ___.|wealthy enough~enough wealthy|wealthy enough|enough adjective এর পরে বসে।

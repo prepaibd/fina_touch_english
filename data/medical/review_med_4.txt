@@ -1,0 +1,29 @@
+# topic|idx|reason (topics 42,43)
+42|28|answer missing in source; no option is correct (discuss takes no preposition)
+42|57|two answers marked (over and on); both accepted
+42|47|marked 'of' but old note and rule say excuse for; likely marked answer wrong
+42|50|ensure of is non-standard; assure of is correct; marked of debatable
+42|52|marked 'for' but 'looked at the gift' is also natural; debatable
+42|14|glad at vs glad of both used; debatable
+42|23|come of vs come from both acceptable; debatable
+42|27|die of poison also acceptable; marked 'for his country' relies on pattern; debatable
+42|1|shattered by vs shattered at/with; debatable
+42|44|admitted to vs into both used
+43|12|garbled question about enantiomer; answer doubtful
+43|14|harbinger antonym follower is debatable
+43|16|commissioned antonym cancelled is weak
+43|17|corpulent synonym 'round' is weak; marked answer debatable
+43|19|deceive antonym advise is weak
+43|36|quit antonym occupy is weak
+43|39|revenge antonym grace is weak
+43|46|modern antonym: ancient/medieval also fit; outdated marked
+43|63|ascent synonym jump weak (climb is right word)
+43|84|ascent synonym jump weak (climb is right word)
+43|71|powerful:leverage is weak synonym pair
+43|76|scoff:admonish is not synonym; marked answer wrong/debatable
+43|79|underlined word missing from question text
+43|82|underlined word missing; options misspelled
+43|83|collusion vs collision; question garbled
+43|75|plutocrat option text suspicious; question wording flawed
+43|53|love antonym hate vs abhor both fit
+43|68|libel synonym misrepresentation is loose

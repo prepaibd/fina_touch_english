@@ -1,0 +1,7 @@
+.DS_Store
+.env
+__pycache__/
+# stray file
+/0
+# the scanned book PDF is copyrighted and 15 MB: keep it local only
+data/source/

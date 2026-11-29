@@ -1,0 +1,48 @@
+43|98||Antonym of 'Inimical' (শত্রুভাবাপন্ন):|Indifferent~Friendly|Friendly
+43|99||Antonym of 'INDIFFERENT' (উদাসীন):|Interested~Detached|Interested
+43|100||Select the synonym for 'inclement':|rough~genial|rough
+43|101||When you think someone is 'Introspective' (আত্মমগ্ন) you think she/he is:|Thoughtful~Reserved|Thoughtful
+43|102||Synonym of 'Irrevocable' (অপরিবর্তনীয়):|Sluggish~Unalterable|Unalterable
+43|103||'Illicit' (অবৈধ) is similar to:|Illegal~Expert|Illegal
+43|104||'Juvenile' (কিশোর) implies:|Sophisticated~Inexperienced|Inexperienced
+43|105||The synonym of 'jeopardy' (বিপদ) is:|Existing~Peril|Peril
+43|106||Find the antonym of 'Impertinent' (নির্লজ্জ):|Talkative~Respectful|Respectful
+43|107||Antonym of 'Insipid' (নিস্তেজ) is:|Exciting~Dull|Exciting
+43|108||Synonym of 'Incite' (উত্তেজিত করা):|Instigate~Deceive|Instigate
+43|109||Synonym of the word 'Indispensable' (অপরিহার্য):|Essential~Worthy|Essential
+43|110||The synonym of 'intimidate' (ভয় দেখানো) is:|Depress~Frighten|Frighten
+43|111||'Luminous' (উজ্জ্বল) meaning is:|Dark~Shining|Shining
+43|112||Antonym of 'limpid' (স্বচ্ছ):|Transparent~Muddy|Muddy
+43|114||The antonym of 'percipience' is:|shrewdness~dullness|dullness
+43|115||The most appropriate antonym for 'prodigious' is:|Enormous~Trivial|Trivial
+43|120||Synonym of 'panoramic' (দৃশ্যসম্বলিত):|Scenic~Restricted|Scenic
+43|121||Synonym of the word 'Magnanimous' (উদার):|Generous~Revengeful|Generous
+43|122||The word 'Permissive' (অনুমতিসূচক) implies:|Liberal~Submissive|Liberal
+43|123||Synonym of 'Menacing' (হুমকি):|Alarming~Promising|Alarming
+43|124||Omnipotent (সর্বশক্তিমান) is a synonym of:|Supreme~Impotent|Supreme
+43|125||'Precedence' (অগ্রাধিকার) means:|Priority~To interest|Priority
+43|126||Antonym of the word 'pernicious' (ক্ষতিকর):|Onerous~Beneficial|Beneficial
+43|127||The synonym for 'Nepotism' (স্বজনপ্রীতি) is:|Disposition~Favouritism|Favouritism
+43|128||Your mood seems to be very meditative this evening. Here 'Meditative' (চিন্তাশীল) means:|Desperate~Thoughtful|Thoughtful
+43|129||Synonym of 'placid' (শান্ত) is:|Circumspect~Serene|Serene
+43|130||Synonym of 'Plethora' (আধিক্য):|Overabundance~Pacify|Overabundance
+43|131||Antonym of 'Meticulous' (সুবিবেচনাপূর্ণ):|Careless~Harsh|Careless
+43|132||The raccoon is a nocturnal (নিশাচর) animal. Nocturnal means:|Harmless~Night|Night
+43|133||'Mitigate' (প্রশমিত করা) means:|Aggravate~Alleviate|Alleviate
+43|134||Synonym of 'nostalgia' (গৃহকুলতা):|Regret~Homesickness|Homesickness
+43|135||Antonym of 'myriad' (অসংখ্য):|Endless~Limited|Limited
+43|136||Synonym of 'Narcissism' (আত্মকেন্দ্রিকতা) is:|Selfishness~Self-effacing|Selfishness
+43|137||Antonym of 'Obscure' (অস্পষ্ট):|Gloomy~Lucid|Lucid
+43|138||Antonym of 'Obsolete' (অপ্রচলিত):|Modern~Out of date|Modern
+43|139||Choose the word which is most nearly opposite to the word 'OPAQUE' (অস্বচ্ছ):|Feverish~Transparent|Transparent
+43|140||Synonym of 'Outset' (শুরু):|Beginning~Outside|Beginning
+43|141||'Parsimony' (মিতব্যয়িতা) means:|Miserliness~Lavish|Miserliness
+43|142||Antonym of 'persuade' (রাজি করা):|Dissuade~Influence|Dissuade
+43|146||'Repeal' (বাতিল) is the antonym of:|Abolish~Enact|Enact
+43|147||Antonym of 'Recalcitrant' (অবাধ্য):|Compliant~Indifferent|Compliant
+43|148||Antonym of 'Rigorous' (কঠোর):|Flexible~Ravenous|Flexible
+43|149||Antonym of 'Repulsion' (বিকর্ষণ):|Aversion~Attraction|Attraction
+43|150||Synonym of 'Remonstrate' (প্রতিবাদ করা):|Censure~Consent|Censure
+43|151||Antonym of 'scanty' (অল্প):|Ample~Limited|Ample
+43|152||Synonym of 'Redemption' (মুক্তি):|Salvation~Award|Salvation
+43|153||Synonym of 'Repress' (দমন করা):|Control~Republish|Control

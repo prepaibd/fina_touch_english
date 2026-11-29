@@ -1,0 +1,47 @@
+11|1||'It is no good falling in love at first sight'. Here the word "falling" is a/an ___.||gerund
+11|2||Which verb functions both as a transitive and an intransitive verb?||break
+11|3||You should dress for cold weather today. The underlined word is a ___.||verb
+11|4||Shakespeare is a playwright. Here 'playwright' is used as ___.|object~complement|complement
+11|5||It is difficult to pass this admission test. Here 'difficult' is ___.||complement
+11|8||'Thana sleeps only for four hours a night.' In this sentence the verb 'sleeps' is ___.||intransitive
+11|9||'Someone sneezed loudly at the back of the hall.' In this sentence the verb 'sneezed' is ___.||intransitive
+11|10||Huffing and puffing, we arrived at the classroom door with only seven seconds to spare. Here 'arrived' is ___.|Transitive~Intransitive|Intransitive
+11|11||The door opened automatically.|Transitive~Intransitive|Intransitive
+11|14||Karim need not think of a job. Here 'need' is a ___ verb.|Principal~Modal|Modal
+11|15||He went mad. The verb is ___.|Linking~Intransitive|Linking|"হয়ে যাওয়া" অর্থে went = Linking verb।
+11|16||He became a politician. Here 'became' is ___ verb.|Action~Linking|Linking
+11|17||They elected him captain. Here 'elected' is ___.||Factitive verb
+11|18||I slept a sound sleep and felt better. The underlined word is ___.||Cognate verb
+11|19||Which one of the following is a causative verb?|Happen~Help|Help
+11|20||I dreamt a wonderful dream. The underlined word is ___.||Cognate object
+11|21||He raised his hand. Here 'raised' is a ___.||Causative verb
+11|22||Which sentence uses an inchoative verb?|He is weak.~It is growing dark.|It is growing dark.
+11|23||Which one is not a stative verb?|Feel~Laugh|Laugh
+11|24||He is called a genius. Here the verb is ___.|Linking~Non finite|Linking
+11|26||___ others is a great deed.|To helping~To help|To help
+11|27||We want to take legal action against the hoodlum. In this sentence 'to' is a/an ___.||Infinitive Marker
+11|28||"I will not let you go." In this sentence 'go' is a/an ___.|infinitive~verbal noun|infinitive
+11|29||He advised me ___ smoking.|to give up~giving up|to give up
+11|30||A friend of mine phoned ___ me to party.||to invite
+12|1||'They talked about going on a vacation.' Here 'going' is a/an ___.||gerund
+12|2||'We met Medha carrying a bouquet of red roses.' Here 'carrying' is a/an ___.|participle~infinitive|participle
+12|3||'He started teaching Hamlet.' Here 'teaching' is a/an ___.||gerund
+12|4||She likes ___ adventure books.|to reading~reading|reading
+12|5||He is quite ___ with my progress.|satisfactory~satisfied|satisfied
+12|6||The old man has a walking stick. The underlined part is an example of ___.||Gerund|walking stick = stick for walking (উদ্দেশ্য বোঝায়), তাই gerund।
+12|7||Which of the sentences does not have a gerund?|I see a sleeping child.~Please stop writing.|I see a sleeping child.
+12|8||In the sentence 'A barking dog seldom bites' the word 'barking' does the function of ___.|verb and adjective~noun and verb|verb and adjective
+12|9||A swimming snake bit him in the leg. Here 'swimming' is a ___.||Participle
+12|10||Riding a horse, he went to a distant place. Here 'riding' is ___.||Participle
+12|11||Education is the most pressing need of the time. Here the word 'pressing' is ___.||Verbal adjective
+12|12||Hearing the noise, the boy woke up. Here the word 'hearing' is a/an ___.||Participle
+12|13||Walking is a good exercise. Here 'Walking' is ___.||Gerund
+12|14||'He is fond of playing cricket'. Here 'playing' is a ___.||Gerund
+12|15||'He contemplated marrying his cousin.' Here 'marrying' is a/an ___.||Gerund
+12|16||Go and catch the falling star. Here 'falling' is ___.||An adjective
+12|17||'A lost opportunity never returns'. Here 'lost' is a ___.||A participle
+12|18||Education is enlightening. Here 'enlightening' is ___.||A participle
+12|19||He watched the boat ___ down the river.|floated~floating|floating
+12|20||A rolling stone gathers no moss. Here 'rolling' is ___.||Participle
+12|21||There is no credit in earning money illegally. The underlined word is ___.||Gerund
+12|23||কোনটি Verbal Noun এর উদাহরণ?|The writing of a good letter is difficult.~Writing a good letter is difficult.|The writing of a good letter is difficult.|the + verbal noun + of দিয়ে চেনা যায়।

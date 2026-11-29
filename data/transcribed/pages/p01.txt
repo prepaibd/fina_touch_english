@@ -1,0 +1,62 @@
+1|2||What kind of noun is 'river'?||Common noun
+1|3||The poor are not always unhappy. 'The poor' is ___ noun.||plural, common
+1|4||I recognized your voice at once. What kind of noun is the underlined word 'voice'?||Common
+1|5||কোনটি Common Noun?|Jute~Mouth|Mouth
+1|9||Mutton is a/an ___.||Material noun
+1|10||The ___ of the office will be sold.|Furniture~Furnitures|Furniture
+1|11||'A herd of cattle is passing'. The underlined word is a/an ___.||Collective noun
+1|13||A ___ of fish.|Shoal~Flock|Shoal
+1|14||"Wisdom is better than strength". The underlined word 'strength' is ___.||Abstract noun
+1|15||What kind of noun is 'Cattle'?||Collective
+1|16||What kind of noun is 'cavalry'?||Collective
+1|17||You must watch the fleet. The underlined word is ___.||A collective noun
+1|18||'Water' is a ___ noun.|proper~material~abstract|material
+1|19||কোনটি Abstract Noun?|Humane~Humanity|Humanity
+1|20||What type of noun is the word 'infancy'?||Abstract
+1|21||কোনটি Abstract noun?|Long~Height|Height
+1|22||The charity of Hatem Tai is known to all. The underlined word is ___.||common noun|বইয়ের উত্তর common noun। তবে অনেকে charity কে Abstract noun ধরেন, শিক্ষকের সাথে মিলিয়ে নাও।
+1|23||Which of the following is a countable noun?|News~Headache|Headache
+1|24||Choose the countable noun.|News~Fire|Fire
+1|25||Choose the countable noun from below.|Music~Message|Message
+1|26||What kind of noun is 'money'? (অর্থ)||Uncountable
+1|27||Identify the Determiner in the sentence "Bring me that book".|Bring~that|that
+1|28||Identify the determiner in the following sentence: 'I have no news for you'.|News~No|No
+1|29||I still have ___ money.|a little~a few|a little|money অগণনীয়, তাই a little।
+1|30||I spent ___ with the patient.|sometimes~some time|some time
+1|31||We have not been given ___ update on the patient's condition.|any~some|any|না-বোধক বাক্যে any।
+1|32||There is ___ hope of his recovery.|little~the little|little|little = প্রায় নেই (না-বোধক ভাব)।
+1|33||'There is ___ on the roads today.'|too much traffic~too many traffic|too much traffic|traffic অগণনীয়, তাই much।
+1|34||I need ___ soap to wash my dress with.|a piece of~a|a piece of|soap অগণনীয়, তাই a piece of।
+1|35||He asked me ___ sheep were there in the field.|how many~how much|how many|sheep গণনীয় (বহুবচন), তাই how many।
+1|36||___ of what he said was very sensible.|Much~Many|Much
+1|37||I have ___ enemies, but they can do me ___ harm.|many, many~a few, little|a few, little
+1|38||There was ___ water in the jug. She could quench her thirst.|a little~little|a little|thirst মেটাতে পেরেছে, তাই a little (কিছুটা আছে)।
+1|39||My reading room displays a beautiful painting of S M Sultan. Here the word 'my' is ___.|A possessive determiner~A discarding determiner|A possessive determiner
+1|40||Tamara speaks very ___ Russian, but she knows ___ words.|little, a few~few, little|little, a few
+1|41||The teacher gave me ___.|good advices~good advice|good advice|advice অগণনীয়, বহুবচন হয় না।
+2|1||Select the right determiner: 'She works as ___ FBI analyst.'|a~an|an|FBI এর উচ্চারণ "এফ-বি-আই", স্বরধ্বনি দিয়ে শুরু, তাই an।
+2|2||He is ___ heir to his father's property.|a~an|an|heir এ h নীরব, স্বরধ্বনি দিয়ে উচ্চারণ শুরু।
+2|3||I am standing here for ___ hour.|an~a|an|hour এ h নীরব।
+2|4||While strolling in the park, I chanced to meet ___ European lady.|a~an|a|European এর উচ্চারণ "ইউ", ব্যঞ্জনধ্বনি।
+2|5||My younger brother is ___ university student.|a~an|a|university এর উচ্চারণ "ইউ", ব্যঞ্জনধ্বনি।
+2|6||I saw ___ one-eyed man, when I was walking on the road.|a~an|a|one এর উচ্চারণ "ওয়ান", ব্যঞ্জনধ্বনি।
+2|7||He wants to be ___ Shakespeare.|a~an|a|বিখ্যাত ব্যক্তির নামের আগে a মানে "শেক্সপিয়ারের মতো কেউ"।
+2|8||The dress was designed by ___ famous Italian artist.|a~the|a
+2|9||We are moved not by the fall of ___ great man but the elevation to heroism of what we had taken to be ___ little man.|a, a~a, the~the, the|a, a
+2|10||Choose the correct sentence.|The airport is a busy place.~Airport is busy place.|The airport is a busy place.
+2|11||He will leave for ___ USA.|an~the|the|দেশের নাম যৌথ (States) হলে the বসে।
+2|12||'The' article is used before:|Malaysia~Philippines|Philippines|দ্বীপপুঞ্জের নামের আগে the বসে।
+2|13||Last summer we visited–|the Canada and the United States~Canada and the United States|Canada and the United States
+2|14||___ English are industrious.|An~The|The|the + জাতিবাচক নাম = ওই জাতির সবাই।
+2|15||Choose the correct sentence.|He speaks the English like English.~He speaks English like the English.|He speaks English like the English.
+2|16||Rahim went to ___ hospital as a patient.|the~no article|no article|রোগী হয়ে গেলে hospital এর আগে article বসে না।
+2|17||The Meghna falls into ___ Bay of Bengal.|an~the|the|নদী, সাগর ও উপসাগরের নামের আগে the।
+2|18||___ Mahabharat is ___ greatest epic in the world literature.|the, no article~the, the|the, the
+2|19||Which one is correct?|The Lake Chilka is in the Orissa.~Lake Chilka is in Orissa.|Lake Chilka is in Orissa.
+2|20||I struck him on ___ cheek. / He caught me by ___ neck.|the~a|the|শরীরের অঙ্গের আগে the।
+2|21||He took ___ bull by ___ horns.|an, the~the, the|the, the
+2|22||___ love is such ___ beautiful thing.|no article, a~a, no article|no article, a
+2|23||___ salt tastes salty, and ___ pepper tastes hot.|no article~The, the|no article
+2|24||Choose the right sentence.|The Gold is precious metal.~Gold is a precious metal.|Gold is a precious metal.
+2|25||___ wisdom of the man impressed everyone present.|The~A|The
+2|26||She was appointed ___ head of the department after two years of interim leadership.|the~a|the

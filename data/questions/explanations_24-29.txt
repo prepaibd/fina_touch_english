@@ -1,0 +1,110 @@
+24|1|1|as well as দিয়ে যোগ করা parents বাদ যায়। প্রথম subject He একবচন, তাই is। was হলে অতীত হয়, কিন্তু spending-এর সাথে বর্তমান is মানায়।
+24|2|8|These books বহুবচন subject, তাই belong। belongs একবচনের জন্য।
+24|3|1|as well as-এর আগের subject Rina একবচন। তাই has। her sister দেখে have বসে না।
+24|4|1|along with দিয়ে students যোগ হলেও আসল subject The principal (একবচন)। for two hours থাকায় Present Perfect Continuous: has been planting।
+24|5|1|together with দিয়ে daughter যোগ হয়েছে। আসল subject The mother একবচন, তাই was। were ভুল।
+24|6|1|including the furniture and curtains অতিরিক্ত অংশ। আসল subject The decoration একবচন, তাই is। are ভুল।
+24|7|2|Neither...nor-এ verb কাছের subject-এর সাথে মেলে। nor-এর পরে stars বহুবচন, তাই were।
+24|8|3|One of + বহুবচন noun (sisters)-এর verb একবচন, তাই is। দ্বিতীয় বাক্যে sister's আর are ভুল।
+24|9|4|All of it-এর it একবচন, তাই depends। are depending বহুবচন verb, ভুল।
+24|10|5|Slow and steady একটি প্রবাদের ধারণা, একক বিষয়। তাই একবচন wins।
+24|11|3|At least one একবচন বোঝায়, তাই gets। get বহুবচনের জন্য।
+24|12|3|Each of + বহুবচন noun-এর verb একবচন। তাই are হবে is। (their-ও her/his হলে ভালো।)
+24|13|6|News দেখতে বহুবচন মনে হলেও একবচন। তাই is।
+24|14|4|Fraction + of + noun-এ noun অনুযায়ী verb। work একবচন, তাই has been।
+24|15|5|Coffee and tea দুটি আলাদা পানীয়, মিলে বহুবচন। তাই were।
+24|16|4|None of + বহুবচন noun (friends)-এ বহুবচন verb have চলে। বইয়ে has-ও দেখা যায়, তবে বইয়ের উত্তর have।
+24|17|3|One of + বহুবচন noun (problems) নিয়ম। verb একবচন is। problem of the day ভুল।
+24|18|4|Two-thirds of + একবচন noun (mega city)। তাই has been। Active বাক্য নয়, passive।
+24|19|3|Each of + বহুবচন noun (students) নিয়মে একবচন verb has। Each of the student ভুল। her or his সঠিক।
+24|20|5|Bread and butter এক খাবার ধরা হয়, তাই একবচন is।
+24|21|5|Time and tide-এ দুটি জিনিস, বহুবচন verb wait। এটি প্রচলিত প্রবাদ।
+24|22|5|The bed and breakfast একটি সেবা বা একটি জায়গা, একবচন was। The একবারই আছে বলে একক ধারণা।
+24|23|8|all the boys বহুবচন subject। তাই have gone। has gone একবচনের জন্য।
+24|24|8|engineering universities বহুবচন subject। তাই are there।
+24|25|6|Fifty thousand dollars একটি পরিমাণ হিসেবে একবচন। তাই is। are ভুল।
+24|26|3|Everyone একবচন, তাই was asleep। were ভুল।
+24|27|3|Nobody একবচন। তাই seems। seem বহুবচন verb।
+24|28|6|One and a half hours একটি সময়ের পরিমাণ, একবচন is। are ভুল।
+24|29|8|আসল subject The color একবচন। of his eyes দেখে are বসিও না। তাই is।
+24|30|6|Ninety miles দূরত্ব হিসেবে একবচন। তাই is। are ভুল।
+24|31|7|The virtuous (The + adjective) মানুষের দল, তাই বহুবচন are।
+24|32|8|who-এর verb আগের noun employees (বহুবচন) অনুযায়ী। তাই have worked। has worked ভুল।
+24|33|7|The rich = ধনীরা, বহুবচন, তাই are। is ভুল।
+24|34|7|The number of + বহুবচন noun (deaths) এর verb একবচন। তাই has overwhelmed।
+24|35|8|There are + বহুবচন noun। lessons বহুবচন। lesson একবচন, no lesson today-এর মতো আলাদা। তাই There are no lessons today।
+24|36|3|Many a + একবচন noun-এর verb একবচন। তাই has। have ভুল।
+24|37|8|who-এর verb আগের pronoun I অনুযায়ী। I-এর সাথে am। is ভুল।
+25|1|1|চিরসত্য বা বৈজ্ঞানিক সত্য হলে Zero Conditional: If + Present, Present। If you heat ice, it melts সঠিক।
+25|2|2|Type 1: If + Present Simple, shall/will + V1। If I win ঠিক, if I won-এর সাথে will মেলে না।
+25|3|2|If-এ paint (present) থাকলে main clause-এ will + V1। would hang ভুল।
+25|4|2|Type 1-এ If + Present, will + V1। তাই approves। approved ভুল।
+25|5|2|if-এর clause-এ Present Simple, ভবিষ্যৎ বোঝাতে। I will not go-এর সাথে he does not come। did not come ভুল।
+25|6|3|If I were you, ... would + V1 (Type 2)। will ভুল।
+25|7|3|If I were you, ... would + V1। was buying গঠনে ভুল।
+25|8|3|If-এ told (Past) থাকলে Type 2, main clause-এ would + V1। would forgive। were forgiving ভুল।
+25|9|3|If I found (Past) এর পরে would take। will take Type 2-এ মেলে না।
+25|10|4|If + had + V3 (Type 3), তাই would have + V3: would have gone।
+25|11|4|If + had not helped (Type 3), তাই would have + V3। would have found ঠিক। would have to find ভুল গঠন।
+25|12|7|Type 3-এ If-clause-এ had + V3। Main clause-এ might have been। may have ভুল।
+25|13|4|Type 3: If I had known, I would have chosen। have known বা will choose ভুল।
+25|14|3|If I had enough time (Type 2)-এ would + V1: would wait। would have been waited ভুল।
+25|15|4|If I had tried (Type 3)-এ could have + V3: could have solved। could solved ভুল।
+25|16|4|would have gone out if I hadn't been...। Type 3-এ if-clause-এ had + V3, তাই hadn't been। wouldn't have been ভুল জায়গা।
+25|17|4|If Napoleon had not invaded (Type 3)। তাই would have conquered। would conquered ভুল।
+25|18|4|If you had lost (Type 3)-এ main clause-এ would have + V3: what would you have done।
+25|19|5|Had I known (Inversion, Type 3)-এ would have invited। would be inviting ভুল।
+25|20|5|Had I been (Inversion, Type 3)-এর পরে would have gone। would accept বর্তমান, ভুল।
+25|21|5|Had he not resigned = If he had not resigned। He had ভুল গঠন।
+25|22|3|If-এ was/were (Type 2), তাই main clause-এ would + V1। would be done সঠিক।
+25|23|6|unless = if not। funding is delayed ভবিষ্যৎ শর্ত, তাই unless।
+26|1|1|কে গেছে নিশ্চিত নয়। সম্ভাবনা বোঝাতে might be। must be হলে জোর নিশ্চিতি, ভুল জায়গা।
+26|2|7|so that-এর পরে purpose বোঝাতে could। বইয়ের উত্তর could। (should-ও চলতে পারে)।
+26|3|1|I think-এর পরে সম্ভাবনা বোঝাতে may। shall ভুল।
+26|4|2|সে সন্ধ্যায় আমার সাথে ছিল। তাই সে সেখানে থাকা অসম্ভব, couldn't have been।
+26|5|2|রাস্তা ভেজা প্রমাণ। তাই অনুমানে must have + V3: must have rained।
+26|6|4|অতীতের স্থায়ী অবস্থা (বিড়াল ছিল) বোঝাতে used to have। would have ভুল।
+26|7|4|অভ্যাস বোঝাতে used to + V1। would use to ভুল।
+26|8|4|used to-এর পরে V1 বসে: collect। collected ভুল।
+26|9|4|be used to + V-ing = অভ্যস্ত। are used to walking। walk ভুল।
+26|10|4|are used to + V-ing: eating। are used to eat ভুল।
+26|11|5|had better-এর পরে V1: plant। planting ভুল।
+26|12|5|had better + V1 = উচিত। would rather এখানে মানে মেলে না।
+26|13|6|না-বোধক রূপ would rather not। he'd rather not সঠিক। won't rather ভুল।
+26|14|6|would rather A than B। তাই rather, than।
+26|15|6|অতীত বোঝাতে would rather have + V3: have stayed। had stayed ভুল।
+26|16|3|মিথ্যা বলা উচিত ছিল না, shouldn't have lied। wouldn't have lied মানে ভুল।
+26|17|3|ঝুঁকি নিয়ে গাড়ি চালিয়েছে, তাই উচিত ছিল না: shouldn't have driven।
+26|18|7|lest-এর পরে should। যেমন lest a thief should enter। could ভুল।
+26|19|2|কেক সুস্বাদু ছিল, তাই অনুমান: must have + V3। must had ভুল।
+26|20|1|prices কমছে, তাই এখনকার ঘটনা: must be buying। must have bought অতীত।
+27|1|1|It's time-এর পরে Past Simple: you realized।
+27|2|1|high time-এর পরে Past Simple: we made।
+27|3|2|could not help but + V1 = না করে পারে না। তাই but।
+27|4|4|Would you mind-এর পরে V-ing: having।
+27|5|2|couldn't help + V-ing: laughing।
+27|6|6|until-এর clause-এ ভবিষ্যতেও Present Simple: stops।
+27|7|3|look forward to-এর to একটি preposition। তাই V-ing: seeing।
+27|8|4|mind-এর পরে V-ing: helping।
+27|9|5|get accustomed to + V-ing। Gradually-এর কারণে ধীরে ধীরে হওয়ার ভাব, তাই are getting।
+27|10|3|with a view to-এর to একটি preposition, তাই V-ing: finding।
+27|11|5|used to-এর পরে V1: collect।
+27|12|5|be used to-এর পরে V-ing: are used to eating।
+28|1|1|had + object + V1: had me drink। to বসে না।
+28|2|1|make + object + V1: make the audience listen। to listen ভুল।
+28|3|2|get-এর পরে to + V1: got Marvin to type।
+28|4|1|made him cough। make + object + V1। to cough ভুল।
+28|5|3|got my leg broken। get + object + V3 (ঘটে যাওয়া ঘটনা)।
+28|6|1|let + object + V1: let the students think।
+28|7|1|makes us work। make-এর পরে V1, to নয়।
+28|8|3|had his hair cut। have + object + V3, কারণ চুল অন্য কেউ কাটবে।
+28|9|3|got her hand burnt। get + object + V3।
+28|10|3|He got the work done। get + object + V3। got the work to be done ভুল।
+29|1|1|suggest-এর পরে that-clause-এ V1: lose। loses বা lost ভুল।
+29|2|2|It is urgent that-এর পরে V1: leave। leaves ভুল।
+29|3|1|recommended that-এর পরে V1: apply। applied বা applies ভুল।
+29|4|2|It is important that-এর পরে V1: confirm। confirms ভুল।
+29|5|1|suggested that-এর পরে he-র সাথে V1: take। takes বা took ভুল।
+29|6|2|It was necessary that-এর পরে V1: join। joined ভুল।
+29|7|2|essential that-এর পরে V1: take। takes ভুল।
+29|8|3|requires that + subject + be + V3: that these forms be submitted। should be-ও চলে, তবে বইয়ে মূল রূপ।

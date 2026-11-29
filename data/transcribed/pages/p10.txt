@@ -1,0 +1,33 @@
+17|1||Frailty, thy name is woman. Here 'Frailty' is ___.||A noun
+17|2||Patience is a virtue. / Honesty is the best policy. Choose the part of speech of the underlined word.||noun
+17|3||They told us a tale about a tail. The word 'tale' is ___.||noun
+17|4||He has done no wrong. What part of speech is 'wrong'?||noun|no এর পরে আসা শব্দ noun হয় (Determiner এর পরে noun)।
+17|5||I am in the process of collecting material for my story. The underlined word is a/an ___.||Noun
+17|6||'There are some causes for concern but no need for alarm.' In the sentence 'concern' is ___.||noun
+17|8||I walked for a while. What part of speech is 'while'?||Noun
+17|9||We shall not see his look again. Here 'look' is a/an ___.||Noun
+17|10||"The warning of the authority falls on deaf ears". Here 'warning' does the function of ___.||noun
+17|11||Which underlined word is a noun?|That is the last of the butter.~He came last in the race.|That is the last of the butter.
+17|12||Few students have come to school today. The underlined word is ___.||an adjective
+17|13||Depression is often hereditary. The underlined word is a/an ___.||Adjective
+17|14||When I am online, I have liberty. The underlined word is a/an ___.||adjective
+17|15||We ought to improve the condition of those who feel downtrodden. The underlined word is ___.||Adjective
+17|16||Examinations are frightening. The underlined word is ___.||Adjective|be verb এর পরে adjective বসে।
+17|17||'It is best analyzed in Samuelson.' / 'He was gravely concerned about the problem.' What part of speech are 'best' and 'gravely'?||adverb
+17|18||In the sentence 'I already told him about the party', 'already' is ___.||an adverb
+17|20||"Come on, it's time to go home." Here 'home' is a/an ___.||adverb
+17|21||The sun went down. The underlined word is used here as a/an ___.||adverb
+17|22||The mother sat vigilantly beside the sick baby. Here 'vigilantly' is ___.||an adverb
+17|23||The day of my sister's marriage is drawing near. The underlined word is a/an ___.||adverb
+17|26||'We work every day except Friday'. In this sentence 'except' is a/an ___.||preposition
+17|27||'The river flows past the village.' Here 'past' is a/an ___.||preposition
+17|28||In which sentence 'like' is used as a preposition?||He climbed the tree like a cat.
+17|29||"Call me if you have any problems regarding your work". Here 'regarding' is a/an ___.||preposition
+17|30||'There was a small reception following the wedding'. The word 'following' in the sentence above is a/an ___.||preposition
+17|31||Although the economy is recovering, inflation remains high. The underlined word 'Although' is a/an ___.|Conjunction~Preposition|Conjunction
+17|33||'He could not win, but learnt a lot'. Which part of speech is the word 'but'?||a conjunction
+17|34||Select the sentence in which 'better' is an adverb.|Sound travels better in water than in air.~It's hard to decide which one is better.|Sound travels better in water than in air.
+17|35||Select the sentence in which 'fast' is an adverb.|Don't drive so fast!~Muslims fast during Ramadan.|Don't drive so fast!
+17|36||The word 'tormentor' is ___.||a noun
+17|37||Which one of the following is a noun?|Divergence~Divergent|Divergence
+17|38||The word 'Productivity' is a/an ___.|verb~noun|noun

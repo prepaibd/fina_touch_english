@@ -1,0 +1,52 @@
+5|1||Which of the following is a possessive pronoun?|yours~who|yours
+5|4||The students of Bangladesh are more meritorious than ___ of the USA.|that~those|those
+5|7||"Who's that?" in this sentence 'that' is a/an ___.|Adjective~Pronoun|Pronoun
+5|8||Which of the following does not use a relative pronoun?|There is a program tonight which you might like.~Which book do you like?|Which book do you like?
+5|9||The underlined word in the sentence 'Sheela works for a company that makes furniture' is ___.||A relative pronoun
+5|10||Which one of the following words is an example of a distributive pronoun?|Such~Either~That|Either
+5|11||___ of the two girls has submitted the term paper to the instructor yet.|Neither~Either|Neither
+5|12||He wanted nobody ___ to know ___ the treasure was hidden.|but himself, where~and him, where|but himself, where
+5|13||A snake can eat and digest animals much larger than ___.|its~itself|itself
+5|14||Pinocchio is hungry and looks for an egg to cook ___ an omelet; but, to his surprise, the omelet flies out of the window.|himself~him|himself
+5|15||'I myself went there'. Here 'myself' is ___.||emphatic pronoun
+5|16||Which one of the following is an example of an indefinite pronoun?|Either~Any|Any
+5|18||He can sing better than ___ in his family.||anybody
+5|19||Which one is the correct word for the blank? Farid and I have known ___ for quite a long time.|each other~one another|each other|দুজনের ক্ষেত্রে each other, দুইয়ের বেশির ক্ষেত্রে one another।
+5|20||They fought with one another. Here 'one another' is ___.||Reciprocal pronoun
+5|21||Is that my key, or is it ___?|your~yours|yours
+5|22||Whose book is that?|It's Mitas~It's Mita's~It's Mitas'|It's Mita's
+5|23||Identify the correct sentence.|Is he a student?~Is they a student?|Is he a student?
+5|24||Correct possessive form of 'one':|one's~ones|one's
+5|25||Identify the correct sentence.|Who you are talking to?~Who is knocking at the door?|Who is knocking at the door?
+5|26||Every student in the classroom understands the lecture ___.|except me~except I|except me|except এর পরে object form (me) বসে।
+5|27||___ amazing song haunted me for a long time.|These~That|That
+5|28||Which sentence is correct?|This is his speaking.~This is he speaking.|This is he speaking.
+5|30||Which one is the correct sentence given below?|I, you and he went there.~You, he and I went there.|You, he and I went there.|Person order ভালো-মন্দ: 2nd, 3rd, 1st (You, he and I)।
+5|31||The first half of the game belonged to us, the second half to ___.|them~they|them
+5|32||It was us who had left before he arrived.||we who had left before he arrived.
+5|33||She insisted on ___ leaving the house.|him~his|his|gerund এর আগে possessive (his) বসে।
+5|34||The child cried for ___ mother.|its~her|its
+5|35||The more hemoglobin one has, the more oxygen is carried to ___ cells.||one's
+5|36||Find out the correct sentence.|One should not give one's opinion unasked.~One should not deliver his opinion unasked.|One should not give one's opinion unasked.
+5|37||Each of the sons followed ___ father's trade.|their~his|his|Each of + বহুবচন noun = একবচন, তাই his।
+5|38||Rahim is the only one of us ___ passed the examination.|who~whom|who
+5|39||___ among you are from Class XII?|Who~Whose|Who
+5|40||Nazrul, ___ is our national poet, was also a soldier.|whom~who|who
+5|41||'I don't like stories ___ have unhappy endings.'|whom~that|that
+5|42||Leap years, ___ have 366 days, contain an extra day in February.|when~which|which
+6|1||Which one of the following is a cardinal numeral adjective?|Single~Five|Five
+6|2||Which one is an example of an ordinal numeral adjective?|Single~Third|Third
+6|3||Each student reads it. Here "each" is an example of ___.||Distributive Adjective
+6|4||Neither report is true. 'Neither' is ___.||Adjective
+6|5||This is his pen. What kind of adjective 'his' is?||Pronominal adjective
+6|6||Which colour do you like best? Here the word 'Which' is a/an ___.||Interrogative adjective
+6|7||Choose the sentence which shows a possessive adjective:|This is his car.~This house belongs to them.|This is his car.
+6|8||He is a man of few words. 'few' is ___.|Demonstrative~Indefinite numeral|Indefinite numeral
+6|9||'I like Japanese cars'. Which form of adjective is the underlined word?||Proper
+6|10||The magnificent ___ temple was constructed by the Chinese.|eight-century-old~eight-century's old|eight-century-old|সংখ্যা + noun যৌথ বিশেষণ হলে noun একবচন থাকে, কোনো s নেই।
+6|11||Which one is correct?|He made a five-minute call.~He made five minutes call.|He made a five-minute call.
+6|12||His younger brother is a school boy. Here 'school' is a/an ___.||adjective
+6|13||I have a laptop computer. The underlined word is a/an ___.|adverb~adjective|adjective
+6|14||All of the people at the conference are ___.|mathematics teachers~mathematic teachers|mathematics teachers
+7|1||John is the best player I have ever seen. (Change to Comparative)||John is better than any other player I have ever seen.
+7|2||Milk is the most nutritious food. (Change to Positive)||No other food is as nutritious as milk.

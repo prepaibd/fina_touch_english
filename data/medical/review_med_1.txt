@@ -1,0 +1,20 @@
+# flagged items (topic|idx|reason)
+1|4|Options B and C are identical; A and D both acceptable
+2|3|Both 'the actress and singer' and 'both an actress and a singer' arguable
+2|5|Option D 'a poet and a philosopher' also correct
+3|0|'media' is plural (medium); marked answer wrong/debatable (agenda now singular)
+6|3|'Positive Attitude' as emphasizing adjective is doubtful
+7|0|Options C and D both correct
+11|1|Auxiliary count debatable (twelve)
+13|4|Undo-undid, Sink-sank, Smite-smote also correct V2 forms; ambiguous
+14|3|'to the river bank' also correct besides marked option
+14|4|All sentences appropriate; 'not appropriate' question has no wrong option
+15|2|'yet' is the natural answer; marked 'occasionally' debatable
+17|24|Question wording unclear (weak-weakly is adj-adv)
+17|30|short-cut and easy-chair also adjective+noun
+17|35|'correctly' also an adverb underlined? ambiguous
+17|46|'enterance' also wrong; two wrong pairs
+18|8|Underlined portion missing in the question
+19|12|Answer missing; chose B (all options assertive)
+19|19|'During sorting' also prepositional phrase
+19|28|Marked C reverses the time order; debatable

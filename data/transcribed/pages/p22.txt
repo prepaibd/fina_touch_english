@@ -1,0 +1,39 @@
+24|20||Bread and butter ___ my favourite breakfast. Choose the right option for the gap.||is|Bread and butter একটি একক খাবার ধরা হয়, তাই is।
+24|21||Time and tide ___ for none.||wait
+24|22||The bed and breakfast ___ charming.||was
+24|23||Where ___ all the boys ___?|has gone~have gone|have, gone
+24|24||How many engineering ___ there in Bangladesh?|universities are~universities is|universities are
+24|25||Fifty thousand dollars ___ a big amount of money.|is~are|is|টাকা/দূরত্ব/সময় একটি পরিমাণ বোঝালে একবচন।
+24|26||Everyone ___ when a thief entered our house.|was asleep~were asleep|was asleep
+24|27||Everybody wants to go to the cinema but nobody ___ willing to pay for the tickets.|seem~seems|seems
+24|28||Choose the correct sentence.|One and a half hours is a long time.~One and a half hours are a long time.|One and a half hours is a long time.
+24|29||The color of his eyes ___ blue.|is~are|is
+24|30||Ninety miles ___ a long distance.|are~is|is
+24|32||A reward has been announced for the employees who ___ hard.|have worked~has worked|have worked
+24|33||Choose the correct sentence.|The rich are not always happy.~The rich is not always happy.|The rich are not always happy.|The + adjective = বহুবচন (the rich = ধনীরা)।
+24|34||The number of COVID-19 related deaths ___ the world.|has overwhelmed~have overwhelmed|has overwhelmed|The number of + বহুবচন noun = একবচন verb।
+24|35||Which of the following is a correct sentence?|There are no lessons today.~There are no lesson today.|There are no lessons today.
+24|36||Many a man ___ succumbed to such temptation.|have~has|has|Many a + একবচন noun = একবচন verb।
+24|37||It is I who ___ to blame.|am~is|am
+25|1||Which one of the following uses zero conditional?|If he had come I would go.~If you heat ice, it melts.|If you heat ice, it melts.
+25|3||If you paint that picture well, they ___ it in the exhibition.|would hang~will hang|will hang
+25|4||If the parliamentary body ___, the bill will be placed in the parliament.|approves~approved|approves
+25|5||I will not go there if he ___.|did not come~does not come|does not come
+25|6||Complete the sentence: If I were you, I ___ take the money.|will~would|would
+25|7||If I were you, I ___ a new car instead of struggling with this old one.|was buying~would buy|would buy
+25|8||If he told the truth, they ___ him.|would forgive~were forgiving|would forgive
+25|9||Choose the correct sentence.|If I found a bag in the street, I will take it to the police.~If I found a bag in the street, I would take it to the police.|If I found a bag in the street, I would take it to the police.
+25|10||Complete the following sentence: If I had known you were coming ___.|I would go to the station~I would have gone to the station|I would have gone to the station
+25|11||If his friend had not helped him, Arif ___ it really difficult to complete the assignment.|would have to find~would have found|would have found
+25|12||If I had not intervened at the right moment, Jim ___ arrested.|may have been~might have been|might have been
+25|13||If I ___ what the river was like, I ___ a different line of approach to the other side.|have known, will choose~had known, would have chosen|had known, would have chosen
+25|14||Choose the right form of verb: If I had enough time, I (wait) for you.|would have been waited~would wait|would wait
+25|15||If I had tried again, ___.|I could solved the problem~I could have solved the problem|I could have solved the problem
+25|16||I decided to stay at home last night. I would have gone out if I ___ so tired.|wouldn't have been~hadn't been|hadn't been
+25|17||If Napoleon had not invaded Russia, he ___ the rest of Europe.|would conquered~would have conquered|would have conquered
+25|18||If you had lost your job, ___?|what would you do~what would you have done|what would you have done
+25|19||Complete the following sentence: 'Had I known you were waiting outside, ___.'|I would be inviting you to come in~I would have invited you to come in|I would have invited you to come in
+25|20||Had I been in your shoes, ___ the job.|I would have gone for~I would accept|I would have gone for
+25|21||___ resigned, we would have been forced to sack him.|Had he not~He had|Had he not
+25|22||If such a thing was possible, it ___.||would be done
+25|23||They will launch the satellite next year ___ the funding is delayed further.||unless

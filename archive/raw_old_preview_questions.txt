@@ -1,0 +1,286 @@
+1|1|D24|'Cow' is an example of which noun?||Concrete noun
+1|6|M23|'Childhood' is an example of which noun?||Abstract noun
+1|7|D23|What kind of noun is 'discipline'?||Abstract noun
+1|8|D23|This necklace is made of gold. What kind of noun is the word 'gold'?||Material noun
+1|12|D18|What kind of noun is 'class'?||Collective noun
+4|1|M20|The masculine gender for 'bee' is ___.||Drone
+4|16|M22|Which one is a masculine noun?|Spring~Death|Death
+5|2|D21|Which of the following is a correct example of a demonstrative pronoun?|This is my coat.~This dress belongs to me.|This is my coat.
+5|3|D23|Which of the following is a demonstrative pronoun?|Those~Any|Those
+5|5|M22|What kind of pronouns are "who, what and which"?||Interrogative pronoun
+5|6|D24|The word 'whoever' is an example of which pronoun?||Relative pronoun
+5|17|M23|"Anybody can apply for the post." Here 'anybody' is which pronoun?||Indefinite pronoun
+5|29|D05|Which of the following sentences is correct?|I, she and you ate snacks.~You, she and I ate snacks.|You, she and I ate snacks.
+8|1|M08|Which sentence uses the word 'down' as an adverb?|The down train has left the station.~Down went the royal George.|Down went the royal George.
+8|12|D08|"I know the reason why he did it." Here 'why' is a ___.||Relative adverb
+8|13|M11|Which of the following words is "Verb + adverb"?|Know-how~Make-up|Know-how
+11|6|D24|"We make baskets." The verb is ___.|Transitive~Intransitive|Transitive
+11|7|D23|"Fire burns." The verb is ___.|Transitive~Intransitive|Intransitive
+11|12|D23|The number of auxiliary verbs in English is ___.||13 (be, have, do, will, would, shall, should, can, could, may, might, must, ought)
+11|13|M22|Which verbs can be used as a modal as well as a main verb?||Need, Dare
+11|25|M24|The sentence "He seems to have acted rightly" has which infinitive?||Perfect infinitive
+12|22|M10|"We want to see the launching of the ship." Here 'launching' is a ___.||Verbal noun
+14|6|M18|'Polls took place peacefully ___ the country'.|to~across|across
+14|15|D17|The food is not ___ my taste.||to
+14|16|M10|Which of the following sentences has the correct use of preposition?|We were sitting into his bedroom.~You can't buy it at such a price.|You can't buy it at such a price.
+15|2|M24|You may accept the gift ___ you may refuse it.||or / and
+15|10|M24|The term 'Bravo' is ___.||An interjection
+16|1|M25|A word containing a prefix is ___.|immoral~immediate|immoral
+16|2|M25|The word without a prefix is ___.|irrational~irritable|irritable
+17|7|D17|"The doctor took the round in the hospital." Here 'round' is a/an ___.||Noun
+17|19|D08|Write a sentence in which the word 'round' is used as an adverb.||At last he came round to their belief.
+17|24|D19|"I have told you twice." Here 'twice' is ___.||Adverb
+17|25|M23|"We work every day except Friday." What part of speech is 'except'?||Preposition
+17|32|D16|'He had gone away before I came'. Here the word 'before' is a/an ___.||Conjunction
+17|41|M20 M18|"Are you an early riser?" Here 'early' is ___.||Adjective
+17|42|D20|The word 'wholesome' is which part of speech?||Adjective
+17|57|M10|Which of the following words is a verb?|Glorify~Joyously|Glorify
+17|58|M10|Which of the following words is a verb?|Rectitude~Retch|Retch
+17|88|M24|The adverb of the noun 'rotation' is ___.||rotationally
+17|89|M25|The verb of the word 'habit' is ___.||habituate
+17|90|M21|What is the noun form of the word 'beneficial'?||Benefit
+17|91|D20|What is the adjective form of the word 'benefit'?||Beneficial
+17|92|D20|What is the noun form of the word 'forget'?||Forgetfulness
+17|93|D20|What is the noun of the word 'conclude'?||Conclusion
+17|94|M18|What is the adjective form of the word 'home'?||Homely
+18|2|M24|"I have a cow which is red." The principal clause in the sentence is ___.||I have a cow
+18|8|D21|Which of the sentences contains an adjective clause?|The amount I had in the bank was exactly sixty pounds.~You may criticize what I do.|The amount I had in the bank was exactly sixty pounds.
+18|9|M22|"I have no kith and kin in this town." 'Kith and kin' is a ___.||Noun phrase
+18|10|D04|He is an eyesore to me. এই বাক্যে 'an eyesore to me' কোন Phrase?||Noun phrase
+18|19|M21|Which sentence has an adverb clause?|He is so weak that he cannot walk.~I am sure that I will pass.|He is so weak that he cannot walk.
+18|20|M21|Which of the sentences contains an adverb clause?|He is a man who is rich.~You can be allowed here only if you are a student.|You can be allowed here only if you are a student.
+19|18|M25|'I know you.' The complex form is ___.||I know who you are.
+19|19|M25|"He had to suffer for his sins." The negative form is ___.||He could not but suffer for his sins.
+19|20|M08|Compound form of: 'As he felt a great love for them, he blessed them from heart.'||He felt a great love for them and blessed them from the heart.
+19|29|M13|"He died in the village where he was born." The simple form is ___.||He died in his native village.
+19|30|D22|Change into a complex sentence: 'Tell me your name.'||Tell me what your name is.
+19|48|D16|'Only an honest man is happy'. Its negative form, without changing the meaning, is ___.||None but an honest man is happy.
+19|49|M03|'Only the evening star has appeared.' The correct negative sentence is ___.||Nothing but the evening star has appeared.
+19|50|M12|Correct affirmative form of: 'You cannot but do it.'||You must do it.
+19|52|M12|Correct negative form of: 'Every mother loves her child.'||There is no mother but loves her child.
+19|58|M08|Interrogative form without changing the meaning: 'The Dillingham's youngs took a mighty pride in their possession.'||Didn't the Dillingham's youngs take a mighty pride in their possession?
+20|2|M24|Change the voice: My book has been lost by me.||I have lost my book.
+20|3|M17|Change the voice: English is spoken all over the world.||People speak English all over the world.
+20|4|D17|Change the voice: The wounded man was being helped by some boys.||Some boys were helping the wounded man.
+20|5|M15|Change the voice: We don't like idle people.||Idle people are not liked by us.
+20|6|D05|Change the voice: Fayeza is singing a song.||A song is being sung by Fayeza.
+20|7|M03|Change the voice: The peon opened the gate.||The gate was opened by the peon.
+20|17|M12|Change the voice: I can recite the poem.||The poem can be recited by me.
+20|18|D16|Change the voice: Promises should be kept.||One should keep one's promises.
+20|23|M04|Change the voice: He decided to sell the house.||It was decided by him to sell the house.
+20|25|M04|Change the voice: He was marvelled at the beauty of the girl.||The beauty of the girl marvelled him.
+20|32|M20|Change the voice: Who taught you grammar?||By whom were you taught grammar?
+20|33|M03|Change the voice: Who opened the door?||By whom was the door opened?
+20|42|D24|Change the voice: Let him do it.||Let it be done by him.
+20|43|M13|Change the voice: Let her sing a song.||Let a song be sung by her.
+20|44|M06|Change the voice: Take care of your health.||Let your health be taken care of.
+21|2|M19|Change the narration: She said, "I taught in many schools."||She said that she had taught in many schools.
+21|3|M12 M03|Change the narration: He said, "Do you know me?"||He inquired whether I knew him.
+21|4|M11|Change the narration: "Do you know the way to the zoo?" she said to Robin.||She asked Robin whether he knew the way to the zoo.
+21|5|M08|Change the narration: She said, "Oh! How charming the scenery is!"||She exclaimed with wonder that the scenery was very charming.
+21|6|D08|Change the narration: He said to me, "Are you ill?" I replied, "No."||He asked me if I was ill. I replied that I was not.
+21|7|D08|Change the narration: I said to him, "How long will you stay?" He replied, "For five days."||I asked him how long he would stay. He replied that he would stay for five days.
+21|8|M06|Change the narration: He asked me, "Are you happy in your new job?"||He asked me if I was happy in my new job.
+21|9|M05|Change the narration: Amin said, "I have been working since 9 am."||Amin said that he had been working since 9 am.
+21|10|M04|Change the narration: Nafisa said, "I must write a letter."||Nafisa said that she had to write a letter.
+21|11|M04|Change the narration: Rumi said that he would go home the following day.||Rumi said, "I shall go home tomorrow."
+21|12|M03|Change the narration: The teacher said to me, "You are wrong."||The teacher told me that I was wrong.
+21|13|M02|Change the narration: I said to him, "I don't believe you."||I said that I didn't believe him.
+21|15|M06|Indirect speech: The man said, "Good morning, my friend."||The man wished good morning to his friend.
+22|1|D20|Which tense? "Habib has been using this pen for the last five years."||Present perfect continuous
+22|2|M19|Which tense? "Ashraf has gone to Faridpur."||Present perfect
+22|3|M19|Which tense? "Don't make so much noise; I am trying to work."||Present continuous
+22|4|M19|Which tense? "It has been raining hard all day."||Present perfect continuous
+22|7|M21|Which tense? "I had been studying English for five years before I moved to the USA."||Past perfect continuous
+22|8|D20|Which tense? "It was raining when I got up."||Past continuous
+22|9|D19|Which tense? "The workers were working on the building."||Past continuous
+22|12|M21|Which tense? "She will be starting her new job from tomorrow."||Future continuous
+22|13|D24|Which tense? "I will have studied every tense by the time I finish the course."||Future perfect
+22|14|D19|Which tense? "I will be leaving tomorrow."||Future continuous
+22|15|D24|I and he ___ come tomorrow.|would~will|will
+22|16|D24|Which one is in the future perfect tense?|He will have known it.~He will know it.|He will have known it.
+24|31|M05|The virtuous (be) always happy.||are
+25|2|M19|Which of the following sentences is correct?|If I won the lottery, I will buy a big house.~If I win the lottery, I shall buy a big house.|If I win the lottery, I shall buy a big house.
+28|1|D22|My mother had me ___ milk every day.|drink~to drink|drink
+31|1|M14|Choose the correct sentence.|I wait your decision.~I await your decision.|I await your decision.
+31|2|M14|Choose the correct sentence.|He resembles to his father.~He resembles his father.|He resembles his father.
+33|1|M22|Complete the sentence: Do you know when ___?|the results will be published~will the results publish|the results will be published
+35|1|M23|Choose the correct sentence.|I do need some furnitures.~I do not need furniture.|I do not need furniture.
+35|2|M22|Choose the correct sentence.|I am very better today.~He gave me some advice.|He gave me some advice.
+35|3|M16|Choose the correct sentence.|We have many works to do in summer.~We have a lot of work to do in summer.|We have a lot of work to do in summer.
+35|7|D19|Farid and I have known ___.|each other~one another|each other
+35|8|M12|The correct sentence is ___.|You should not pride of your health.~I shall avail myself of the morning bus.|I shall avail myself of the morning bus.
+35|17|D22|Identify the correct sentence.|My son does not like the vegetable.~Discuss the matter in detail.|Discuss the matter in detail.
+35|19|M17|Choose the correct sentence.|All that glitters is not gold.~All that glitters are not gold.|All that glitters is not gold.
+35|20|M13|Which one is the correct sentence?|He is cooperatively better today.~He is better today.|He is better today.
+35|23|D22|Choose the correct answer.|An idle man cannot prosper at life.~An idle man cannot prosper in life.|An idle man cannot prosper in life.
+35|24|D21|Choose the correct sentence.|The air in the sewer smelled badly.~The medicine does not taste too bad.|The medicine does not taste too bad.
+35|25|D21|Choose the sentence which has the correct word order.|He walks rarely his dog.~The girl speaks English fluently.|The girl speaks English fluently.
+35|26|M20|"I have not heard from him ___."|long since~for a long time|for a long time
+35|27|M18|Which of the following sentences is correct?|I forbade him from going.~I forbade him to go.|I forbade him to go.
+35|28|M18|Choose the correct sentence.|Man propose but God dispose.~Man proposes but God disposes.|Man proposes but God disposes.
+35|29|D17 D16|Which one is the correct sentence?|I eat neither mangoes nor bananas.~I neither eat mangoes nor bananas.|I eat neither mangoes nor bananas.
+35|30|D16|Pick the correct sentence.|Wait until I do not return.~Try heart and soul.|Try heart and soul.
+35|33|D05|Which of the following is correct?|The Ganges flows down from the Himalayas.~Bay of Bengal lies to the south of Bangladesh.|The Ganges flows down from the Himalayas.
+36|1|M06|Find the error: Overeating, in addition to [lack] of attention to nutrition, [are] said to [be] the major [cause] of obesity among the affluent.|lack~are~be~cause|are
+36|2|M01|Find the error: The aims of the European Economic Community (EEC) are to eliminate tariffs between member countries, [developing] common policies for agriculture, [labour], welfare, trade, and [transportation]; and [to abolish] trusts and cartels.|developing~labour~transportation~to abolish|developing
+36|3|D04|Find the error: Magnesium, [the lightest] of our structural metals, has an important place [among] common engineering materials [because of] [their] weight.|the lightest~among~because of~their|their
+38|1|M24|The chairperson ___.|made a good speech~uttered a good speech|made a good speech
+38|2|M14|No one can ___ that he is clever.|defy~deny|deny
+38|3|M05|'Though Bangladesh is blessed with rivers, it ___ scarcity of drinking water.'|faces~facein|faces
+40|1|D20|তোমাকে অবশ্যই তোমার কর্তব্য পালন করতে হবে।||You must perform your duty.
+40|2|M18|একজন নতুন শিক্ষার্থীকে ডাক্তার হবার জন্য পাঁচ বছর কঠোর পরিশ্রম করতে হয়।||An entrant will have to require to work hard for five years to become a physician.
+40|3|M18 M02|আমি তোমার নিকট বিশেষ কৃতজ্ঞ।||I am very grateful to you.
+40|4|D18|আমাদের দেশে ডেন্টাল কলেজে শিক্ষার ভাষা ইংরেজী।||The medium of education in Dental College of our country is English.
+40|5|D18|কর্তৃপক্ষ তাকে তিরস্কার করল।||The authorities took him to task.
+40|6|D18 M15|রবিবার হতে বৃষ্টি হইতেছিল।||It had been raining since Sunday.
+40|7|D18 M03|আমরা অলস লোকদের পছন্দ করি না।||We do not like idle people.
+40|8|M17|ভাবছি আমি যদি রাজা হতাম!||I wish I were a king!
+40|9|M17|তার পেশা কী?||What is he?
+40|10|M17|কাজটি আমি অবশ্যই করিয়ে নেবো।||I must have the work done.
+40|11|M17|তুমি কি আজ রাতে আসবে?||Will you come tonight?
+40|12|M17|ডাক্তার ডাক।||Call in a doctor.
+40|13|D17|কদাচিৎ সে এখানে আসে।||He seldom comes here.
+40|14|D17|এত সুন্দর একটা কলম হাতছাড়া কর না।||Do not part with such a good pen.
+40|15|M16|বাংলায় অনুবাদ করো: 'I cannot but go.'||আমি না যেয়ে পারি না।
+40|16|D16|এটা আমার সাধ্যাতীত।||This is beyond my reach.
+40|17|D16|ধূমপান স্বাস্থ্যের জন্য ক্ষতিকর।||Smoking is injurious to health.
+40|18|D16|আমার উপর রাগ করো না।||Do not be angry with me.
+40|19|D16|বাংলায় অনুবাদ করো: 'I have hardly any money.'||আমার কোন টাকা নেই বললেই চলে।
+40|20|M14|গরু ঘাস খেয়ে বাঁচে।||The cow lives on grass.
+40|21|M13|তাহার বুদ্ধি বড় মোটা।||He is a blockhead.
+40|22|M12|আমার বমি বমি লাগছে।||I feel nausea.
+40|23|M11|আমরা দুর্নীতিবাজ লোকদের পছন্দ করি না।||We do not like corrupted people.
+40|24|M11 M06|সূর্য অস্ত যাওয়ার পূর্বে আমরা কাজ করেছিলাম।||We had worked before the sun set.
+40|25|M10|তুমি কী খুঁজছ?||What are you looking for?
+40|26|M09|আমার যে ভাইকে আমি দুই বছর দেখি নাই, তিনি আমেরিকায় একটি বিশ্ববিদ্যালয়ে পড়িতেছেন।||My brother, whom I have not seen for two years, is studying in an American University.
+40|27|M07|আমরা আমাদের বিছানা ছেড়ে ওঠার আগেই সকালে ঘুম থেকে ওঠা ব্যক্তি তার কঠিন কাজের বেশির ভাগই শেষ করে ফেলে।||The early riser has done a large quantity of hard work before other men have got out of bed.
+40|28|M07|পাতাগুলো যখন ঝরে পড়বে তখন গাছগুলো ভিন্ন রূপ দেখাবে।||The trees will look different when the leaves have fallen off.
+40|29|M05|খাবার সময় মনে রাখতে হবে যে, আমরা শুধু ক্ষুধা নিবৃত করতে বা পেট ভরানোর জন্য খাই না।||While eating food, we should bear in mind that we do not eat just to satisfy hunger or to fill the belly.
+40|30|M05|কোন মানুষ একা বাস করতে পারে না।||No man can live alone.
+40|31|M04|এই বইগুলি ছাড়া আমার আরও অনেকগুলি বই আছে।||Besides these books I have many other books.
+40|32|M04|সাইন্স ল্যাবরেটরী ঢাকা সিটি কলেজের পূর্বে।||The Science Laboratory is to the east of Dhaka City College.
+40|33|M04|আর দেরী না করে তোমার ধূমপান ছেড়ে দেয়া উচিত।||You should give up smoking without delay.
+40|34|M04|বন্দুক তাক করতে না করতেই পাখিটি উড়ে গেল।||No sooner had he aimed at the bird than it flew away.
+40|35|D04|আমি তাকে যতটা দিয়েছিলুম, তারা তাকে ততটা দিয়েছিল।||They gave him as much as I.
+40|36|D03|ধনীরা সবসময় সুখী নয়।||The rich are not always happy.
+40|37|D02|পূর্বদিকে ঘুরেই আমি বাড়িটি পেয়ে গিয়েছিলাম।||Walking towards the east I found the house.
+41|1|M22|An 'elegy' is a ___.||Poem of lamentation
+41|2|M16|The play 'HAMLET' is written by ___.||William Shakespeare
+42|1|D21|He took advantage ___ my absence to steal my book.|for~of|of
+42|2|D21|They are not accustomed ___ such a lifestyle.|by~to|to
+42|3|D20|He has great ambition ___ fame.|over~for|for
+42|4|M17|The convict appeared ___ the court.|in~before|before
+42|5|M09|He acquiesced ___ the proposal.|in~on|in
+42|6|D05|Rowshan was admitted ___ the 1st year MBBS course in Comilla Medical College.|in~to|to
+42|7|M04|He has assured me ___ safety.|for~of|of
+42|8|M02|He is afraid ___ the dog.|with~of|of
+42|9|D02|Can you suggest an alternative ___ this proposal?|for~to|to
+42|16|D19|The appropriate preposition used with 'beware' is ___.|of~with|of
+42|17|D16|Are you blind ___ your own interests?|of~to|to
+42|18|M06|The tree has been blown ___ by the strong wind.|away~off|away
+42|19|D05|The girl burst ___ tears.|into~on|into
+42|25|M23|He complained to me ___ your conduct.|for~about|about
+42|26|M21|Which of the following sentences contains an incorrect appropriate preposition?|He was charged with theft.~Early rising is conducive with health.|Early rising is conducive with health.
+42|27|D21|Choose the sentence with the correct appropriate preposition.|This climate is congenial to my health.~We condoled to him on his loss.|This climate is congenial to my health.
+42|28|M17|'He came ___ a good family.'|of~from|of
+42|29|M12 M06|He died ___ accident.|of~by|by
+42|30|M04|He was nearly dead ___ the time he got back home.|by~in|by
+42|31|M03 M02|I shall do it ___ pleasure.|in~with|with
+42|32|D03|We have no control ___ fate.|over~in|over
+42|49|M20|I am glad ___ your glorious result in the examination.|for~at|at
+42|65|M20|A good teacher discovers the treasure hidden ___ each student.|inside~in|inside
+42|66|M18 M11 M05|'He lives ___ honest means.'|by~on|by
+42|68|D18 M11|Do not hanker ___ money.|on~after|after
+42|69|D05|I am looking ___ a good job.|for~into|for
+42|90|D17|I cannot make ___ his handwriting.|for~out|out
+42|95|D20 M15|Do not prevent me ___ going.|from~in|from
+42|96|M15|He persists ___ disturbing me.|on~in|in
+42|119|M10|We all thirst ___ happiness.|after~to|after
+42|120|M25|All his dreams were shattered ___ the event.||by
+43|1|M24|The word 'artisan' (কারিগর) means ___.||A craftsperson
+43|2|M23|The synonym of the word 'anarchy' (অরাজকতা) is ___.|Discipline~Lawlessness|Lawlessness
+43|3|M19|Which is not a synonym of 'ability' (দক্ষতা)?|Talent~Avail|Avail
+43|4|D16|Synonym of the word 'accuracy' (যথাযথতা):|Reality~Precision|Precision
+43|5|D16|Antonym of 'aware' (সচেতন):|Ignorant~Retain|Ignorant
+43|15|M20|Antonym of 'bizarre' (অদ্ভুত):|Messy~Normal|Normal
+43|16|D18|Which one is the synonym of 'bargain' (দর কষাকষি)?|Counter~Negotiate|Negotiate
+43|25|D21|Synonym of 'cheerful' (প্রফুল্ল):|Dull~Buoyant|Buoyant
+43|28|D18|Antonym of 'cunning' (ধূর্ত):|Manipulative~Guileless|Guileless
+43|29|M17|Synonym of 'courteous' (বিনয়ী):|Polite~Courting|Polite
+43|30|D17|Synonym of 'concern' (উদ্বেগ):|Indifference~Worry|Worry
+43|31|M16|Antonym of 'combination' (সংমিশ্রণ):|Aggregate~Separation|Separation
+43|32|M13|Antonym of 'concord' (মিলন / ঐক্য):|Harmony~Conflict|Conflict
+43|44|M21|Antonym of 'deceive' (প্রতারণা করা):|Mislead~Advise|Advise
+43|45|M15|Synonym of 'delinquent' (অপরাধী):|Offending~Mild|Offending
+43|46|D18|Synonym of 'degrading':|Lowering~Amplifying|Lowering
+43|61|D20|Antonym of 'exuberant' (উচ্ছ্বসিত):|Apathetic~Vigorous|Apathetic
+43|62|M15|Antonym of 'facilitate' (সহজ করা):|Hamper~Hide|Hamper
+43|63|M04|'Equivocal' শব্দের বিপরীতার্থক শব্দ:|Quaint~Clear|Clear
+43|76|D24|The word 'hoard' (মজুত করা) means:|To make a stock~To consume|To make a stock
+43|77|M22|Antonym of 'harbinger' (অগ্রদূত):|Educator~Follower|Follower
+43|78|M11|Antonym of 'grievance' (কষ্ট):|Happiness~Peace|Happiness
+43|79|M06|Synonym of 'hospitality' (আতিথেয়তা):|Welcome~Hospital|Welcome
+43|90|M23|Antonym of 'impediment' (বাধা):|Helpful~Hindrance|Helpful
+43|91|M20|Antonym of 'laud' (প্রশংসা):|Adore~Abhor|Abhor
+43|92|M25|Synonym of 'ideal':|good~perfect|perfect
+43|94|D19|Antonym of 'intrepid' (নির্ভীক):|Chivalrous~Timid|Timid
+43|95|M10|Synonym of 'libel' (মানহানি):|Annihilate~Misrepresentation|Misrepresentation
+43|113|M25|"We mobilized funds for his treatment." Here 'mobilized' means:|collected~spent|collected
+43|116|D23|Antonym of 'perpetual' (চিরস্থায়ী):|Everlasting~Momentary|Momentary
+43|117|M21|Synonym of 'polite' (ভদ্র):|Courteous~Kindness|Courteous
+43|118|D20|Synonym of 'pertinent' (প্রাসঙ্গিক):|Inappropriate~Relevant|Relevant
+43|119|M16|Antonym of 'native' (স্থানীয়):|Alien~Congenial|Alien
+43|143|M19|Antonym of 'refractory' (অবাধ্য):|Stubborn~Obedient|Obedient
+43|144|M18|Antonym of 'revenge' (প্রতিশোধ):|Grace~Wrath|Grace
+43|145|M15|Antonym of 'ruthless' (নির্দয়):|Merciful~Careless|Merciful
+43|154|D22|Synonym of 'trivial' (তুচ্ছ):|Insignificant~Uncertain|Insignificant
+43|155|M20|Synonym of 'unwavering' (অটুট):|Steady~Ensure|Steady
+43|156|D20|Antonym of 'solidarity' (সংহতি):|Empathy~Hostility|Hostility
+43|157|D19|Antonym of 'strict' (কঠোর):|Strong~Lenient|Lenient
+43|158|M16|Synonym of 'synergy' (সমন্বয়):|Autonomy~Alliance|Alliance
+43|159|M14|'Termination' (সমাপ্তি) means:|To start~To end|To end
+43|160|M04|Sanction (অনুমোদন) বলতে কী বোঝায়?|Prohibit~Authorization|Authorization
+43|161|D00|Synonym of 'sequel' (ধারাবাহিকতা):|Continuance~Prelude|Continuance
+43|162|D00|"Unequivocal" (দ্ব্যর্থহীন) means:|Unequal~Clear|Clear
+44|45|M23|বানান লেখো: রেনেসাঁ (ঐতিহাসিক পুনর্জাগরণ)||Renaissance
+44|48|M13|বানান লেখো: অতিরিক্ত||Excessive
+44|49|D20|বানান লেখো: সহস্রাব্দ||Millennium
+45|1|M25|"I heard the story from the horse's mouth." The phrase 'horse's mouth' means ___.||From an authentic source
+45|2|M25|The phrase that expresses 'humility' is ___.||Yours respectfully
+45|3|M25|The supervisor took him ___ task for his negligence.||to
+45|9|M24|He got the price ___ hard work.|by dint of~by|by dint of
+45|10|D24|Meaning of the phrase 'give away':||Donate
+45|11|D24|The idiom 'a gala day' means ___.||A festive day
+45|12|M23|"Call it a day" means ___.||Finish work
+45|13|M23|What does the phrase "keep your chin up" mean?||Be cheerful
+45|14|D23|The meaning of "to play fair" is ___.||To avoid cheating
+45|15|D23|What is the meaning of "out of the woods"?||Free from difficulties
+45|16|D23|"Carry the day" means ___.||Win
+45|17|D22|He "passed himself off" as a noble man. The words in quotation marks mean ___.||Pretended to be
+45|18|M21|"Read between the lines" means ___.||Understand what is implied, not what is explicitly stated
+45|19|D19 M06|'Hold water' means ___.||Bear examination
+45|20|M14|'White elephant' means ___.||A costly, troublesome possession
+45|21|M14|The idiom 'without issue' means ___.||Childless
+45|22|M13|'Footloose and fancy free' means ___.||Free to enjoy oneself
+45|23|M12|The words "block head" mean ___.||Foolish
+45|24|M11 M06|A person whose "head is in the clouds" is ___.||A day dreamer
+45|25|M05|Correct English idiom for "শাস্তি দেয়া":||Bring to book
+45|26|M04|"With open arms" বলতে বোঝায় ___.||Warmly
+46|1|M25|Correct the sentence: You should never look down the poor.||You should never look down upon the poor.
+46|2|M25|"I could hardly make out the traffic signs through the fog." 'Make out' means ___.||Distinguish
+46|3|M25|The team is ___ eleven players.||made up of
+46|4|M16|"Why are you looking so much ___?"|run down~run off|run down
+46|5|M05|'You need not ___ the secret from me.'|hold on~hold back|hold back
+47|1|M18|ইংরেজি করো: ইচ্ছা থাকলে উপায় হয়।||Where there is a will, there is a way.
+47|2|D18|ইংরেজি করো: দাঁত থাকিতে দাঁতের মর্যাদা নাই।||Blessings are not valued till they are gone.
+47|3|D17|ইংরেজি করো: সব ভাল তার শেষ ভাল যার।||All's well that ends well.
+47|4|D17|বাংলা করো: 'It takes two to make a quarrel.'||এক হাতে তালি বাজে না।
+47|5|M13|ইংরেজি করো: টাকায় টাকা আনে।||Money begets money.
+47|6|M03|ইংরেজি করো: সততাই সর্বোৎকৃষ্ট পন্থা।||Honesty is the best policy.
+48|1|M25|A person unable to pay back debts is called ___.||Bankrupt
+48|3|D23|A person who is indifferent to both pleasure and pain is called ___.||Stoic (নির্বিকার)
+48|4|D23|To talk disrespectfully of sacred things is called ___.||Blasphemy (ধর্মনিন্দা)
+48|5|D22|A learner of language is known as ___.||Philologist (ভাষাতত্ত্ববিদ)
+48|6|D22|"Incapable of being explained" is ___.||Inexplicable (ব্যাখ্যাতীত)
+48|7|M14|A person who writes about his own life writes ___.||An autobiography (আত্মজীবনী)

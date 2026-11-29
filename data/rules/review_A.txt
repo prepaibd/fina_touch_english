@@ -1,0 +1,15 @@
+# topic|number|reason
+4|19|Book marks judge as masculine; judge is normally common gender (debatable)
+4|13|Swain-nymph pairing is dated/book-specific (swain=young man, feminine usually sweetheart); explained as marked
+4|20|Virgin 'no masculine form' is debatable
+4|16|Spring vs Death personification is convention-based, could be debated
+5|32|Source garbled: answer 'we who had left...' is a fragment; correct is 'It was we who'
+5|34|child -> its is debatable; her is equally acceptable
+5|12|Sentence 'nobody but himself to know where' is awkward but marked as given
+5|39|Who among you are... verb agreement debatable (who among you is)
+7|13|Latest/last: two answers given; late-latest/last depends on context
+7|20|Source unclear: 'the more we liked it' is a logical continuation but 'the less we liked it' also grammatical
+8|9|'hurt bad' is colloquial; standard is badly
+8|13|Make-up is also verb+adverb; book answer Know-how debatable
+8|6|'stood first' could be adjective/adverb of order; marked as given
+9|5|Option 'are spotted frogs' garbled; correct order is 'Rarely are frogs spotted'

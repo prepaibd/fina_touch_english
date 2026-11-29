@@ -1,0 +1,16 @@
+# Medical Final Touch – English: static site served by nginx behind the shared Cloudflare tunnel.
+# Public URL: https://medienglish.prepaibd.com  (tunnel public hostname -> http://medienglish_web:80)
+# Run from the repo root:  docker compose up -d
+name: medienglish
+services:
+  web:
+    image: nginx:1.27-alpine
+    container_name: medienglish_web
+    restart: always
+    volumes:
+      - ./app:/usr/share/nginx/html:ro            # only app/ is public; data/, scripts/, archive/ are never mounted
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks: [prepai_tunnel_network]
+networks:
+  prepai_tunnel_network:
+    external: true
