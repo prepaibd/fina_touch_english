@@ -609,6 +609,7 @@ dialog.drawer::backdrop{background:rgba(10,18,28,.55);backdrop-filter:blur(2px)}
 .say{min-height:34px;padding:2px 10px;border-radius:99px;font-size:.95rem;vertical-align:middle}
 
 .timer-gap{height:64px}
+body.quizrun .topic-header{position:static}
 .timer.low{animation:tpulse 1s infinite;background:#991b1b}
 @keyframes tpulse{50%{opacity:.75}}
 .cfm-bg{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px}
@@ -621,7 +622,7 @@ dialog.drawer::backdrop{background:rgba(10,18,28,.55);backdrop-filter:blur(2px)}
   left:50%;transform:translateX(-50%);
   width:min(680px,calc(100% - 24px));
   box-sizing:border-box;
-  z-index:12;
+  z-index:40;
   background:#dc2626;
   color:#fff;
   border-radius:var(--radius-sm);
@@ -3270,6 +3271,7 @@ function render(){
   if(S.run&&Date.now()>=S.run.end)finishMock();
   if(S.tquiz&&Date.now()>=S.tquiz.end)finishQuiz();
   $('app').innerHTML=V[view]();
+  document.body.classList.toggle('quizrun',!!S.tquiz);
   const mis=mistakeKeys().length, on=view==='topic'?'topics':view;
   const items=[['home','হোম','⌂'],['topics','টপিক','☰'],['mistakes','ভুল',bn(mis)]];
   $('nav').innerHTML=items.map(([v,l,i])=>`<button data-a="nav" data-h="${v}" ${on===v?'aria-current="page"':''}><b aria-hidden="true">${i}</b>${l}</button>`).join('');
