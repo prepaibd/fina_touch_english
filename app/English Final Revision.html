@@ -608,6 +608,7 @@ dialog.drawer::backdrop{background:rgba(10,18,28,.55);backdrop-filter:blur(2px)}
 .rulecard p{margin:6px 0}
 .say{min-height:34px;padding:2px 10px;border-radius:99px;font-size:.95rem;vertical-align:middle}
 
+.timer-gap{height:64px}
 .timer.low{animation:tpulse 1s infinite;background:#991b1b}
 @keyframes tpulse{50%{opacity:.75}}
 .cfm-bg{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px}
@@ -615,8 +616,11 @@ dialog.drawer::backdrop{background:rgba(10,18,28,.55);backdrop-filter:blur(2px)}
 .cfm p{margin:0 0 14px;font-weight:700}
 .cfm .row{display:flex;gap:10px;flex-wrap:wrap}
 .timer{
-  position:sticky;
+  position:fixed;
   top:calc(var(--topbar-h) + 8px + env(safe-area-inset-top,0px));
+  left:50%;transform:translateX(-50%);
+  width:min(680px,calc(100% - 24px));
+  box-sizing:border-box;
   z-index:12;
   background:#dc2626;
   color:#fff;
@@ -3192,7 +3196,7 @@ function quizHTML(t){
   if(run&&run.tid!==t.id)return `<section class="card warn"><p><b>${esc(topic(run.tid).name)} টপিকের কুইজ চলছে।</b> আগে সেটি শেষ করো।</p><div><button class="primary" data-a="open" data-id="${run.tid}" data-tab="quiz">সেই কুইজে যাও</button></div></section>`;
   if(run){
     const n=run.keys.length, done=Object.keys(run.a).length;
-    let h=`<div class="timer"><span>বাকি সময় <span id="tclock">${clock(run.end-Date.now())}</span></span><span>${bn(done)}/${bn(n)}</span></div>`;
+    let h=`<div class="timer"><span>বাকি সময় <span id="tclock">${clock(run.end-Date.now())}</span></span><span>${bn(done)}/${bn(n)}</span></div>`+`<div class="timer-gap"></div>`;
     h+=run.keys.map((k,i)=>{const it=itemOf(k), x=run.a[k], locked=x!=null;
       return `<section class="card q"><h3 class="en">${bn(i+1)}. ${esc(it.q)}</h3><div class="${optGridClass(it.o)}">${it.o.map((o,j)=>`<button class="opt ${x===j?'sel':''}" data-a="qchoose" data-k="${k}" data-i="${j}" aria-pressed="${x===j}" ${locked?'disabled':''}><i>${'ABCD'[j]}</i><span class="en">${esc(o)}</span></button>`).join('')}</div></section>`}).join('');
     h+=`<button class="primary big" data-a="qsubmit">জমা দাও</button>`;
@@ -3237,7 +3241,7 @@ const opts=(it,chosen)=>`<div class="${optGridClass(it.o)}">`+it.o.map((o,i)=>{c
 V.mock=()=>{
   const run=S.run;
   if(run){
-    let h=`<div class="narrow-wrap"><div class="timer"><span>বাকি সময় <span id="clock">${clock(run.end-Date.now())}</span></span><span>${bn(Object.keys(run.a).length)}/${bn(MOCKN)}</span></div>`;
+    let h=`<div class="narrow-wrap"><div class="timer"><span>বাকি সময় <span id="clock">${clock(run.end-Date.now())}</span></span><span>${bn(Object.keys(run.a).length)}/${bn(MOCKN)}</span></div><div class="timer-gap"></div>`;
     h+=run.ids.map((id,n)=>{const it=itemOf('m:'+id);return `<section class="card"><h3 class="en">${n+1}. ${esc(it.q)}</h3><div class="${optGridClass(it.o)}">${it.o.map((o,i)=>`<button class="opt ${run.a[id]===i?'sel':''}" data-a="choose" data-id="${id}" data-i="${i}" aria-pressed="${run.a[id]===i}"><i>${'ABCD'[i]}</i><span class="en">${esc(o)}</span></button>`).join('')}</div></section>`}).join('');
     const open=MOCKN-Object.keys(run.a).length;
     h+=`<button class="primary big" data-a="submit">জমা দাও</button>`;
